@@ -1065,6 +1065,666 @@
    "dataframe_paid_total": 16400
   }
  },
+ "ep02": {
+  "valuation_date": "2024-12-31",
+  "transactions": [
+   {
+    "id": "T01",
+    "claim": "C01",
+    "policy": "2020-11-01",
+    "accident": "2021-02-11",
+    "report": "2021-02-15",
+    "paid_on": "2021-04-20",
+    "paid": 42,
+    "case_change": 30,
+    "ay": 2021,
+    "uy": 2020,
+    "ry": 2021,
+    "cy": 2021,
+    "age": 12,
+    "included": true
+   },
+   {
+    "id": "T02",
+    "claim": "C02",
+    "policy": "2021-01-01",
+    "accident": "2021-06-03",
+    "report": "2021-06-10",
+    "paid_on": "2021-08-12",
+    "paid": 35,
+    "case_change": 0,
+    "ay": 2021,
+    "uy": 2021,
+    "ry": 2021,
+    "cy": 2021,
+    "age": 12,
+    "included": true
+   },
+   {
+    "id": "T03",
+    "claim": "C03",
+    "policy": "2021-03-15",
+    "accident": "2021-11-20",
+    "report": "2021-12-05",
+    "paid_on": "2021-12-28",
+    "paid": 23,
+    "case_change": 0,
+    "ay": 2021,
+    "uy": 2021,
+    "ry": 2021,
+    "cy": 2021,
+    "age": 12,
+    "included": true
+   },
+   {
+    "id": "T04",
+    "claim": "C01",
+    "policy": "2020-11-01",
+    "accident": "2021-02-11",
+    "report": "2021-02-15",
+    "paid_on": "2022-02-14",
+    "paid": 20,
+    "case_change": -15,
+    "ay": 2021,
+    "uy": 2020,
+    "ry": 2021,
+    "cy": 2022,
+    "age": 24,
+    "included": true
+   },
+   {
+    "id": "T05",
+    "claim": "C05",
+    "policy": "2021-10-01",
+    "accident": "2022-02-14",
+    "report": "2022-02-16",
+    "paid_on": "2022-03-30",
+    "paid": 40,
+    "case_change": 25,
+    "ay": 2022,
+    "uy": 2021,
+    "ry": 2022,
+    "cy": 2022,
+    "age": 12,
+    "included": true
+   },
+   {
+    "id": "T06",
+    "claim": "C04",
+    "policy": "2021-05-01",
+    "accident": "2021-09-09",
+    "report": "2022-01-17",
+    "paid_on": "2022-05-30",
+    "paid": 18,
+    "case_change": 0,
+    "ay": 2021,
+    "uy": 2021,
+    "ry": 2022,
+    "cy": 2022,
+    "age": 24,
+    "included": true
+   },
+   {
+    "id": "T07",
+    "claim": "C06",
+    "policy": "2022-01-01",
+    "accident": "2022-04-08",
+    "report": "2022-04-11",
+    "paid_on": "2022-06-15",
+    "paid": 33,
+    "case_change": 0,
+    "ay": 2022,
+    "uy": 2022,
+    "ry": 2022,
+    "cy": 2022,
+    "age": 12,
+    "included": true
+   },
+   {
+    "id": "T08",
+    "claim": "C07",
+    "policy": "2022-02-01",
+    "accident": "2022-07-19",
+    "report": "2022-07-25",
+    "paid_on": "2022-09-07",
+    "paid": 28,
+    "case_change": 0,
+    "ay": 2022,
+    "uy": 2022,
+    "ry": 2022,
+    "cy": 2022,
+    "age": 12,
+    "included": true
+   },
+   {
+    "id": "T09",
+    "claim": "C02",
+    "policy": "2021-01-01",
+    "accident": "2021-06-03",
+    "report": "2021-06-10",
+    "paid_on": "2022-10-03",
+    "paid": 12,
+    "case_change": 0,
+    "ay": 2021,
+    "uy": 2021,
+    "ry": 2021,
+    "cy": 2022,
+    "age": 24,
+    "included": true
+   },
+   {
+    "id": "T10",
+    "claim": "C07",
+    "policy": "2022-02-01",
+    "accident": "2022-07-19",
+    "report": "2022-07-25",
+    "paid_on": "2022-11-23",
+    "paid": 24,
+    "case_change": 0,
+    "ay": 2022,
+    "uy": 2022,
+    "ry": 2022,
+    "cy": 2022,
+    "age": 12,
+    "included": true
+   },
+   {
+    "id": "T11",
+    "claim": "C05",
+    "policy": "2021-10-01",
+    "accident": "2022-02-14",
+    "report": "2022-02-16",
+    "paid_on": "2023-01-26",
+    "paid": 25,
+    "case_change": -10,
+    "ay": 2022,
+    "uy": 2021,
+    "ry": 2022,
+    "cy": 2023,
+    "age": 24,
+    "included": true
+   },
+   {
+    "id": "T12",
+    "claim": "C09",
+    "policy": "2022-03-01",
+    "accident": "2022-12-22",
+    "report": "2023-01-09",
+    "paid_on": "2023-02-20",
+    "paid": 18,
+    "case_change": 0,
+    "ay": 2022,
+    "uy": 2022,
+    "ry": 2023,
+    "cy": 2023,
+    "age": 24,
+    "included": true
+   },
+   {
+    "id": "T13",
+    "claim": "C10",
+    "policy": "2022-07-01",
+    "accident": "2023-01-18",
+    "report": "2023-01-19",
+    "paid_on": "2023-03-09",
+    "paid": 45,
+    "case_change": 35,
+    "ay": 2023,
+    "uy": 2022,
+    "ry": 2023,
+    "cy": 2023,
+    "age": 12,
+    "included": true
+   },
+   {
+    "id": "T14",
+    "claim": "C04",
+    "policy": "2021-05-01",
+    "accident": "2021-09-09",
+    "report": "2022-01-17",
+    "paid_on": "2023-03-21",
+    "paid": 6,
+    "case_change": 0,
+    "ay": 2021,
+    "uy": 2021,
+    "ry": 2022,
+    "cy": 2023,
+    "age": 36,
+    "included": true
+   },
+   {
+    "id": "T15",
+    "claim": "C11",
+    "policy": "2023-01-01",
+    "accident": "2023-04-27",
+    "report": "2023-05-02",
+    "paid_on": "2023-06-21",
+    "paid": 38,
+    "case_change": 0,
+    "ay": 2023,
+    "uy": 2023,
+    "ry": 2023,
+    "cy": 2023,
+    "age": 12,
+    "included": true
+   },
+   {
+    "id": "T16",
+    "claim": "C08",
+    "policy": "2021-12-01",
+    "accident": "2022-09-14",
+    "report": "2023-01-05",
+    "paid_on": "2023-07-04",
+    "paid": 12,
+    "case_change": 0,
+    "ay": 2022,
+    "uy": 2021,
+    "ry": 2023,
+    "cy": 2023,
+    "age": 24,
+    "included": true
+   },
+   {
+    "id": "T17",
+    "claim": "C01",
+    "policy": "2020-11-01",
+    "accident": "2021-02-11",
+    "report": "2021-02-15",
+    "paid_on": "2023-09-18",
+    "paid": 4,
+    "case_change": -5,
+    "ay": 2021,
+    "uy": 2020,
+    "ry": 2021,
+    "cy": 2023,
+    "age": 36,
+    "included": true
+   },
+   {
+    "id": "T18",
+    "claim": "C12",
+    "policy": "2023-02-15",
+    "accident": "2023-08-05",
+    "report": "2023-08-07",
+    "paid_on": "2023-10-12",
+    "paid": 30,
+    "case_change": 0,
+    "ay": 2023,
+    "uy": 2023,
+    "ry": 2023,
+    "cy": 2023,
+    "age": 12,
+    "included": true
+   },
+   {
+    "id": "T19",
+    "claim": "C13",
+    "policy": "2023-05-01",
+    "accident": "2023-10-30",
+    "report": "2023-11-02",
+    "paid_on": "2023-12-14",
+    "paid": 22,
+    "case_change": 0,
+    "ay": 2023,
+    "uy": 2023,
+    "ry": 2023,
+    "cy": 2023,
+    "age": 12,
+    "included": true
+   },
+   {
+    "id": "T20",
+    "claim": "C10",
+    "policy": "2022-07-01",
+    "accident": "2023-01-18",
+    "report": "2023-01-19",
+    "paid_on": "2024-02-08",
+    "paid": 34,
+    "case_change": -20,
+    "ay": 2023,
+    "uy": 2022,
+    "ry": 2023,
+    "cy": 2024,
+    "age": 24,
+    "included": true
+   },
+   {
+    "id": "T21",
+    "claim": "C14",
+    "policy": "2023-09-01",
+    "accident": "2024-01-22",
+    "report": "2024-01-24",
+    "paid_on": "2024-03-14",
+    "paid": 52,
+    "case_change": 30,
+    "ay": 2024,
+    "uy": 2023,
+    "ry": 2024,
+    "cy": 2024,
+    "age": 12,
+    "included": true
+   },
+   {
+    "id": "T22",
+    "claim": "C08",
+    "policy": "2021-12-01",
+    "accident": "2022-09-14",
+    "report": "2023-01-05",
+    "paid_on": "2024-03-18",
+    "paid": 15,
+    "case_change": 0,
+    "ay": 2022,
+    "uy": 2021,
+    "ry": 2023,
+    "cy": 2024,
+    "age": 36,
+    "included": true
+   },
+   {
+    "id": "T23",
+    "claim": "C12",
+    "policy": "2023-02-15",
+    "accident": "2023-08-05",
+    "report": "2023-08-07",
+    "paid_on": "2024-05-16",
+    "paid": 25,
+    "case_change": 0,
+    "ay": 2023,
+    "uy": 2023,
+    "ry": 2023,
+    "cy": 2024,
+    "age": 24,
+    "included": true
+   },
+   {
+    "id": "T24",
+    "claim": "C15",
+    "policy": "2024-01-01",
+    "accident": "2024-04-03",
+    "report": "2024-04-08",
+    "paid_on": "2024-06-05",
+    "paid": 44,
+    "case_change": 0,
+    "ay": 2024,
+    "uy": 2024,
+    "ry": 2024,
+    "cy": 2024,
+    "age": 12,
+    "included": true
+   },
+   {
+    "id": "T25",
+    "claim": "C01",
+    "policy": "2020-11-01",
+    "accident": "2021-02-11",
+    "report": "2021-02-15",
+    "paid_on": "2024-06-11",
+    "paid": 8,
+    "case_change": -6,
+    "ay": 2021,
+    "uy": 2020,
+    "ry": 2021,
+    "cy": 2024,
+    "age": 48,
+    "included": true
+   },
+   {
+    "id": "T26",
+    "claim": "C05",
+    "policy": "2021-10-01",
+    "accident": "2022-02-14",
+    "report": "2022-02-16",
+    "paid_on": "2024-08-29",
+    "paid": 8,
+    "case_change": -8,
+    "ay": 2022,
+    "uy": 2021,
+    "ry": 2022,
+    "cy": 2024,
+    "age": 36,
+    "included": true
+   },
+   {
+    "id": "T27",
+    "claim": "C16",
+    "policy": "2024-03-01",
+    "accident": "2024-07-16",
+    "report": "2024-07-18",
+    "paid_on": "2024-09-10",
+    "paid": 36,
+    "case_change": 0,
+    "ay": 2024,
+    "uy": 2024,
+    "ry": 2024,
+    "cy": 2024,
+    "age": 12,
+    "included": true
+   },
+   {
+    "id": "T28",
+    "claim": "C13",
+    "policy": "2023-05-01",
+    "accident": "2023-10-30",
+    "report": "2023-11-02",
+    "paid_on": "2024-11-27",
+    "paid": 16,
+    "case_change": 0,
+    "ay": 2023,
+    "uy": 2023,
+    "ry": 2023,
+    "cy": 2024,
+    "age": 24,
+    "included": true
+   },
+   {
+    "id": "T29",
+    "claim": "C17",
+    "policy": "2024-06-01",
+    "accident": "2024-11-09",
+    "report": "2024-11-12",
+    "paid_on": "2024-12-30",
+    "paid": 28,
+    "case_change": 0,
+    "ay": 2024,
+    "uy": 2024,
+    "ry": 2024,
+    "cy": 2024,
+    "age": 12,
+    "included": true
+   },
+   {
+    "id": "T30",
+    "claim": "C10",
+    "policy": "2022-07-01",
+    "accident": "2023-01-18",
+    "report": "2023-01-19",
+    "paid_on": "2025-01-15",
+    "paid": 12,
+    "case_change": -12,
+    "ay": 2023,
+    "uy": 2022,
+    "ry": 2023,
+    "cy": 2025,
+    "age": 36,
+    "included": false
+   }
+  ],
+  "n_rows": 30,
+  "n_included": 29,
+  "n_claims": 17,
+  "incremental_paid": {
+   "2021": [
+    100,
+    50,
+    10,
+    8
+   ],
+   "2022": [
+    125,
+    55,
+    23
+   ],
+   "2023": [
+    135,
+    75
+   ],
+   "2024": [
+    160
+   ]
+  },
+  "cumulative_paid": {
+   "2021": [
+    100,
+    150,
+    160,
+    168
+   ],
+   "2022": [
+    125,
+    180,
+    203
+   ],
+   "2023": [
+    135,
+    210
+   ],
+   "2024": [
+    160
+   ]
+  },
+  "incremental_incurred": {
+   "2021": [
+    130,
+    35,
+    5,
+    2
+   ],
+   "2022": [
+    150,
+    45,
+    15
+   ],
+   "2023": [
+    170,
+    55
+   ],
+   "2024": [
+    190
+   ]
+  },
+  "cumulative_incurred": {
+   "2021": [
+    130,
+    165,
+    170,
+    172
+   ],
+   "2022": [
+    150,
+    195,
+    210
+   ],
+   "2023": [
+    170,
+    225
+   ],
+   "2024": [
+    190
+   ]
+  },
+  "case_open": {
+   "2021": 4,
+   "2022": 7,
+   "2023": 15,
+   "2024": 30
+  },
+  "cells": {
+   "2021_12": [
+    "T01",
+    "T02",
+    "T03"
+   ],
+   "2021_24": [
+    "T04",
+    "T06",
+    "T09"
+   ],
+   "2022_12": [
+    "T05",
+    "T07",
+    "T08",
+    "T10"
+   ],
+   "2022_24": [
+    "T11",
+    "T12",
+    "T16"
+   ],
+   "2023_12": [
+    "T13",
+    "T15",
+    "T18",
+    "T19"
+   ],
+   "2021_36": [
+    "T14",
+    "T17"
+   ],
+   "2023_24": [
+    "T20",
+    "T23",
+    "T28"
+   ],
+   "2024_12": [
+    "T21",
+    "T24",
+    "T27",
+    "T29"
+   ],
+   "2022_36": [
+    "T22",
+    "T26"
+   ],
+   "2021_48": [
+    "T25"
+   ]
+  },
+  "total_paid": 741.0,
+  "cell_example": {
+   "id": "T22",
+   "ay": 2022,
+   "uy": 2021,
+   "ry": 2023,
+   "cy": 2024,
+   "age": 36,
+   "months_from_accident": 18,
+   "months_from_ay_start": 26
+  },
+  "uy_example": {
+   "claim": "C05",
+   "policy": "2021-10-01",
+   "accident": "2022-02-14",
+   "ay": 2022,
+   "uy": 2021,
+   "rows": [
+    "T05",
+    "T11",
+    "T26"
+   ],
+   "paid": 73.0
+  },
+  "late_report": {
+   "claim": "C09",
+   "accident": "2022-12-22",
+   "report": "2023-01-09"
+  },
+  "trap": {
+   "id": "T30",
+   "paid_on": "2025-01-15",
+   "paid": 12,
+   "ay": 2023
+  }
+ },
  "ep03": {
   "label": "Illustration: a larger motor triangle, not the Tiny Triangle",
   "years": [

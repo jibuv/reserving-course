@@ -5,7 +5,7 @@ ln(f - 1) = a + b k by least squares; extend the fitted factors 1 + e^(a + b k) 
 age and multiply them. a, b and the decay e^b are shown to 4 dp, and the tail is computed from
 the shown a and b (the product of many factors is done by the computer, not by hand).
 """
-from rounding import D, factor
+from rounding import D, factor, shown
 
 LAST_STEP = 60  # extend to k = 59 (fitted excess is below 1e-20 long before this)
 
@@ -17,7 +17,7 @@ def fit(factors):
     mx, my = sum(xs) / n, sum(ys) / n
     b = sum((x - mx) * (y - my) for x, y in zip(xs, ys)) / sum((x - mx) ** 2 for x in xs)
     a = my - b * mx
-    return {"x": xs, "ln_excess": [factor(y) for y in ys], "a": factor(a), "b": factor(b)}
+    return {"x": xs, "ln_excess": [shown(y, 6) for y in ys], "a": factor(a), "b": factor(b)}
 
 
 def tail_factor(factors):

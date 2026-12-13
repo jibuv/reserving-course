@@ -40,9 +40,9 @@ Added: `notebooks/` (epNN.ipynb, `requirements.txt`, `data/`), `reference/figure
       figures by episode, plants (section 4 puzzles), rounding rule.
 - [x] Visual design plan: 14 colour worlds, motion rules, layout zones.
 ### 2. Pilot and early look
-- [ ] Episode 4 (The Ladder) as the pilot: module design → scenes → More info → questions →
+- [x] Episode 4 (The Ladder) as the pilot: module design → scenes → More info → questions →
       sheet → register → checks → page screenshots.
-- [ ] Home screen journey map with the 14 stations.
+- [x] Home screen journey map with the 14 stations.
 - [ ] **Checkpoint:** show the owner the pilot and the map; adjust the look before going on.
 ### 3. Episodes (each: design, scenes, More info, questions, sheet, register, checks, screenshots)
 - [ ] Ep 1 The Accident   - [ ] Ep 2 The Claims Desk   - [ ] Ep 3 The Grid

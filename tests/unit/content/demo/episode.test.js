@@ -54,7 +54,7 @@ test("the demo cheat sheet has lines and glossary terms", () => {
 });
 
 test("every open spine has an episode behind it", () => {
-  assert.equal(courseEpisodeById("demo"), demoEpisode);
+  // The demo stays as an engine test fixture; it is no longer on the course map.
   const open = courseEpisodes.filter((episode) => episode.available).map((episode) => episode.id);
   for (const id of open) assert.ok(courseEpisodeById(id), `${id} can be played`);
   assert.equal(new Set(courseEpisodes.map((episode) => episode.id)).size, courseEpisodes.length);

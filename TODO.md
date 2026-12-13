@@ -43,13 +43,13 @@ Added: `notebooks/` (epNN.ipynb, `requirements.txt`, `data/`), `reference/figure
 - [x] Episode 4 (The Ladder) as the pilot: module design → scenes → More info → questions →
       sheet → register → checks → page screenshots.
 - [x] Home screen journey map with the 14 stations.
-- [ ] **Checkpoint:** show the owner the pilot and the map; adjust the look before going on.
+- [x] **Checkpoint:** show the owner the pilot and the map; adjust the look before going on.
 ### 3. Episodes (each: design, scenes, More info, questions, sheet, register, checks, screenshots)
-- [ ] Ep 1 The Accident   - [ ] Ep 2 The Claims Desk   - [ ] Ep 3 The Grid
-- [ ] Ep 5 The Horizon    - [ ] Ep 6 The Compass        - [ ] Ep 7 The Cape
-- [ ] Ep 8 The Two Ledgers - [ ] Ep 9 The Price Tag     - [ ] Ep 10 The Fog
-- [ ] Ep 11 The Thousand Futures - [ ] Ep 12 The Balance Sheet - [ ] Ep 13 The Check-up
-- [ ] Ep 14 The Repair Shop
+- [x] Ep 1 The Accident   - [x] Ep 2 The Claims Desk   - [x] Ep 3 The Grid
+- [x] Ep 5 The Horizon    - [x] Ep 6 The Compass        - [x] Ep 7 The Cape
+- [x] Ep 8 The Two Ledgers - [x] Ep 9 The Price Tag     - [x] Ep 10 The Fog
+- [x] Ep 11 The Thousand Futures - [x] Ep 12 The Balance Sheet - [x] Ep 13 The Check-up
+- [x] Ep 14 The Repair Shop
 ### 4. Notebooks (after owner approves the dependencies)
 - [x] `notebooks/requirements.txt` pinned and dated; install guide checked against official docs.
 - [x] One notebook per episode (Tiny Triangle → real `ppauto` triangle → exercise with asserts);
@@ -60,10 +60,10 @@ Added: `notebooks/` (epNN.ipynb, `requirements.txt`, `data/`), `reference/figure
 - [x] The Forum: 15–20 real cases (UAE IFRS 17 claims development tables, CAS data, papers),
       every quote logged with URL and date; model answers.
 - [x] Capstone: full reserve review on a CAS motor company, with held-back outcome.
-- [ ] IFRS 17 and UAE regulatory facts in episode 12 checked against the official texts, dated.
+- [x] IFRS 17 and UAE regulatory facts in episode 12 checked against the official texts, dated.
 ### 6. Release
-- [ ] Page-by-page review (overlaps, More info coverage, term order, figure agreement).
-- [ ] Full check: tests, term check, build, browser sweep; `CHANGELOG.md`.
+- [x] Page-by-page review (overlaps, More info coverage, term order, figure agreement).
+- [x] Full check: tests, term check, build, browser sweep; `CHANGELOG.md`.
 
 ## Discovered Tasks
 - [x] 2026-12-13: rounding rule moved six syllabus figures in the last digit; syllabus synced
@@ -71,6 +71,9 @@ Added: `notebooks/` (epNN.ipynb, `requirements.txt`, `data/`), `reference/figure
       side where they differ (task 4), and episode 4 explains why.
 - [x] 2026-12-13: syllabus had three early terms (ep 3 x2, ep 12); fixed. "claims development
       table" moved to episode 12 (IFRS 17 disclosure).
+
+- [x] 2026-12-13: helpers stopped by the account usage limit; finished by Sonnet helpers from
+      their saved worktrees after the reset (owner: Sonnet/Haiku for delegation, one push at the end).
 
 ## Blocked Tasks
 

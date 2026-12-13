@@ -4,8 +4,10 @@ Start here. This folder is a complete, tested kit for building a visual, film-st
 self-study course on **any subject**. It was used to build a full 14-episode course; that
 course's content has been removed and only the engine, the method and the lessons remain.
 
-**Status:** the engine works (one demo episode, placeholder map, empty glossary, Lab and Forum).
-The new course's subject, syllabus and content are still to be decided and built.
+**Status (2026-12-13):** complete. *Actuarial Reserving with Python* (motor insurance, AED):
+14 episodes, The Lab, The Forum and capstone, The Index, and 14 notebooks. Build with
+`python3 build/build.py` and open `dist/index.html`; notebooks are in `notebooks/`
+(see its README). What changed: `CHANGELOG.md`. Design: `SYLLABUS.md`, `design/`.
 
 ## What is in this folder
 

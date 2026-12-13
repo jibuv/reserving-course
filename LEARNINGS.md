@@ -102,3 +102,31 @@ this engine and method; add a dated entry at the end of every session.
 
 ### Tags
 #figures #rounding #spine #crosscheck
+
+## 2026-12-13 — Full course build with parallel helpers
+
+### What Worked
+- The episode 4 pilot plus a written brief (`design/EPISODE-BRIEF.md`) let helpers build
+  episodes to one standard; the integrator merged with cherry-pick and regenerated the
+  generated figure files instead of resolving their conflicts.
+- Worktree isolation kept half-finished episodes from breaking other builds; after the usage
+  limit stopped every helper, new helpers resumed from the saved worktrees.
+- An automated browser sweep of all 441+ pages caught nothing after per-episode fixes; spot
+  screenshots still found wording and label problems tests cannot see.
+
+### What Didn't
+- Running nine helpers at once hit the account's 5-hour usage limit; waves of four or five are safer.
+- Worktrees inside the project folder got committed as gitlinks once; `.claude/` is now ignored.
+- Helpers shared the scratch screenshot folder at first; each now uses its own.
+
+### User Preferences Surfaced
+- Delegate to Sonnet (Haiku for light work); commit to GitHub once, when everything is done.
+
+### Decisions & Rationale
+- Mack uses Mack's own rule for the last sigma^2 (chainladder `sigma_interpolation="mack"`),
+  matching the package to the digit; the package default (log-linear) is noted.
+- Cash flows from the ladder and reserves from latest x CDF round differently; each scene
+  shows one route and says which.
+
+### Tags
+#integration #helpers #usage-limit #review

@@ -37,14 +37,14 @@ function ep09s8Draw(ctx) {
     const coin = ctx.el("ellipse", { cx, cy, rx: 62, ry: 30, style: "fill:var(--tone-accent);fill-opacity:0.22;stroke:var(--tone-accent);stroke-opacity:0.6;stroke-width:2;transform-box:fill-box;transform-origin:center" });
     return { coin, f: ep09D.to_base[`${y + j}`] };
   });
-  ep09s8State.tri = ep09Triangle(ctx, { values: ep09Inc, tone: "paid", title: "Paid claims, incremental", unit: "AED thousands" });
+  ep09s8State.tri = ep09Triangle(ctx, { values: ep09Inc, tone: "paid", title: "Paid claims", unit: "AED thousands, incremental until re-cumulated" });
   const note = (text, x, y, size = 24, tone = "accent") => {
     const g = ctx.el("g", { style: "opacity:0" });
     sceneText(ctx, g, text, x, y, { size, tone });
     return g;
   };
   ep09s8State.notes.real = note("→ in 2024 money", 590, 88, 28);
-  ep09s8State.notes.cum = note("→ re-cumulated, in 2024 money", 590, 128, 24, "paper");
+  ep09s8State.notes.cum = note("→ re-cumulated, in 2024 money", 590, 88, 28, "paper");
   const f = ctx.el("g", { style: "opacity:0" });
   ep09D.factors.forEach((x, j) => {
     sceneText(ctx, f, `× ${ep09F(x.f)}`, ep09Geo.x + (j + 1) * ep09Geo.w, 516, { anchor: "middle", tone: "factor", size: 26 });
@@ -109,6 +109,7 @@ export const ep09Scene8 = {
       run: async (ctx) => {
         await Promise.all(ep09s8State.coins.map(({ coin }) => sceneFadeOut(ctx, coin, 400)));
         await Promise.all(ep09Observed.map(([y, j]) => ep09Restate(ctx, ep09s8State.tri, y, j, ep09Real[`${y}`][j], ep09RealCum[`${y}`][j], "paid")));
+        await sceneFadeOut(ctx, ep09s8State.notes.real, 250);
         await sceneFadeIn(ctx, ep09s8State.notes.cum, 400);
         await sceneFadeIn(ctx, ep09s8State.notes.factors, 600);
       },

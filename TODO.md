@@ -51,8 +51,8 @@ Added: `notebooks/` (epNN.ipynb, `requirements.txt`, `data/`), `reference/figure
 - [ ] Ep 11 The Thousand Futures - [ ] Ep 12 The Balance Sheet - [ ] Ep 13 The Check-up
 - [ ] Ep 14 The Repair Shop
 ### 4. Notebooks (after owner approves the dependencies)
-- [ ] `notebooks/requirements.txt` pinned and dated; install guide checked against official docs.
-- [ ] One notebook per episode (Tiny Triangle → real `ppauto` triangle → exercise with asserts);
+- [x] `notebooks/requirements.txt` pinned and dated; install guide checked against official docs.
+- [x] One notebook per episode (Tiny Triangle → real `ppauto` triangle → exercise with asserts);
       every notebook runs top to bottom; figures match `bible-figures.json`.
 ### 5. Beyond the episodes
 - [x] The Index (glossary from every sheet; regulatory entries dated).

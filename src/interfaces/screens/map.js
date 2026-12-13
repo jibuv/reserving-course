@@ -11,7 +11,7 @@ import { mapStationDraw } from "./map_station.js";
 import { shelfActionsDraw } from "./shelf_actions.js";
 import { shelfHoverLine } from "./shelf_marks.js";
 import { progressGet } from "../../domain/progress.js";
-import { mapLines, mapStations, mapLegend } from "../../content/course/stations.js";
+import { mapLines, mapStations, mapLegend, mapLegendAt } from "../../content/course/stations.js";
 import { courseTitle, courseSubtitle } from "../../content/course/course_info.js";
 
 /**
@@ -59,9 +59,10 @@ export function mapRender(options) {
 
   const legend = svgEl("g", { class: "map-legend" }, room);
   mapLegend.forEach(([tone, text], i) => {
-    const y = 650 + i * 30;
-    svgEl("line", { class: `map-track map-track-${tone}`, x1: 80, y1: y, x2: 120, y2: y }, legend);
-    svgText(text, { class: "map-legend-text", x: 134, y: y + 7 }, legend);
+    const at = mapLegendAt || { x: 80, y: 650 };
+    const y = at.y + i * 30;
+    svgEl("line", { class: `map-track map-track-${tone}`, x1: at.x, y1: y, x2: at.x + 40, y2: y }, legend);
+    svgText(text, { class: "map-legend-text", x: at.x + 54, y: y + 7 }, legend);
   });
   mapSignsDraw(room, options.onPlace || (() => {}), (line) => { hoverLine.textContent = line; });
   const actions = shelfActionsDraw({ room, onExport: options.onExport || (() => {}), onImport: options.onImport || (() => {}) });

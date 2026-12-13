@@ -1,0 +1,173 @@
+/* worlds.css — the course-wide data colours and the fourteen colour worlds.
+
+   Data colours mean the same thing in every episode (design/visual-design-plan.md):
+   paid teal, case reserve orange, incurred pink, IBNR violet, reserve magenta, ultimate sky,
+   premium sand, factor gold. Every coloured element also carries a text label.
+   Each world sets the stage background and its own accent; the token names follow
+   tokens.css so the quiz, sheet and widgets work in every world. */
+
+:root {
+  --tone-paid: #3DDBB5;
+  --tone-case: #FF9F6B;
+  --tone-incurred: #FFB3C7;
+  --tone-ibnr: #B79CFF;
+  --tone-reserve: #F28CE0;
+  --tone-ultimate: #7FC8FF;
+  --tone-premium: #E8D9A8;
+  --tone-factor: #FFC23D;
+}
+
+
+/* ep01: night asphalt; hazard amber */
+[data-world="ep01"] {
+  --colour-deep-water: #1E2433;
+  --colour-teal: #3DDBB5;
+  --colour-amber: #FFB547;
+  --colour-ember: #FF4F6D;
+  --colour-plum: #B79CFF;
+  --colour-lime-gold: #C8F25A;
+  --tone-accent: #FFB547;
+}
+
+/* ep02: ledger green */
+[data-world="ep02"] {
+  --colour-deep-water: #0F3D33;
+  --colour-teal: #3DDBB5;
+  --colour-amber: #7FE0B5;
+  --colour-ember: #FF4F6D;
+  --colour-plum: #B79CFF;
+  --colour-lime-gold: #C8F25A;
+  --tone-accent: #7FE0B5;
+}
+
+/* ep03: graph-paper indigo */
+[data-world="ep03"] {
+  --colour-deep-water: #1F1D4F;
+  --colour-teal: #3DDBB5;
+  --colour-amber: #9DB4FF;
+  --colour-ember: #FF4F6D;
+  --colour-plum: #B79CFF;
+  --colour-lime-gold: #C8F25A;
+  --tone-accent: #9DB4FF;
+}
+
+/* ep04: deep teal; ladder gold */
+[data-world="ep04"] {
+  --colour-deep-water: #0E4A52;
+  --colour-teal: #3DDBB5;
+  --colour-amber: #FFC23D;
+  --colour-ember: #FF4F6D;
+  --colour-plum: #B79CFF;
+  --colour-lime-gold: #C8F25A;
+  --tone-accent: #FFC23D;
+}
+
+/* ep05: dusk violet; horizon orange */
+[data-world="ep05"] {
+  --colour-deep-water: #2E1F47;
+  --colour-teal: #3DDBB5;
+  --colour-amber: #FF9F6B;
+  --colour-ember: #FF4F6D;
+  --colour-plum: #B79CFF;
+  --colour-lime-gold: #C8F25A;
+  --tone-accent: #FF9F6B;
+}
+
+/* ep06: navy; compass cyan */
+[data-world="ep06"] {
+  --colour-deep-water: #13294B;
+  --colour-teal: #3DDBB5;
+  --colour-amber: #6FD3FF;
+  --colour-ember: #FF4F6D;
+  --colour-plum: #B79CFF;
+  --colour-lime-gold: #C8F25A;
+  --tone-accent: #6FD3FF;
+}
+
+/* ep07: sea blue; sand */
+[data-world="ep07"] {
+  --colour-deep-water: #0D3B57;
+  --colour-teal: #3DDBB5;
+  --colour-amber: #F7D774;
+  --colour-ember: #FF4F6D;
+  --colour-plum: #B79CFF;
+  --colour-lime-gold: #C8F25A;
+  --tone-accent: #F7D774;
+}
+
+/* ep08: oxblood ledger */
+[data-world="ep08"] {
+  --colour-deep-water: #3D1A24;
+  --colour-teal: #3DDBB5;
+  --colour-amber: #F2B5A0;
+  --colour-ember: #FF4F6D;
+  --colour-plum: #B79CFF;
+  --colour-lime-gold: #C8F25A;
+  --tone-accent: #F2B5A0;
+}
+
+/* ep09: forest; price-tag lime */
+[data-world="ep09"] {
+  --colour-deep-water: #1C3A24;
+  --colour-teal: #3DDBB5;
+  --colour-amber: #D8F07A;
+  --colour-ember: #FF4F6D;
+  --colour-plum: #B79CFF;
+  --colour-lime-gold: #C8F25A;
+  --tone-accent: #D8F07A;
+}
+
+/* ep10: slate fog */
+[data-world="ep10"] {
+  --colour-deep-water: #2A3540;
+  --colour-teal: #3DDBB5;
+  --colour-amber: #B8D0E0;
+  --colour-ember: #FF4F6D;
+  --colour-plum: #B79CFF;
+  --colour-lime-gold: #C8F25A;
+  --tone-accent: #B8D0E0;
+}
+
+/* ep11: midnight purple */
+[data-world="ep11"] {
+  --colour-deep-water: #24133F;
+  --colour-teal: #3DDBB5;
+  --colour-amber: #E69CFF;
+  --colour-ember: #FF4F6D;
+  --colour-plum: #B79CFF;
+  --colour-lime-gold: #C8F25A;
+  --tone-accent: #E69CFF;
+}
+
+/* ep12: boardroom walnut; brass */
+[data-world="ep12"] {
+  --colour-deep-water: #3A2A14;
+  --colour-teal: #3DDBB5;
+  --colour-amber: #FFD27A;
+  --colour-ember: #FF4F6D;
+  --colour-plum: #B79CFF;
+  --colour-lime-gold: #C8F25A;
+  --tone-accent: #FFD27A;
+}
+
+/* ep13: clinic blue-green */
+[data-world="ep13"] {
+  --colour-deep-water: #0E3A46;
+  --colour-teal: #3DDBB5;
+  --colour-amber: #7FF0D8;
+  --colour-ember: #FF4F6D;
+  --colour-plum: #B79CFF;
+  --colour-lime-gold: #C8F25A;
+  --tone-accent: #7FF0D8;
+}
+
+/* ep14: workshop graphite; spark orange */
+[data-world="ep14"] {
+  --colour-deep-water: #262626;
+  --colour-teal: #3DDBB5;
+  --colour-amber: #FF7A45;
+  --colour-ember: #FF4F6D;
+  --colour-plum: #B79CFF;
+  --colour-lime-gold: #C8F25A;
+  --tone-accent: #FF7A45;
+}

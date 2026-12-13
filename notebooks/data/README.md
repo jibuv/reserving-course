@@ -12,6 +12,7 @@ what actually happened (the capstone does this).
 - Files downloaded 2026-12-13 from https://www.casact.org/sites/default/files/2021-04/ppauto_pos.csv
   and .../comauto_pos.csv.
 - **Amounts are in US dollars, thousands** (the course's Tiny Triangle is in AED thousands).
+- The ppauto file is Schedule P private passenger auto liability/medical; comauto is commercial auto liability/medical.
 - Columns used: `GRCODE`, `GRNAME`, `AccidentYear`, `DevelopmentLag` (1–10 years),
   `CumPaidLoss_B`, `IncurLoss_B`, `EarnedPremNet_B`.
 - The course's reference company is GRCODE 620 (private passenger auto), chosen because its

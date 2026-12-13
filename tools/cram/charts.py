@@ -104,7 +104,75 @@ def histogram():
     img.save(OUT + "/histogram.png")
 
 
+def timeline():
+    c = F["ep01"]["crash"]
+    import datetime as dt
+    day = lambda s: dt.date.fromisoformat(s)
+    t0, t1 = day("2023-01-01"), day("2026-06-30")
+    W, H = 900, 330
+    img = Image.new("RGB", (W, H), BG)
+    d = ImageDraw.Draw(img)
+    d.text((24, 16), "One crash, two claims (AED): own damage settles fast, injury takes years", fill=INK, font=font(22, True))
+    xs = lambda s: 60 + (day(s) - t0).days / (t1 - t0).days * (W - 120)
+    for yr in (2023, 2024, 2025, 2026):
+        x = xs("%d-01-01" % yr)
+        d.line([(x, 70), (x, H - 80)], fill=GREY, width=1)
+        centred(d, x, H - 72, str(yr), font(20))
+    lanes = {"own_damage": (110, CORAL, "own damage"), "injury": (200, LAV, "injury")}
+    for part, (y, col, name) in lanes.items():
+        evs = [e for e in c["events"] if e["part"] == part]
+        d.line([(xs(evs[0]["date"]), y), (xs(evs[-1]["date"]), y)], fill=col, width=6)
+        d.text((xs(evs[-1]["date"]) + 12, y - 12), name, fill=INK, font=font(20, True))
+        for e in evs:
+            x = xs(e["date"])
+            r = 9 if e["kind"] != "payment" else 12
+            d.ellipse([x - r, y - r, x + r, y + r], fill=NAVY if e["kind"] == "payment" else col)
+    d.text((24, H - 20 - 4), "dots: events · navy: payments · ultimate AED %s" % format(c["ultimate"], ","), fill=INK, font=font(18))
+    img.save(OUT + "/timeline.png")
+
+
+def tailfit():
+    tl = T["tail"]
+    W, H, m = 900, 380, 70
+    img = Image.new("RGB", (W, H), BG)
+    d = ImageDraw.Draw(img)
+    d.text((24, 16), "ln(f − 1) against step k: a straight line, extended past the triangle", fill=INK, font=font(22, True))
+    xs = lambda k: m + (k - 0.5) / 6 * (W - 2 * m)
+    ys = lambda v: 70 + (0.5 - v) / 7.6 * (H - 140)
+    d.line([(xs(0.5), ys(tl["a"] + tl["b"] * 0.5)), (xs(6.3), ys(tl["a"] + tl["b"] * 6.3))], fill=GOLD, width=4)
+    for k, v in zip(tl["x"], tl["ln_excess"]):
+        d.ellipse([xs(k) - 10, ys(v) - 10, xs(k) + 10, ys(v) + 10], fill=NAVY)
+    edge = xs(3.5)
+    d.line([(edge, 60), (edge, H - 60)], fill=CORAL, width=3)
+    d.text((edge + 8, 64), "edge of the triangle", fill=CORAL, font=font(18, True))
+    for k in range(1, 7):
+        centred(d, xs(k), H - 52, "k=%d" % k, font(18))
+    d.text((24, H - 28), "a %.4f · b %.4f · decay e^b %.4f · tail %.4f" % (tl["a"], tl["b"], tl["decay"], tl["tail"]), fill=INK, font=font(20))
+    img.save(OUT + "/tailfit.png")
+
+
+def cashflows():
+    pv = T["pv_end_year"]
+    W, H = 900, 370
+    img = Image.new("RGB", (W, H), BG)
+    d = ImageDraw.Draw(img)
+    d.text((24, 16), "Payments by calendar year and their value today at 3% (AED thousands)", fill=INK, font=font(22, True))
+    scale = 200 / max(t["flow"] for t in pv["terms"])
+    for i, t in enumerate(pv["terms"]):
+        x = 120 + i * 250
+        d.rectangle([x, H - 70 - t["flow"] * scale, x + 70, H - 70], fill=SKY)
+        d.rectangle([x + 80, H - 70 - t["pv"] * scale, x + 150, H - 70], fill=NAVY)
+        centred(d, x + 35, H - 96 - t["flow"] * scale, "%.2f" % t["flow"], font(18, True))
+        centred(d, x + 115, H - 96 - t["pv"] * scale, "%.2f" % t["pv"], font(18, True), NAVY)
+        centred(d, x + 75, H - 60, str(t["year"]), font(20, True))
+    d.text((24, H - 28), "light: paid that year · dark: present value · total %.2f → %.2f" % (sum(t["flow"] for t in pv["terms"]), pv["pv"]), fill=INK, font=font(20))
+    img.save(OUT + "/cashflows.png")
+
+
 journey()
+timeline()
+tailfit()
+cashflows()
 ladder()
 methods()
 histogram()

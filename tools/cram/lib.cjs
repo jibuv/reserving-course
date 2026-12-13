@@ -62,7 +62,7 @@ function columns(left, right) {
 /** The chapter band: a navy block with PART and number, then title and subtitle; then the "in this chapter" strip. */
 function band(number, title, subtitle, inThis) {
   const top = table([new d.TableRow({ children: [
-    cell([p("PART", { color: "C9D6E8", size: 16, bold: true, align: d.AlignmentType.CENTER, after: 0 }), p(String(number), { color: "FFFFFF", size: 52, bold: true, align: d.AlignmentType.CENTER, after: 0 })], 1100, { fill: C.blue, vAlign: d.VerticalAlign.CENTER }),
+    cell([p("CHAPTER", { color: "C9D6E8", size: 14, bold: true, align: d.AlignmentType.CENTER, after: 0 }), p(String(number), { color: "FFFFFF", size: 52, bold: true, align: d.AlignmentType.CENTER, after: 0 })], 1100, { fill: C.blue, vAlign: d.VerticalAlign.CENTER }),
     cell([p(title, { color: "FFFFFF", size: 32, bold: true, after: 20 }), p(subtitle, { color: "C9D6E8", size: 19, italics: true, after: 0 })], W - 1100, { fill: C.navy, vAlign: d.VerticalAlign.CENTER, margins: { top: 120, bottom: 120, left: 220, right: 160 } }),
   ] })], [1100, W - 1100]);
   const w = (W - 1500) / inThis.length;
@@ -76,11 +76,11 @@ function band(number, title, subtitle, inThis) {
 /** Key terms: a navy label row, then pairs of term and definition in two columns. */
 function keyTerms(pairs) {
   const half = Math.ceil(pairs.length / 2);
-  const rows = [new d.TableRow({ children: [cell([p("KEY TERMS   word-for-word from the course", { color: "FFFFFF", size: 15, bold: true, after: 0 })], W, { fill: C.navy, span: 2 })] })];
+  const rows = [new d.TableRow({ cantSplit: true, children: [cell([p("KEY TERMS   word for word from the course", { color: "FFFFFF", size: 15, bold: true, after: 0, keepNext: true })], W, { fill: C.navy, span: 2 })] })];
   const line = { top: none, left: none, right: none, bottom: { style: d.BorderStyle.SINGLE, size: 4, color: C.line } };
   for (let i = 0; i < half; i += 1) {
     const side = (pr) => (pr ? [new d.Paragraph({ children: [...runs(pr[0] + " ", { bold: true, size: 17 }), ...runs(pr[1], { size: 17 })], spacing: { after: 0, line: 240 } })] : [p("", { after: 0 })]);
-    rows.push(new d.TableRow({ children: [cell(side(pairs[i]), W / 2, { borders: line, margins: { top: 50, bottom: 50, left: 100, right: 100 } }), cell(side(pairs[i + half]), W / 2, { borders: line, margins: { top: 50, bottom: 50, left: 100, right: 100 } })] }));
+    rows.push(new d.TableRow({ cantSplit: true, children: [cell(side(pairs[i]), W / 2, { borders: line, margins: { top: 50, bottom: 50, left: 100, right: 100 } }), cell(side(pairs[i + half]), W / 2, { borders: line, margins: { top: 50, bottom: 50, left: 100, right: 100 } })] }));
   }
   return [gap(), table(rows, [W / 2, W / 2])];
 }
@@ -88,8 +88,8 @@ function keyTerms(pairs) {
 /** Check yourself: three questions side by side, with the answers underneath. */
 function check(qs, answers) {
   const w = W / qs.length;
-  const head = new d.TableRow({ children: [cell([p("CHECK YOURSELF", { color: "FFFFFF", size: 15, bold: true, after: 0 })], W, { fill: C.blue, span: qs.length })] });
-  const body = new d.TableRow({ children: qs.map(([q, opts], i) => cell([p(`${i + 1}. ${q}`, { bold: true, size: 17, after: 40 }), p(opts, { size: 16, color: C.grey, after: 0 })], w, { fill: C.paleBlue })) });
+  const head = new d.TableRow({ cantSplit: true, children: [cell([p("CHECK YOURSELF", { color: "FFFFFF", size: 15, bold: true, after: 0, keepNext: true })], W, { fill: C.blue, span: qs.length })] });
+  const body = new d.TableRow({ cantSplit: true, children: qs.map(([q, opts], i) => cell([p(`${i + 1}. ${q}`, { bold: true, size: 17, after: 40, keepNext: true }), p(opts, { size: 16, color: C.grey, after: 0, keepNext: true })], w, { fill: C.paleBlue })) });
   const ans = new d.TableRow({ children: [cell([p(`Answers: ${answers}`, { size: 15, color: C.grey, after: 0 })], W, { fill: C.paleBlue, span: qs.length, margins: { top: 0, bottom: 60, left: 120, right: 120 } })] });
   return [table([head, body, ans], qs.map(() => w))];
 }
@@ -107,3 +107,32 @@ function image(path, widthPx, heightPx) {
 const pageBreak = () => new d.Paragraph({ children: [], pageBreakBefore: true, spacing: { after: 0 } });
 
 module.exports = { d, C, W, FONT, runs, p, bullet, h, cell, table, box, gap, columns, band, keyTerms, check, grid, image, pageBreak, noBorders, none };
+
+/** A code card: monospace lines on a pale grey plate, with a small label. */
+function code(lines, width, label = "PYTHON") {
+  const kids = [new d.Paragraph({ children: [new d.TextRun({ text: label, bold: true, color: C.grey, size: 15, font: FONT, characterSpacing: 30 })], spacing: { after: 30 } }),
+    ...lines.map((l) => new d.Paragraph({ children: [new d.TextRun({ text: l.replace(/ /g, " "), font: "Consolas", size: 16, color: C.ink })], spacing: { after: 0, line: 240 } }))];
+  return table([new d.TableRow({ cantSplit: true, children: [cell(kids, width, { fill: "F2F4F7", borders: { top: none, bottom: none, right: none, left: { style: d.BorderStyle.SINGLE, size: 24, color: C.grey } } })] })], [width]);
+}
+
+/** "You can now": the episode's outcomes as a ticked list, full width. */
+function outcomes(items) {
+  const rows = [new d.TableRow({ cantSplit: true, children: [cell([p("AFTER THIS CHAPTER YOU CAN", { color: "FFFFFF", size: 15, bold: true, after: 0, keepNext: true })], W, { fill: C.green })] }),
+    new d.TableRow({ cantSplit: true, children: [cell(items.map((t) => new d.Paragraph({ children: [new d.TextRun({ text: "✓  ", bold: true, color: C.green, size: 17, font: FONT }), ...runs(t, { size: 17 })], spacing: { after: 30, line: 245 } })), W, { fill: C.paleGreen })] })];
+  return [gap(), table(rows, [W])];
+}
+
+/** The episode's own cheat-sheet lines, word for word, with their notes. */
+function sheetLines(lines) {
+  const half = W / 2;
+  const line = { top: none, left: none, right: none, bottom: { style: d.BorderStyle.SINGLE, size: 4, color: C.line } };
+  const rows = [new d.TableRow({ cantSplit: true, children: [cell([p("THE LINES TO REMEMBER   from the episode’s cheat sheet", { color: "FFFFFF", size: 15, bold: true, after: 0, keepNext: true })], W, { fill: C.amber, span: 2 })] })];
+  for (const l of lines) {
+    rows.push(new d.TableRow({ cantSplit: true, children: [cell([p(l.text, { bold: true, size: 17, after: 0, keepNext: true })], half, { borders: line, margins: { top: 50, bottom: 50, left: 100, right: 100 } }), cell([p(l.note || "", { size: 16, color: C.grey, after: 0 })], half, { borders: line, margins: { top: 50, bottom: 50, left: 100, right: 100 } })] }));
+  }
+  return [gap(), table(rows, [half, half])];
+}
+
+module.exports.code = code;
+module.exports.outcomes = outcomes;
+module.exports.sheetLines = sheetLines;

@@ -1,0 +1,9 @@
+# Libraries for the course notebooks, pinned 2026-12-13 (the course release).
+# If a newer version changes an output, the notebook's check cell says which figure moved;
+# install these exact versions with:  pip install -r requirements.txt
+jupyterlab
+pandas==3.1.2
+numpy==2.5.5
+matplotlib==3.11.2
+chainladder==0.10.1
+scipy==1.18.1

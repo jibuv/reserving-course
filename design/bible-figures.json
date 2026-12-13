@@ -2423,5 +2423,717 @@
    1.0667,
    1.05
   ]
+ },
+ "ep06": {
+  "elr_stops": [
+   60,
+   65,
+   70,
+   75,
+   80,
+   85,
+   90,
+   95,
+   100
+  ],
+  "elr_grid": [
+   {
+    "elr_pct": 60,
+    "elr": 0.6,
+    "rows": [
+     {
+      "year": 2021,
+      "paid": 168,
+      "expected": 150.0,
+      "bf_reserve": 0.0,
+      "bf_ultimate": 168.0,
+      "elr_ultimate": 150.0,
+      "elr_reserve": -18.0,
+      "cl_ultimate": 168.0,
+      "z": 1.0,
+      "unpaid": 0.0
+     },
+     {
+      "year": 2022,
+      "paid": 203,
+      "expected": 168.0,
+      "bf_reserve": 8.0,
+      "bf_ultimate": 211.0,
+      "elr_ultimate": 168.0,
+      "elr_reserve": -35.0,
+      "cl_ultimate": 213.15,
+      "z": 0.9524,
+      "unpaid": 0.0476
+     },
+     {
+      "year": 2023,
+      "paid": 210,
+      "expected": 180.0,
+      "bf_reserve": 24.16,
+      "bf_ultimate": 234.16,
+      "elr_ultimate": 180.0,
+      "elr_reserve": -30.0,
+      "cl_ultimate": 242.55,
+      "z": 0.8658,
+      "unpaid": 0.1342
+     },
+     {
+      "year": 2024,
+      "paid": 160,
+      "expected": 192.0,
+      "bf_reserve": 81.18,
+      "bf_ultimate": 241.18,
+      "elr_ultimate": 192.0,
+      "elr_reserve": 32.0,
+      "cl_ultimate": 277.2,
+      "z": 0.5772,
+      "unpaid": 0.4228
+     }
+    ],
+    "bf_total": 113.34,
+    "elr_total": -51.0
+   },
+   {
+    "elr_pct": 65,
+    "elr": 0.65,
+    "rows": [
+     {
+      "year": 2021,
+      "paid": 168,
+      "expected": 162.5,
+      "bf_reserve": 0.0,
+      "bf_ultimate": 168.0,
+      "elr_ultimate": 162.5,
+      "elr_reserve": -5.5,
+      "cl_ultimate": 168.0,
+      "z": 1.0,
+      "unpaid": 0.0
+     },
+     {
+      "year": 2022,
+      "paid": 203,
+      "expected": 182.0,
+      "bf_reserve": 8.66,
+      "bf_ultimate": 211.66,
+      "elr_ultimate": 182.0,
+      "elr_reserve": -21.0,
+      "cl_ultimate": 213.15,
+      "z": 0.9524,
+      "unpaid": 0.0476
+     },
+     {
+      "year": 2023,
+      "paid": 210,
+      "expected": 195.0,
+      "bf_reserve": 26.17,
+      "bf_ultimate": 236.17,
+      "elr_ultimate": 195.0,
+      "elr_reserve": -15.0,
+      "cl_ultimate": 242.55,
+      "z": 0.8658,
+      "unpaid": 0.1342
+     },
+     {
+      "year": 2024,
+      "paid": 160,
+      "expected": 208.0,
+      "bf_reserve": 87.94,
+      "bf_ultimate": 247.94,
+      "elr_ultimate": 208.0,
+      "elr_reserve": 48.0,
+      "cl_ultimate": 277.2,
+      "z": 0.5772,
+      "unpaid": 0.4228
+     }
+    ],
+    "bf_total": 122.77,
+    "elr_total": 6.5
+   },
+   {
+    "elr_pct": 70,
+    "elr": 0.7,
+    "rows": [
+     {
+      "year": 2021,
+      "paid": 168,
+      "expected": 175.0,
+      "bf_reserve": 0.0,
+      "bf_ultimate": 168.0,
+      "elr_ultimate": 175.0,
+      "elr_reserve": 7.0,
+      "cl_ultimate": 168.0,
+      "z": 1.0,
+      "unpaid": 0.0
+     },
+     {
+      "year": 2022,
+      "paid": 203,
+      "expected": 196.0,
+      "bf_reserve": 9.33,
+      "bf_ultimate": 212.33,
+      "elr_ultimate": 196.0,
+      "elr_reserve": -7.0,
+      "cl_ultimate": 213.15,
+      "z": 0.9524,
+      "unpaid": 0.0476
+     },
+     {
+      "year": 2023,
+      "paid": 210,
+      "expected": 210.0,
+      "bf_reserve": 28.18,
+      "bf_ultimate": 238.18,
+      "elr_ultimate": 210.0,
+      "elr_reserve": 0.0,
+      "cl_ultimate": 242.55,
+      "z": 0.8658,
+      "unpaid": 0.1342
+     },
+     {
+      "year": 2024,
+      "paid": 160,
+      "expected": 224.0,
+      "bf_reserve": 94.71,
+      "bf_ultimate": 254.71,
+      "elr_ultimate": 224.0,
+      "elr_reserve": 64.0,
+      "cl_ultimate": 277.2,
+      "z": 0.5772,
+      "unpaid": 0.4228
+     }
+    ],
+    "bf_total": 132.22,
+    "elr_total": 64.0
+   },
+   {
+    "elr_pct": 75,
+    "elr": 0.75,
+    "rows": [
+     {
+      "year": 2021,
+      "paid": 168,
+      "expected": 187.5,
+      "bf_reserve": 0.0,
+      "bf_ultimate": 168.0,
+      "elr_ultimate": 187.5,
+      "elr_reserve": 19.5,
+      "cl_ultimate": 168.0,
+      "z": 1.0,
+      "unpaid": 0.0
+     },
+     {
+      "year": 2022,
+      "paid": 203,
+      "expected": 210.0,
+      "bf_reserve": 10.0,
+      "bf_ultimate": 213.0,
+      "elr_ultimate": 210.0,
+      "elr_reserve": 7.0,
+      "cl_ultimate": 213.15,
+      "z": 0.9524,
+      "unpaid": 0.0476
+     },
+     {
+      "year": 2023,
+      "paid": 210,
+      "expected": 225.0,
+      "bf_reserve": 30.2,
+      "bf_ultimate": 240.2,
+      "elr_ultimate": 225.0,
+      "elr_reserve": 15.0,
+      "cl_ultimate": 242.55,
+      "z": 0.8658,
+      "unpaid": 0.1342
+     },
+     {
+      "year": 2024,
+      "paid": 160,
+      "expected": 240.0,
+      "bf_reserve": 101.47,
+      "bf_ultimate": 261.47,
+      "elr_ultimate": 240.0,
+      "elr_reserve": 80.0,
+      "cl_ultimate": 277.2,
+      "z": 0.5772,
+      "unpaid": 0.4228
+     }
+    ],
+    "bf_total": 141.67,
+    "elr_total": 121.5
+   },
+   {
+    "elr_pct": 80,
+    "elr": 0.8,
+    "rows": [
+     {
+      "year": 2021,
+      "paid": 168,
+      "expected": 200.0,
+      "bf_reserve": 0.0,
+      "bf_ultimate": 168.0,
+      "elr_ultimate": 200.0,
+      "elr_reserve": 32.0,
+      "cl_ultimate": 168.0,
+      "z": 1.0,
+      "unpaid": 0.0
+     },
+     {
+      "year": 2022,
+      "paid": 203,
+      "expected": 224.0,
+      "bf_reserve": 10.66,
+      "bf_ultimate": 213.66,
+      "elr_ultimate": 224.0,
+      "elr_reserve": 21.0,
+      "cl_ultimate": 213.15,
+      "z": 0.9524,
+      "unpaid": 0.0476
+     },
+     {
+      "year": 2023,
+      "paid": 210,
+      "expected": 240.0,
+      "bf_reserve": 32.21,
+      "bf_ultimate": 242.21,
+      "elr_ultimate": 240.0,
+      "elr_reserve": 30.0,
+      "cl_ultimate": 242.55,
+      "z": 0.8658,
+      "unpaid": 0.1342
+     },
+     {
+      "year": 2024,
+      "paid": 160,
+      "expected": 256.0,
+      "bf_reserve": 108.24,
+      "bf_ultimate": 268.24,
+      "elr_ultimate": 256.0,
+      "elr_reserve": 96.0,
+      "cl_ultimate": 277.2,
+      "z": 0.5772,
+      "unpaid": 0.4228
+     }
+    ],
+    "bf_total": 151.11,
+    "elr_total": 179.0
+   },
+   {
+    "elr_pct": 85,
+    "elr": 0.85,
+    "rows": [
+     {
+      "year": 2021,
+      "paid": 168,
+      "expected": 212.5,
+      "bf_reserve": 0.0,
+      "bf_ultimate": 168.0,
+      "elr_ultimate": 212.5,
+      "elr_reserve": 44.5,
+      "cl_ultimate": 168.0,
+      "z": 1.0,
+      "unpaid": 0.0
+     },
+     {
+      "year": 2022,
+      "paid": 203,
+      "expected": 238.0,
+      "bf_reserve": 11.33,
+      "bf_ultimate": 214.33,
+      "elr_ultimate": 238.0,
+      "elr_reserve": 35.0,
+      "cl_ultimate": 213.15,
+      "z": 0.9524,
+      "unpaid": 0.0476
+     },
+     {
+      "year": 2023,
+      "paid": 210,
+      "expected": 255.0,
+      "bf_reserve": 34.22,
+      "bf_ultimate": 244.22,
+      "elr_ultimate": 255.0,
+      "elr_reserve": 45.0,
+      "cl_ultimate": 242.55,
+      "z": 0.8658,
+      "unpaid": 0.1342
+     },
+     {
+      "year": 2024,
+      "paid": 160,
+      "expected": 272.0,
+      "bf_reserve": 115.0,
+      "bf_ultimate": 275.0,
+      "elr_ultimate": 272.0,
+      "elr_reserve": 112.0,
+      "cl_ultimate": 277.2,
+      "z": 0.5772,
+      "unpaid": 0.4228
+     }
+    ],
+    "bf_total": 160.55,
+    "elr_total": 236.5
+   },
+   {
+    "elr_pct": 90,
+    "elr": 0.9,
+    "rows": [
+     {
+      "year": 2021,
+      "paid": 168,
+      "expected": 225.0,
+      "bf_reserve": 0.0,
+      "bf_ultimate": 168.0,
+      "elr_ultimate": 225.0,
+      "elr_reserve": 57.0,
+      "cl_ultimate": 168.0,
+      "z": 1.0,
+      "unpaid": 0.0
+     },
+     {
+      "year": 2022,
+      "paid": 203,
+      "expected": 252.0,
+      "bf_reserve": 12.0,
+      "bf_ultimate": 215.0,
+      "elr_ultimate": 252.0,
+      "elr_reserve": 49.0,
+      "cl_ultimate": 213.15,
+      "z": 0.9524,
+      "unpaid": 0.0476
+     },
+     {
+      "year": 2023,
+      "paid": 210,
+      "expected": 270.0,
+      "bf_reserve": 36.23,
+      "bf_ultimate": 246.23,
+      "elr_ultimate": 270.0,
+      "elr_reserve": 60.0,
+      "cl_ultimate": 242.55,
+      "z": 0.8658,
+      "unpaid": 0.1342
+     },
+     {
+      "year": 2024,
+      "paid": 160,
+      "expected": 288.0,
+      "bf_reserve": 121.77,
+      "bf_ultimate": 281.77,
+      "elr_ultimate": 288.0,
+      "elr_reserve": 128.0,
+      "cl_ultimate": 277.2,
+      "z": 0.5772,
+      "unpaid": 0.4228
+     }
+    ],
+    "bf_total": 170.0,
+    "elr_total": 294.0
+   },
+   {
+    "elr_pct": 95,
+    "elr": 0.95,
+    "rows": [
+     {
+      "year": 2021,
+      "paid": 168,
+      "expected": 237.5,
+      "bf_reserve": 0.0,
+      "bf_ultimate": 168.0,
+      "elr_ultimate": 237.5,
+      "elr_reserve": 69.5,
+      "cl_ultimate": 168.0,
+      "z": 1.0,
+      "unpaid": 0.0
+     },
+     {
+      "year": 2022,
+      "paid": 203,
+      "expected": 266.0,
+      "bf_reserve": 12.66,
+      "bf_ultimate": 215.66,
+      "elr_ultimate": 266.0,
+      "elr_reserve": 63.0,
+      "cl_ultimate": 213.15,
+      "z": 0.9524,
+      "unpaid": 0.0476
+     },
+     {
+      "year": 2023,
+      "paid": 210,
+      "expected": 285.0,
+      "bf_reserve": 38.25,
+      "bf_ultimate": 248.25,
+      "elr_ultimate": 285.0,
+      "elr_reserve": 75.0,
+      "cl_ultimate": 242.55,
+      "z": 0.8658,
+      "unpaid": 0.1342
+     },
+     {
+      "year": 2024,
+      "paid": 160,
+      "expected": 304.0,
+      "bf_reserve": 128.53,
+      "bf_ultimate": 288.53,
+      "elr_ultimate": 304.0,
+      "elr_reserve": 144.0,
+      "cl_ultimate": 277.2,
+      "z": 0.5772,
+      "unpaid": 0.4228
+     }
+    ],
+    "bf_total": 179.44,
+    "elr_total": 351.5
+   },
+   {
+    "elr_pct": 100,
+    "elr": 1,
+    "rows": [
+     {
+      "year": 2021,
+      "paid": 168,
+      "expected": 250.0,
+      "bf_reserve": 0.0,
+      "bf_ultimate": 168.0,
+      "elr_ultimate": 250.0,
+      "elr_reserve": 82.0,
+      "cl_ultimate": 168.0,
+      "z": 1.0,
+      "unpaid": 0.0
+     },
+     {
+      "year": 2022,
+      "paid": 203,
+      "expected": 280.0,
+      "bf_reserve": 13.33,
+      "bf_ultimate": 216.33,
+      "elr_ultimate": 280.0,
+      "elr_reserve": 77.0,
+      "cl_ultimate": 213.15,
+      "z": 0.9524,
+      "unpaid": 0.0476
+     },
+     {
+      "year": 2023,
+      "paid": 210,
+      "expected": 300.0,
+      "bf_reserve": 40.26,
+      "bf_ultimate": 250.26,
+      "elr_ultimate": 300.0,
+      "elr_reserve": 90.0,
+      "cl_ultimate": 242.55,
+      "z": 0.8658,
+      "unpaid": 0.1342
+     },
+     {
+      "year": 2024,
+      "paid": 160,
+      "expected": 320.0,
+      "bf_reserve": 135.3,
+      "bf_ultimate": 295.3,
+      "elr_ultimate": 320.0,
+      "elr_reserve": 160.0,
+      "cl_ultimate": 277.2,
+      "z": 0.5772,
+      "unpaid": 0.4228
+     }
+    ],
+    "bf_total": 188.89,
+    "elr_total": 409.0
+   }
+  ],
+  "shift": {
+   "from_pct": 80,
+   "to_pct": 90,
+   "rows": [
+    {
+     "year": 2021,
+     "elr": 25.0,
+     "bf": 0.0,
+     "cl": 0,
+     "wrong_z": 25.0,
+     "unpaid": 0.0,
+     "z": 1.0
+    },
+    {
+     "year": 2022,
+     "elr": 28.0,
+     "bf": 1.34,
+     "cl": 0,
+     "wrong_z": 26.67,
+     "unpaid": 0.0476,
+     "z": 0.9524
+    },
+    {
+     "year": 2023,
+     "elr": 30.0,
+     "bf": 4.02,
+     "cl": 0,
+     "wrong_z": 25.97,
+     "unpaid": 0.1342,
+     "z": 0.8658
+    },
+    {
+     "year": 2024,
+     "elr": 32.0,
+     "bf": 13.53,
+     "cl": 0,
+     "wrong_z": 18.47,
+     "unpaid": 0.4228,
+     "z": 0.5772
+    }
+   ],
+   "bf_total": 18.89,
+   "elr_total": 115.0
+  },
+  "noise": {
+   "latest": 160,
+   "noisy": 170,
+   "cdf": 1.7325,
+   "ultimate": 277.2,
+   "noisy_ultimate": 294.53,
+   "change": 17.33
+  },
+  "d2": {
+   "year": 2023,
+   "cdf": 1.155,
+   "z": 0.8658,
+   "unpaid": 0.1342,
+   "premium": 300,
+   "expected": 240.0,
+   "right": 32.21,
+   "used_developed": 207.79,
+   "no_elr": 40.26,
+   "cl_reserve": 32.55,
+   "elr_reserve": 30.0
+  },
+  "proof": [
+   {
+    "year": 2021,
+    "z": 1.0,
+    "cl_ultimate": 168.0,
+    "z_cl": 168.0,
+    "paid": 168,
+    "unpaid": 0.0,
+    "expected": 200.0,
+    "bf_reserve": 0.0,
+    "bf_ultimate": 168.0
+   },
+   {
+    "year": 2022,
+    "z": 0.9524,
+    "cl_ultimate": 213.15,
+    "z_cl": 203.0,
+    "paid": 203,
+    "unpaid": 0.0476,
+    "expected": 224.0,
+    "bf_reserve": 10.66,
+    "bf_ultimate": 213.66
+   },
+   {
+    "year": 2023,
+    "z": 0.8658,
+    "cl_ultimate": 242.55,
+    "z_cl": 210.0,
+    "paid": 210,
+    "unpaid": 0.1342,
+    "expected": 240.0,
+    "bf_reserve": 32.21,
+    "bf_ultimate": 242.21
+   },
+   {
+    "year": 2024,
+    "z": 0.5772,
+    "cl_ultimate": 277.2,
+    "z_cl": 160.0,
+    "paid": 160,
+    "unpaid": 0.4228,
+    "expected": 256.0,
+    "bf_reserve": 108.24,
+    "bf_ultimate": 268.24
+   }
+  ],
+  "benktander_blend": {
+   "year": 2024,
+   "unpaid": 0.4228,
+   "unpaid_sq": 0.1788,
+   "weight": 0.8212,
+   "part_cl": 227.64,
+   "part_elr": 45.77,
+   "ultimate": 273.41
+  },
+  "benktander_steps": [
+   {
+    "prior": 256.0,
+    "reserve": 108.24,
+    "ultimate": 268.24
+   },
+   {
+    "prior": 268.24,
+    "reserve": 113.41,
+    "ultimate": 273.41
+   },
+   {
+    "prior": 273.41,
+    "reserve": 115.6,
+    "ultimate": 275.6
+   },
+   {
+    "prior": 275.6,
+    "reserve": 116.52,
+    "ultimate": 276.52
+   },
+   {
+    "prior": 276.52,
+    "reserve": 116.91,
+    "ultimate": 276.91
+   },
+   {
+    "prior": 276.91,
+    "reserve": 117.08,
+    "ultimate": 277.08
+   }
+  ],
+  "circular": {
+   "year": 2024,
+   "elr_pct": 86.6,
+   "prior": 277.2,
+   "unpaid": 0.4228,
+   "reserve": 117.2,
+   "cl_reserve": 117.2
+  },
+  "experience": {
+   "year": 2024,
+   "paid": 200,
+   "cl_ultimate": 346.5,
+   "bf_reserve": 108.24,
+   "bf_ultimate": 308.24
+  },
+  "unreported": [
+   {
+    "year": 2021,
+    "cdf": 1.0,
+    "reported": 1.0,
+    "unreported": 0.0
+   },
+   {
+    "year": 2022,
+    "cdf": 1.0118,
+    "reported": 0.9883,
+    "unreported": 0.0117
+   },
+   {
+    "year": 2023,
+    "cdf": 1.0681,
+    "reported": 0.9362,
+    "unreported": 0.0638
+   },
+   {
+    "year": 2024,
+    "cdf": 1.3885,
+    "reported": 0.7202,
+    "unreported": 0.2798
+   }
+  ]
  }
 }

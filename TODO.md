@@ -57,7 +57,7 @@ Added: `notebooks/` (epNN.ipynb, `requirements.txt`, `data/`), `reference/figure
 ### 5. Beyond the episodes
 - [ ] The Index (glossary from every sheet; regulatory entries dated).
 - [x] The Lab: 4 build-from-scratch exercises; 4 hands-on guides.
-- [ ] The Forum: 15–20 real cases (UAE IFRS 17 claims development tables, CAS data, papers),
+- [x] The Forum: 15–20 real cases (UAE IFRS 17 claims development tables, CAS data, papers),
       every quote logged with URL and date; model answers.
 - [ ] Capstone: full reserve review on a CAS motor company, with held-back outcome.
 - [ ] IFRS 17 and UAE regulatory facts in episode 12 checked against the official texts, dated.

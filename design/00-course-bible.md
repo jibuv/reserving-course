@@ -30,8 +30,10 @@ to accident year 2023 of the Tiny Triangle. The course follows that claim from t
 through reporting and the first case estimate, its payments, the reserving review that has to
 estimate everything still unknown, to the board's reserve report and a year of monitoring.
 
-The crash is **AY2023's typical claim**; its own amounts are never added into the Tiny
-Triangle figures (it is one of the 30 AY2023 claims, shown only as a story thread).
+The crash is an **illustration kept apart from the Tiny Triangle**: its amounts (AED 133,400
+in all, mostly the injury award; `bibleFigures.ep01.crash`) are never added into the book's
+figures, and it is far larger than the book's average claim (about AED 7,800). It is a story
+thread, not a row of the table.
 
 | Line | Stations (episode) | What the line means |
 |---|---|---|

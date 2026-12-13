@@ -29,3 +29,17 @@ test("source labels and concepts fit on the heading line together", () => {
     }
   }
 });
+
+import { forumCapstone } from "../../../../src/content/forum/forum.js";
+
+test("the capstone plays and its check marks its own answers right", () => {
+  assert.ok(forumCapstone && forumCapstone.scenes.length >= 8);
+  for (const beat of forumCapstone.scenes.flatMap((s) => s.beats)) {
+    assert.ok(beat.caption.split(/\s+/).length <= 32, beat.caption);
+    assert.ok(!/undefined|NaN/.test(beat.caption), beat.caption);
+  }
+  for (const make of forumCapstone.quiz) {
+    const q = make(rngCreate(3));
+    assert.equal(quizMark(q, q.answer).correct, true, q.id);
+  }
+});

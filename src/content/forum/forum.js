@@ -10,6 +10,7 @@
  */
 
 import { forumQ01, forumQ02, forumQ03, forumQ04, forumQ05, forumQ06, forumQ07, forumQ08 } from "./cases_a.js";
+import { capstoneEpisode } from "./capstone.js";
 import { forumQ09, forumQ10, forumQ11, forumQ12, forumQ13, forumQ14, forumQ15, forumQ16, forumQ17, forumQ18, forumQ19, forumQ20 } from "./cases_b.js";
 
 /** One case file: an episode with no scenes, only sourced questions. */
@@ -30,4 +31,4 @@ export const forumCaseFiles = [
 ];
 
 /** The capstone episode, or null until it is built. */
-export const forumCapstone = null;
+export const forumCapstone = capstoneEpisode;

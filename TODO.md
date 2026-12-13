@@ -6,6 +6,8 @@ HTML file (episodes, quizzes, cheat sheets, The Index, The Lab, The Forum, capst
 plus one Jupyter notebook per episode.
 
 ## Owner decisions
+- 2026-12-13: owner asked to carry on to the full course without stopping at the pilot
+  checkpoint; the pilot still comes first and sets the pattern for the other episodes.
 - 2026-12-13: syllabus accepted as reviewed; Tiny Triangle changed so the 12→24 ratios vary
   (paid at 12: AY2022 125, AY2023 135; headline figures unchanged).
 - 2026-12-13: planted puzzles kept as teaching points (AY2021 "closed" with case reserves
@@ -34,9 +36,9 @@ Added: `notebooks/` (epNN.ipynb, `requirements.txt`, `data/`), `reference/figure
       shown products use shown rounded inputs).
 - [x] Concept spine `tools/checks/spine.py` from `SYLLABUS.md` section 14; run `term_order.py`
       on `SYLLABUS.md` itself to catch early terms.
-- [ ] Course bible `design/00-course-bible.md`: story and map (14 stations), the Tiny Triangle,
+- [x] Course bible `design/00-course-bible.md`: story and map (14 stations), the Tiny Triangle,
       figures by episode, plants (section 4 puzzles), rounding rule.
-- [ ] Visual design plan: 14 colour worlds, motion rules, layout zones.
+- [x] Visual design plan: 14 colour worlds, motion rules, layout zones.
 ### 2. Pilot and early look
 - [ ] Episode 4 (The Ladder) as the pilot: module design → scenes → More info → questions →
       sheet → register → checks → page screenshots.

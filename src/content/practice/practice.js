@@ -8,9 +8,10 @@
  */
 
 import { labGuides } from "./guides.js";
+import { labExercises } from "./labs.js";
 
 /** The build-from-scratch exercises, in order. */
-export const practiceEpisodes = [];
+export const practiceEpisodes = labExercises;
 
 /** The hands-on guides, in order. */
 export const practiceGuides = labGuides;

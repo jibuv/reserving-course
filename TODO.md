@@ -56,7 +56,7 @@ Added: `notebooks/` (epNN.ipynb, `requirements.txt`, `data/`), `reference/figure
       every notebook runs top to bottom; figures match `bible-figures.json`.
 ### 5. Beyond the episodes
 - [ ] The Index (glossary from every sheet; regulatory entries dated).
-- [ ] The Lab: 4 build-from-scratch exercises; 4 hands-on guides.
+- [x] The Lab: 4 build-from-scratch exercises; 4 hands-on guides.
 - [ ] The Forum: 15–20 real cases (UAE IFRS 17 claims development tables, CAS data, papers),
       every quote logged with URL and date; model answers.
 - [ ] Capstone: full reserve review on a CAS motor company, with held-back outcome.

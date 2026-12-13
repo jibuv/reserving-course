@@ -55,11 +55,11 @@ Added: `notebooks/` (epNN.ipynb, `requirements.txt`, `data/`), `reference/figure
 - [ ] One notebook per episode (Tiny Triangle → real `ppauto` triangle → exercise with asserts);
       every notebook runs top to bottom; figures match `bible-figures.json`.
 ### 5. Beyond the episodes
-- [ ] The Index (glossary from every sheet; regulatory entries dated).
+- [x] The Index (glossary from every sheet; regulatory entries dated).
 - [x] The Lab: 4 build-from-scratch exercises; 4 hands-on guides.
 - [x] The Forum: 15–20 real cases (UAE IFRS 17 claims development tables, CAS data, papers),
       every quote logged with URL and date; model answers.
-- [ ] Capstone: full reserve review on a CAS motor company, with held-back outcome.
+- [x] Capstone: full reserve review on a CAS motor company, with held-back outcome.
 - [ ] IFRS 17 and UAE regulatory facts in episode 12 checked against the official texts, dated.
 ### 6. Release
 - [ ] Page-by-page review (overlaps, More info coverage, term order, figure agreement).

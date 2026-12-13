@@ -1,0 +1,796 @@
+[
+ {
+  "term": "a priori",
+  "episode": 6,
+  "definition": "An assumption set in advance of the claims data, such as the expected loss ratio from pricing. It is used when the data for a year says little.",
+  "aliases": []
+ },
+ {
+  "term": "A vs E",
+  "episode": 13,
+  "definition": "Actual versus expected: a comparison of the payments or movements that really arrived in a period against those the chosen pattern predicted. A gap signals noise or a change.",
+  "aliases": [
+   "actual versus expected"
+  ]
+ },
+ {
+  "term": "accident year",
+  "episode": 2,
+  "definition": "The year in which the accident happened, with all claims from that year grouped together however late they are reported or paid. Grouping this way matches claims to that year's exposure.",
+  "aliases": []
+ },
+ {
+  "term": "actual versus expected",
+  "episode": 13,
+  "definition": "Comparing what actually happened in a period with what the reserving pattern predicted, usually for payments or incurred movements. It is the basis of monitoring reserves.",
+  "aliases": [
+   "A vs E"
+  ]
+ },
+ {
+  "term": "adverse development",
+  "episode": 13,
+  "definition": "When past years cost more than was reserved, so the reserve must be increased and profit falls. It is the opposite of favourable development.",
+  "aliases": []
+ },
+ {
+  "term": "age-to-age factor",
+  "episode": 4,
+  "definition": "The chosen multiple of how much claims grow from one development age to the next, selected from the link ratios. It is the factor the chain ladder uses.",
+  "aliases": []
+ },
+ {
+  "term": "age-to-age ratio",
+  "episode": 3,
+  "definition": "Another name for a link ratio: the amount at one development age divided by the amount at the age before, for the same accident year.",
+  "aliases": [
+   "link ratio"
+  ]
+ },
+ {
+  "term": "ALAE",
+  "episode": 12,
+  "definition": "Allocated loss adjustment expense: costs tied to a specific claim, such as legal fees or investigation costs, which belong in the reserve alongside the claim itself.",
+  "aliases": [
+   "allocated loss adjustment expense"
+  ]
+ },
+ {
+  "term": "average cost per claim",
+  "episode": 9,
+  "definition": "Total claims cost divided by the number of claims in the same group, which is the same idea as severity. It is used when projecting ultimate costs.",
+  "aliases": [
+   "severity"
+  ]
+ },
+ {
+  "term": "back-testing",
+  "episode": 13,
+  "definition": "Checking a method by using it on an old valuation to predict the position, then comparing the prediction with what actually happened later.",
+  "aliases": []
+ },
+ {
+  "term": "Benktander",
+  "episode": 6,
+  "definition": "A method that repeats Bornhuetter-Ferguson, using its result as the new prior, so the ultimate moves part of the way back towards the chain ladder. It sits between the two.",
+  "aliases": []
+ },
+ {
+  "term": "Berquist-Sherman",
+  "episode": 8,
+  "definition": "A set of adjustments that restate a triangle to today's case-reserve adequacy or settlement rate, so that old and new years are compared on the same basis.",
+  "aliases": [
+   "Berquist-Sherman adjustment"
+  ]
+ },
+ {
+  "term": "best estimate",
+  "episode": 12,
+  "definition": "The probability-weighted average of the possible outcomes for the reserve, with no extra allowance for uncertainty. Many frameworks add a margin on top of this figure.",
+  "aliases": []
+ },
+ {
+  "term": "bootstrap",
+  "episode": 11,
+  "definition": "A simulation method that resamples the residuals of a fitted model to build many pseudo-triangles, refits each one and records its reserve. The spread of results shows the uncertainty.",
+  "aliases": []
+ },
+ {
+  "term": "Bornhuetter-Ferguson",
+  "episode": 6,
+  "definition": "A method that keeps what has already been paid and applies an expected loss ratio only to the share still unpaid. It suits young years, where the chain ladder is unstable.",
+  "aliases": [
+   "BF"
+  ]
+ },
+ {
+  "term": "business mix",
+  "episode": 14,
+  "definition": "The mix of different types of policies or customers in a book, which can change over time. A change in mix can distort the triangle and make old patterns misleading.",
+  "aliases": []
+ },
+ {
+  "term": "calendar year",
+  "episode": 2,
+  "definition": "The year in which something happens, whichever accident year the claim belongs to. A diagonal of a triangle is one calendar year, so year-wide changes show up along it.",
+  "aliases": []
+ },
+ {
+  "term": "calendar-year effect",
+  "episode": 3,
+  "definition": "A change that hits all accident years in the same calendar year, such as inflation, a new claims system or a court ruling. It shows as a diagonal out of line with the others.",
+  "aliases": []
+ },
+ {
+  "term": "Cape Cod",
+  "episode": 7,
+  "definition": "A method that estimates one loss ratio from all years pooled, using paid claims and used-up premium, rather than assuming a loss ratio. It is then applied through a Bornhuetter-Ferguson style calculation.",
+  "aliases": [
+   "Stanard-Bühlmann"
+  ]
+ },
+ {
+  "term": "case reserve",
+  "episode": 1,
+  "definition": "The amount a claims handler sets aside for a reported claim, based on their estimate of what it will cost to settle. It is the reserve on known claims.",
+  "aliases": []
+ },
+ {
+  "term": "case reserve adequacy",
+  "episode": 8,
+  "definition": "Whether the amounts set aside on open claims are enough, too high or too low, compared with what those claims finally cost. Changes in adequacy distort the triangles.",
+  "aliases": []
+ },
+ {
+  "term": "case reserve strengthening",
+  "episode": 8,
+  "definition": "A deliberate or gradual increase in case reserves on open claims, which often makes incurred figures jump. It can mislead the chain ladder by making years look different.",
+  "aliases": []
+ },
+ {
+  "term": "cash-flow pattern",
+  "episode": 12,
+  "definition": "The timing of when a reserve will be paid out over future calendar years, shown as the share paid in each year. It is the input needed to discount the reserve.",
+  "aliases": []
+ },
+ {
+  "term": "catastrophe loss",
+  "episode": 14,
+  "definition": "A loss from one large event, such as a severe storm or flood, that hits many claims at once. It is often treated separately because it distorts the normal pattern.",
+  "aliases": []
+ },
+ {
+  "term": "CDF",
+  "episode": 4,
+  "definition": "Cumulative development factor: the product of all the age-to-age factors from one development age to the end, used to project the latest value to its ultimate.",
+  "aliases": [
+   "cumulative development factor"
+  ]
+ },
+ {
+  "term": "chain ladder",
+  "episode": 4,
+  "definition": "The most common reserving method. It assumes each accident year will develop like the average past pattern, so the latest value is multiplied up by cumulative factors to an ultimate.",
+  "aliases": []
+ },
+ {
+  "term": "claim count",
+  "episode": 9,
+  "definition": "The number of claims in a triangle, reported or closed, by accident year and development age. Counts are used to project how many claims will eventually arise.",
+  "aliases": []
+ },
+ {
+  "term": "claim lifecycle",
+  "episode": 1,
+  "definition": "The stages a claim passes through: the accident happens, the claim is reported, a case estimate is set, payments are made and the claim is settled, perhaps reopened later.",
+  "aliases": []
+ },
+ {
+  "term": "claims development table",
+  "episode": 12,
+  "definition": "A table, published in annual reports, showing how the reserves for past accident years have changed over time compared with the first estimates.",
+  "aliases": []
+ },
+ {
+  "term": "claims inflation",
+  "episode": 9,
+  "definition": "The rise in the average cost of a claim over time, driven by things like court awards and repair costs. It differs from general price inflation.",
+  "aliases": []
+ },
+ {
+  "term": "coefficient of variation",
+  "episode": 10,
+  "definition": "The standard error divided by the estimate, shown as a percentage. It measures uncertainty relative to size, so a young year can have a large standard error but a small coefficient of variation.",
+  "aliases": []
+ },
+ {
+  "term": "cost of capital",
+  "episode": 12,
+  "definition": "Under Solvency II, the extra return investors need for holding capital against the risk that a reserve is wrong. It is the basis of one common risk margin.",
+  "aliases": []
+ },
+ {
+  "term": "credibility",
+  "episode": 6,
+  "definition": "How much weight an estimate deserves against other information. Young years carry little credibility, so they lean more on a prior expectation such as an expected loss ratio.",
+  "aliases": []
+ },
+ {
+  "term": "cumulative",
+  "episode": 2,
+  "definition": "A running total of everything paid, reserved or reported to date for a cell, so each value includes all earlier amounts. A cumulative triangle holds these totals.",
+  "aliases": []
+ },
+ {
+  "term": "cumulative development factor",
+  "episode": 4,
+  "definition": "Cumulative development factor, or CDF: the product of all the age-to-age factors from one age to the end, used to project the latest value to its ultimate.",
+  "aliases": [
+   "CDF"
+  ]
+ },
+ {
+  "term": "curve fitting",
+  "episode": 5,
+  "definition": "Drawing a smooth mathematical curve through observed factors or development, so that the tail and gaps can be estimated from a pattern rather than guessed.",
+  "aliases": []
+ },
+ {
+  "term": "decay factor",
+  "episode": 7,
+  "definition": "A number between zero and one that reduces the weight of older years when they are pooled, so nearby years count for more than distant ones.",
+  "aliases": []
+ },
+ {
+  "term": "deflate",
+  "episode": 9,
+  "definition": "To restate amounts paid at different times in the money of one base year, removing inflation with an index. A triangle is restated, projected, then re-inflated to each payment year.",
+  "aliases": []
+ },
+ {
+  "term": "development age",
+  "episode": 2,
+  "definition": "How old an origin period is at a valuation, counted in months from the start of that period. It shows how far the claims have developed since they began.",
+  "aliases": []
+ },
+ {
+  "term": "development curve",
+  "episode": 3,
+  "definition": "A line showing how claims grow at each development age, with one line per accident year. Comparing the lines shows whether development is steady, faster or slower.",
+  "aliases": []
+ },
+ {
+  "term": "development period",
+  "episode": 2,
+  "definition": "The time between two neighbouring development ages, such as the first and second years of a triangle. Each development period has its own age-to-age factor.",
+  "aliases": []
+ },
+ {
+  "term": "diagonal",
+  "episode": 2,
+  "definition": "The cells of a triangle that belong to one calendar year, forming a line from top right to bottom left. Everything booked in that single year sits on one diagonal.",
+  "aliases": []
+ },
+ {
+  "term": "discounting",
+  "episode": 12,
+  "definition": "Reducing a future payment to its value today, because money paid later is worth less now. Discounting turns an undiscounted reserve into a present value.",
+  "aliases": []
+ },
+ {
+  "term": "dispersion parameter",
+  "episode": 11,
+  "definition": "A number that sets how much more spread the data shows than a simple count model predicts, scaling the variance in the model. It is estimated from the residuals.",
+  "aliases": []
+ },
+ {
+  "term": "distribution of reserves",
+  "episode": 11,
+  "definition": "The full range of possible reserve outcomes and how likely each one is, usually shown as a histogram or in percentiles. It shows the uncertainty, not just the central figure.",
+  "aliases": []
+ },
+ {
+  "term": "duration",
+  "episode": 12,
+  "definition": "The weighted average time until the reserve is paid, where each payment counts in proportion to its size. It measures how long the liability lasts on average.",
+  "aliases": []
+ },
+ {
+  "term": "ELR",
+  "episode": 6,
+  "definition": "Expected loss ratio: the expected claims as a share of premium, set in advance from pricing or past years, and used to estimate the ultimate for young years.",
+  "aliases": [
+   "expected loss ratio"
+  ]
+ },
+ {
+  "term": "ELR method",
+  "episode": 6,
+  "definition": "A reserving method that takes the ultimate as the expected loss ratio times the premium, then subtracts what has been paid. It ignores the actual claims data for the year.",
+  "aliases": []
+ },
+ {
+  "term": "expected loss ratio",
+  "episode": 6,
+  "definition": "The loss ratio expected before claims emerge, meaning expected claims as a share of premium. It is set in advance from pricing or past years and used for young years.",
+  "aliases": [
+   "ELR"
+  ]
+ },
+ {
+  "term": "exponential decay",
+  "episode": 5,
+  "definition": "A curve in which each development period's extra development is a fixed share of the one before, shrinking steadily towards zero. It is used to extend development past the triangle.",
+  "aliases": []
+ },
+ {
+  "term": "favourable development",
+  "episode": 13,
+  "definition": "When reserves for past years turn out to be more than enough, so actual costs come in below the estimate and profit rises. It is the opposite of adverse development.",
+  "aliases": []
+ },
+ {
+  "term": "frequency",
+  "episode": 9,
+  "definition": "The number of claims per unit of exposure, such as per insured vehicle in a year. Frequency and severity together make up the total cost of claims.",
+  "aliases": []
+ },
+ {
+  "term": "frequency-severity method",
+  "episode": 9,
+  "definition": "A projection that forecasts the ultimate claim count and the ultimate average cost per claim separately, then multiplies them to give the ultimate cost.",
+  "aliases": []
+ },
+ {
+  "term": "generalised linear model",
+  "episode": 11,
+  "definition": "Generalised linear model, or GLM: a flexible regression that relates a mean to effects through a link function, used to model reserves by year and age.",
+  "aliases": [
+   "GLM"
+  ]
+ },
+ {
+  "term": "GLM",
+  "episode": 11,
+  "definition": "Generalised linear model: a regression that links an outcome to effects such as accident year and development year, combining them through a link function.",
+  "aliases": [
+   "generalised linear model"
+  ]
+ },
+ {
+  "term": "heatmap",
+  "episode": 3,
+  "definition": "A chart that colours each cell of a triangle by its value, so that out-of-line rows, columns and diagonals stand out at a glance.",
+  "aliases": []
+ },
+ {
+  "term": "IBNER",
+  "episode": 1,
+  "definition": "Incurred but not enough reported (IBNER): the extra cost still to come on claims already known, because estimates on open claims tend to be revised as they develop.",
+  "aliases": [
+   "incurred but not enough reported"
+  ]
+ },
+ {
+  "term": "IBNR",
+  "episode": 1,
+  "definition": "Incurred but not reported: the cost of claims that have happened but are not yet known to the insurer. In practice the word often covers IBNER and pure IBNR together.",
+  "aliases": [
+   "incurred but not reported"
+  ]
+ },
+ {
+  "term": "incremental",
+  "episode": 2,
+  "definition": "The amount that arrives in one development period, such as the new payments in one year, rather than the total to date. An incremental triangle holds these single-period amounts.",
+  "aliases": []
+ },
+ {
+  "term": "incurred",
+  "episode": 1,
+  "definition": "Paid plus case reserves: the cost of claims known so far, including the estimated cost of open claims. It is faster than paid but depends on claims handlers' judgement.",
+  "aliases": []
+ },
+ {
+  "term": "index",
+  "episode": 9,
+  "definition": "A series of numbers that tracks price or cost levels over time against a base period. It is used to restate amounts into today's money when adjusting for inflation.",
+  "aliases": []
+ },
+ {
+  "term": "inverse power curve",
+  "episode": 5,
+  "definition": "A decay curve whose shape follows a power of time, a different shape from exponential decay that often gives a longer tail. It is another way to extend development past the triangle.",
+  "aliases": []
+ },
+ {
+  "term": "large loss",
+  "episode": 14,
+  "definition": "A single claim far bigger than the normal range, which can distort factors and the reserve. Large losses are often projected separately from ordinary claims.",
+  "aliases": []
+ },
+ {
+  "term": "least squares",
+  "episode": 5,
+  "definition": "A way of fitting a line or curve by making the total of the squared gaps between the points and the line as small as possible. It sits behind most curve fitting.",
+  "aliases": []
+ },
+ {
+  "term": "link ratio",
+  "episode": 3,
+  "definition": "The amount at one development age divided by the amount at the previous age for the same accident year. It shows one year's growth over one development period.",
+  "aliases": [
+   "age-to-age ratio"
+  ]
+ },
+ {
+  "term": "log link",
+  "episode": 11,
+  "definition": "In a generalised linear model, the rule that effects multiply rather than add, achieved by working on a logarithmic scale. It keeps every projected amount positive.",
+  "aliases": []
+ },
+ {
+  "term": "logarithm",
+  "episode": 5,
+  "definition": "A mathematical function that turns multiplication into addition and can turn some curves into straight lines, which are easier to fit. It is used on decay curves.",
+  "aliases": []
+ },
+ {
+  "term": "long-tail",
+  "episode": 1,
+  "definition": "A line of business where claims can take many years to settle, so reserves stay open and development is large. Third-party bodily injury is an example.",
+  "aliases": []
+ },
+ {
+  "term": "lower triangle",
+  "episode": 4,
+  "definition": "The empty cells below the known data in a triangle, which represent amounts still to come. The chain ladder fills them with projected amounts.",
+  "aliases": []
+ },
+ {
+  "term": "Mack model",
+  "episode": 10,
+  "definition": "A statistical version of the chain ladder that gives a standard error for each year and in total, splitting uncertainty into process error and parameter error.",
+  "aliases": [
+   "Mack"
+  ]
+ },
+ {
+  "term": "mean squared error",
+  "episode": 10,
+  "definition": "The average of the squared gaps between an estimate and the true outcome, combining spread and bias. Its square root gives the standard error of the reserve.",
+  "aliases": []
+ },
+ {
+  "term": "Munich chain ladder",
+  "episode": 8,
+  "definition": "A method that projects paid and incurred together, using the ratio between them to pull the two projections towards each other so they do not disagree.",
+  "aliases": []
+ },
+ {
+  "term": "negative incremental",
+  "episode": 14,
+  "definition": "An incremental value below zero, meaning more was recovered or reversed than was paid in that period, often from salvage or subrogation. It must be handled with care.",
+  "aliases": []
+ },
+ {
+  "term": "ODP",
+  "episode": 11,
+  "definition": "Over-dispersed Poisson: a model for incremental claims whose variance exceeds its mean. Fitted as a generalised linear model, it reproduces the chain-ladder reserve.",
+  "aliases": [
+   "over-dispersed Poisson"
+  ]
+ },
+ {
+  "term": "on-level premium",
+  "episode": 7,
+  "definition": "Premium restated to today's rate level, adjusting for past rate changes, so that years are compared on the same basis before they are pooled.",
+  "aliases": []
+ },
+ {
+  "term": "origin period",
+  "episode": 2,
+  "definition": "The period by which claims are grouped as the rows of a triangle, such as an accident year or an underwriting year. Each origin period is followed through its development ages.",
+  "aliases": []
+ },
+ {
+  "term": "outlier",
+  "episode": 5,
+  "definition": "A value far from the rest of its column, often caused by one very large claim or a one-off event. Analysts decide whether to exclude it and must record why.",
+  "aliases": []
+ },
+ {
+  "term": "over-dispersed Poisson",
+  "episode": 11,
+  "definition": "A model for incremental claims in which the variance is larger than a simple count model allows. Fitted as a generalised linear model, it reproduces the chain-ladder reserve.",
+  "aliases": [
+   "ODP"
+  ]
+ },
+ {
+  "term": "paid",
+  "episode": 1,
+  "definition": "Cash actually paid out on claims to date. Paid is objective but slow to show the full cost, because it leaves out case reserves and IBNR.",
+  "aliases": []
+ },
+ {
+  "term": "paid-to-incurred ratio",
+  "episode": 3,
+  "definition": "Paid claims divided by incurred claims for the same cell. It measures how much of the known cost has been settled in cash, rising towards one as claims close.",
+  "aliases": []
+ },
+ {
+  "term": "parameter error",
+  "episode": 10,
+  "definition": "The uncertainty from estimating the factors from limited data, since different data would give different factors. It is the other part of the Mack standard error.",
+  "aliases": []
+ },
+ {
+  "term": "Pearson residual",
+  "episode": 11,
+  "definition": "A residual scaled by its expected value: the gap between actual and expected, divided by the square root of the expected. It is used to check the model's fit.",
+  "aliases": []
+ },
+ {
+  "term": "percentage developed",
+  "episode": 4,
+  "definition": "The share of an accident year's ultimate that has been paid or reported so far, found as one divided by its CDF. It shows how mature the year is.",
+  "aliases": []
+ },
+ {
+  "term": "percentage unpaid",
+  "episode": 6,
+  "definition": "The share of an accident year's ultimate still to be paid in cash, equal to one minus the percentage developed. It sets how much weight the prior gets in Bornhuetter-Ferguson.",
+  "aliases": []
+ },
+ {
+  "term": "percentage unreported",
+  "episode": 6,
+  "definition": "The share of an accident year's ultimate not yet reported, equal to one minus the reported percentage developed. It plays the same role for reported data as percentage unpaid does for paid data.",
+  "aliases": []
+ },
+ {
+  "term": "percentile",
+  "episode": 11,
+  "definition": "The value below which a given share of outcomes falls, so the 75th percentile is the level three in four outcomes stay under. It helps pick a reserve at a chosen confidence level.",
+  "aliases": []
+ },
+ {
+  "term": "present value",
+  "episode": 12,
+  "definition": "The value today of a future amount or stream of payments, after allowing for the time until each is paid. A discounted reserve is a present value.",
+  "aliases": []
+ },
+ {
+  "term": "process error",
+  "episode": 10,
+  "definition": "The randomness of the future itself: even with perfect factors, actual claims will differ from the expected ones. It is one of the two parts of the Mack standard error.",
+  "aliases": []
+ },
+ {
+  "term": "projection",
+  "episode": 4,
+  "definition": "The estimated values filled into the future cells of a triangle using the chosen factors. Projecting the lower triangle gives the expected future payments and the ultimate.",
+  "aliases": []
+ },
+ {
+  "term": "pure IBNR",
+  "episode": 1,
+  "definition": "The cost of claims that have happened but are not reported at all, so the insurer has no record of them. It is the part of IBNR that is separate from IBNER.",
+  "aliases": []
+ },
+ {
+  "term": "reopened claim",
+  "episode": 14,
+  "definition": "A claim that was closed and settled but is later opened again, often leading to new payments. Reopenings can make development look finished and then restart.",
+  "aliases": []
+ },
+ {
+  "term": "report year",
+  "episode": 2,
+  "definition": "The year in which a claim was reported to the insurer, used as the origin for report-based triangles. Claims are grouped by when they reached the insurer, not when they happened.",
+  "aliases": []
+ },
+ {
+  "term": "reporting delay",
+  "episode": 1,
+  "definition": "The time between the accident and the insurer being told about the claim. Long reporting delays mean recent accident years look small now and will grow later.",
+  "aliases": []
+ },
+ {
+  "term": "reserve",
+  "episode": 1,
+  "definition": "The amount an insurer holds for claims it is liable for but has not yet paid in full. It covers known claims still open and claims that have not yet been reported.",
+  "aliases": []
+ },
+ {
+  "term": "reserve range",
+  "episode": 14,
+  "definition": "A range of reserve estimates, from low to high, showing how uncertain the answer is rather than giving a single figure. It is shown with the key judgements behind it.",
+  "aliases": []
+ },
+ {
+  "term": "reserve review",
+  "episode": 14,
+  "definition": "A periodic formal check of the reserves, looking at the data, methods, assumptions and results, and deciding whether the reserve should change.",
+  "aliases": []
+ },
+ {
+  "term": "residual",
+  "episode": 10,
+  "definition": "The gap between an actual value and the value a model expected, used to check whether the model's assumptions hold. A residual plot should look random, with no pattern.",
+  "aliases": []
+ },
+ {
+  "term": "risk adjustment",
+  "episode": 12,
+  "definition": "The extra amount for non-financial risk, such as uncertainty in the timing or size of claims, added to the best estimate under IFRS 17. It pays for bearing that uncertainty.",
+  "aliases": []
+ },
+ {
+  "term": "risk margin",
+  "episode": 12,
+  "definition": "An extra amount added to the best estimate so the reserve covers the cost of holding capital against the risk that it is wrong. Solvency II uses a cost-of-capital approach.",
+  "aliases": []
+ },
+ {
+  "term": "roll-forward",
+  "episode": 13,
+  "definition": "A way of updating reserves between full reviews, starting from the last estimate and adding expected movements and actual payments. It keeps the reserve current.",
+  "aliases": []
+ },
+ {
+  "term": "run-off",
+  "episode": 13,
+  "definition": "The settling of a book's reserves over time, as claims are paid and the reserve falls towards zero. Run-off results show how well the original estimates held up.",
+  "aliases": []
+ },
+ {
+  "term": "salvage",
+  "episode": 14,
+  "definition": "Money recovered by selling the damaged property after a claim is paid, such as the scrap value of a written-off car. Salvage reduces the net cost of claims.",
+  "aliases": []
+ },
+ {
+  "term": "selected factor",
+  "episode": 5,
+  "definition": "The single age-to-age factor chosen for each development period after judging the link ratios and averages, with the reasons recorded. It is the factor actually used in projections.",
+  "aliases": []
+ },
+ {
+  "term": "sensitivity test",
+  "episode": 14,
+  "definition": "Changing one assumption, such as an averaging choice or the expected loss ratio, by a stated amount and seeing how far the reserve moves. Changing one thing at a time keeps the cause clear.",
+  "aliases": []
+ },
+ {
+  "term": "settlement delay",
+  "episode": 1,
+  "definition": "The time between a claim being reported and being settled in full. Long settlement delays mean payments trail well behind the claims they pay for.",
+  "aliases": []
+ },
+ {
+  "term": "settlement rate",
+  "episode": 8,
+  "definition": "The share of open claims settled in a period, used to adjust the triangle when settlement speed has changed. A faster settlement rate closes open claims more quickly.",
+  "aliases": []
+ },
+ {
+  "term": "severity",
+  "episode": 9,
+  "definition": "The average cost of a single claim, found by dividing total claims cost by the number of claims. Rising severity means each claim costs more, even if claim numbers stay the same.",
+  "aliases": []
+ },
+ {
+  "term": "short-tail",
+  "episode": 1,
+  "definition": "A line of business where claims are reported and settled quickly, so reserves are small and short-lived. Own damage motor cover is an example.",
+  "aliases": []
+ },
+ {
+  "term": "simple average",
+  "episode": 4,
+  "definition": "An average of link ratios in which every accident year counts equally, whatever its size. It can be pulled far off by one small, noisy year.",
+  "aliases": []
+ },
+ {
+  "term": "simulation",
+  "episode": 11,
+  "definition": "Running a model many times with random inputs, so the spread of results shows the range of possible outcomes. Reserves are simulated to see their distribution, not just one answer.",
+  "aliases": []
+ },
+ {
+  "term": "Stanard-Bühlmann",
+  "episode": 7,
+  "definition": "Another name for the Cape Cod method, which estimates a single loss ratio from all years pooled, using paid claims and used-up premium.",
+  "aliases": [
+   "Cape Cod"
+  ]
+ },
+ {
+  "term": "standard deviation",
+  "episode": 10,
+  "definition": "The square root of the variance: a measure of how far values typically spread from their average, in the same units as the values themselves.",
+  "aliases": []
+ },
+ {
+  "term": "standard error",
+  "episode": 10,
+  "definition": "The standard deviation of an estimate, showing how far the estimate could be off in absolute terms. It is quoted in the same units as the reserve.",
+  "aliases": []
+ },
+ {
+  "term": "subrogation",
+  "episode": 14,
+  "definition": "Recovering money from a third party responsible for the loss, such as another driver's insurer, after a claim has been paid. Recoveries reduce the net cost of claims.",
+  "aliases": []
+ },
+ {
+  "term": "superimposed inflation",
+  "episode": 9,
+  "definition": "Inflation in claims costs beyond the general price level, caused by things like larger court awards or a changing claim mix. A simple index does not capture it.",
+  "aliases": []
+ },
+ {
+  "term": "tail factor",
+  "episode": 5,
+  "definition": "The allowance for development beyond the last age in the triangle, for claims still open after the data ends. It multiplies every cumulative factor and matters most on long-tail lines.",
+  "aliases": []
+ },
+ {
+  "term": "technical provisions",
+  "episode": 12,
+  "definition": "The liabilities an insurer carries on its balance sheet for future claims and expenses, including the best estimate and any risk adjustment or margin.",
+  "aliases": []
+ },
+ {
+  "term": "ULAE",
+  "episode": 12,
+  "definition": "Unallocated loss adjustment expense: the general cost of running the claims department, not tied to any one claim, which must also be provided for in the reserves.",
+  "aliases": [
+   "unallocated loss adjustment expense"
+  ]
+ },
+ {
+  "term": "ultimate",
+  "episode": 1,
+  "definition": "The total final cost of a claim or accident year once everything is settled. The ultimate is paid plus case reserves plus IBNR.",
+  "aliases": []
+ },
+ {
+  "term": "underwriting year",
+  "episode": 2,
+  "definition": "The year in which the policy was written, grouping all claims on policies sold that year whenever the accidents happen. It is a different grouping from accident year.",
+  "aliases": []
+ },
+ {
+  "term": "used-up premium",
+  "episode": 7,
+  "definition": "The share of premium whose claims have already emerged, found as premium divided by the cumulative development factor. It is the base for the loss ratio in Cape Cod.",
+  "aliases": []
+ },
+ {
+  "term": "valuation date",
+  "episode": 1,
+  "definition": "The date at which the reserves and claims data are measured, so every figure shows the position as at that day. Later payments belong to the future.",
+  "aliases": []
+ },
+ {
+  "term": "variance",
+  "episode": 10,
+  "definition": "A measure of spread: the average of the squared distances of values from their mean. Its square root is the standard deviation, which is easier to read.",
+  "aliases": []
+ },
+ {
+  "term": "volume-weighted average",
+  "episode": 4,
+  "definition": "An average of link ratios in which each accident year is weighted by the size of its earlier amount, so bigger years count for more. It is total later amounts over total earlier amounts.",
+  "aliases": []
+ },
+ {
+  "term": "yield curve",
+  "episode": 12,
+  "definition": "A chart of interest rates for different lengths of time, used to choose the discount rate for each future payment. Payments further away use longer rates.",
+  "aliases": []
+ }
+]

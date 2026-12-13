@@ -579,9 +579,9 @@
     3
    ],
    "ln_excess": [
-    -0.693147,
-    -2.302585,
-    -2.995732
+    -0.6931,
+    -2.3026,
+    -2.9957
    ],
    "a": 0.3054,
    "b": -1.1513,
@@ -763,966 +763,6 @@
    "ay2021_tail_ultimate": 171.34,
    "ay2021_incurred": 172,
    "ay2021_elr_reserve": 32.0
-  }
- },
- "ep01": {
-  "crash": {
-   "date": "2023-03-03",
-   "place": "a junction in Dubai",
-   "units": "AED",
-   "events": [
-    {
-     "part": "own_damage",
-     "date": "2023-03-03",
-     "kind": "occurred",
-     "label": "Crash at the junction",
-     "paid": 0,
-     "case": 0
-    },
-    {
-     "part": "own_damage",
-     "date": "2023-03-04",
-     "kind": "reported",
-     "label": "Policyholder reports the damage",
-     "paid": 0,
-     "case": 0
-    },
-    {
-     "part": "own_damage",
-     "date": "2023-03-06",
-     "kind": "estimate",
-     "label": "Handler's first estimate",
-     "paid": 0,
-     "case": 15000
-    },
-    {
-     "part": "own_damage",
-     "date": "2023-04-10",
-     "kind": "payment",
-     "label": "Garage repair paid",
-     "paid": 15000,
-     "case": 0
-    },
-    {
-     "part": "own_damage",
-     "date": "2023-05-02",
-     "kind": "settled",
-     "label": "Car hire paid; claim closed",
-     "paid": 1400,
-     "case": 0
-    },
-    {
-     "part": "injury",
-     "date": "2023-03-03",
-     "kind": "occurred",
-     "label": "The other driver is hurt",
-     "paid": 0,
-     "case": 0
-    },
-    {
-     "part": "injury",
-     "date": "2023-06-20",
-     "kind": "reported",
-     "label": "Lawyer's letter arrives",
-     "paid": 0,
-     "case": 0
-    },
-    {
-     "part": "injury",
-     "date": "2023-06-25",
-     "kind": "estimate",
-     "label": "Handler's first estimate",
-     "paid": 0,
-     "case": 60000
-    },
-    {
-     "part": "injury",
-     "date": "2023-10-15",
-     "kind": "payment",
-     "label": "Medical bills paid",
-     "paid": 22000,
-     "case": 38000
-    },
-    {
-     "part": "injury",
-     "date": "2024-03-10",
-     "kind": "estimate",
-     "label": "Estimate raised after a medical report",
-     "paid": 0,
-     "case": 88000
-    },
-    {
-     "part": "injury",
-     "date": "2024-08-20",
-     "kind": "payment",
-     "label": "Loss of earnings paid",
-     "paid": 30000,
-     "case": 58000
-    },
-    {
-     "part": "injury",
-     "date": "2026-02-14",
-     "kind": "settled",
-     "label": "Court award paid; claim closed",
-     "paid": 65000,
-     "case": 0
-    }
-   ],
-   "own_damage": {
-    "occurred": "2023-03-03",
-    "reported": "2023-03-04",
-    "first_estimate": 15000,
-    "first_estimate_date": "2023-03-06",
-    "settled": "2023-05-02",
-    "reporting_delay_days": 1,
-    "settlement_delay_days": 59,
-    "life_days": 60,
-    "payments": [
-     {
-      "date": "2023-04-10",
-      "label": "Garage repair paid",
-      "paid": 15000
-     },
-     {
-      "date": "2023-05-02",
-      "label": "Car hire paid; claim closed",
-      "paid": 1400
-     }
-    ],
-    "ultimate": 16400
-   },
-   "injury": {
-    "occurred": "2023-03-03",
-    "reported": "2023-06-20",
-    "first_estimate": 60000,
-    "first_estimate_date": "2023-06-25",
-    "settled": "2026-02-14",
-    "reporting_delay_days": 109,
-    "settlement_delay_days": 970,
-    "life_days": 1079,
-    "payments": [
-     {
-      "date": "2023-10-15",
-      "label": "Medical bills paid",
-      "paid": 22000
-     },
-     {
-      "date": "2024-08-20",
-      "label": "Loss of earnings paid",
-      "paid": 30000
-     },
-     {
-      "date": "2026-02-14",
-      "label": "Court award paid; claim closed",
-      "paid": 65000
-     }
-    ],
-    "ultimate": 117000
-   },
-   "ultimate": 133400,
-   "snapshots": {
-    "2023-03-31": {
-     "date": "2023-03-31",
-     "parts": {
-      "own_damage": {
-       "reported": true,
-       "paid": 0,
-       "case": 15000,
-       "ibner": 1400,
-       "pure_ibnr": 0
-      },
-      "injury": {
-       "reported": false,
-       "paid": 0,
-       "case": 0,
-       "ibner": 0,
-       "pure_ibnr": 117000
-      }
-     },
-     "paid": 0,
-     "case": 15000,
-     "ibner": 1400,
-     "pure_ibnr": 117000,
-     "ibnr": 118400,
-     "incurred": 15000,
-     "reserve": 133400,
-     "ultimate": 133400
-    },
-    "2023-12-31": {
-     "date": "2023-12-31",
-     "parts": {
-      "own_damage": {
-       "reported": true,
-       "paid": 16400,
-       "case": 0,
-       "ibner": 0,
-       "pure_ibnr": 0
-      },
-      "injury": {
-       "reported": true,
-       "paid": 22000,
-       "case": 38000,
-       "ibner": 57000,
-       "pure_ibnr": 0
-      }
-     },
-     "paid": 38400,
-     "case": 38000,
-     "ibner": 57000,
-     "pure_ibnr": 0,
-     "ibnr": 57000,
-     "incurred": 76400,
-     "reserve": 95000,
-     "ultimate": 133400
-    },
-    "2024-12-31": {
-     "date": "2024-12-31",
-     "parts": {
-      "own_damage": {
-       "reported": true,
-       "paid": 16400,
-       "case": 0,
-       "ibner": 0,
-       "pure_ibnr": 0
-      },
-      "injury": {
-       "reported": true,
-       "paid": 52000,
-       "case": 58000,
-       "ibner": 7000,
-       "pure_ibnr": 0
-      }
-     },
-     "paid": 68400,
-     "case": 58000,
-     "ibner": 7000,
-     "pure_ibnr": 0,
-     "ibnr": 7000,
-     "incurred": 126400,
-     "reserve": 65000,
-     "ultimate": 133400
-    },
-    "2026-02-14": {
-     "date": "2026-02-14",
-     "parts": {
-      "own_damage": {
-       "reported": true,
-       "paid": 16400,
-       "case": 0,
-       "ibner": 0,
-       "pure_ibnr": 0
-      },
-      "injury": {
-       "reported": true,
-       "paid": 117000,
-       "case": 0,
-       "ibner": 0,
-       "pure_ibnr": 0
-      }
-     },
-     "paid": 133400,
-     "case": 0,
-     "ibner": 0,
-     "pure_ibnr": 0,
-     "ibnr": 0,
-     "incurred": 133400,
-     "reserve": 0,
-     "ultimate": 133400
-    }
-   },
-   "dataframe": [
-    {
-     "date": "2023-03-03",
-     "event": "occurred",
-     "paid": 0,
-     "case": 0
-    },
-    {
-     "date": "2023-03-04",
-     "event": "reported",
-     "paid": 0,
-     "case": 0
-    },
-    {
-     "date": "2023-03-06",
-     "event": "estimate",
-     "paid": 0,
-     "case": 15000
-    },
-    {
-     "date": "2023-04-10",
-     "event": "payment",
-     "paid": 15000,
-     "case": 0
-    },
-    {
-     "date": "2023-05-02",
-     "event": "settled",
-     "paid": 1400,
-     "case": 0
-    }
-   ],
-   "dataframe_paid_total": 16400
-  }
- },
- "ep02": {
-  "valuation_date": "2024-12-31",
-  "transactions": [
-   {
-    "id": "T01",
-    "claim": "C01",
-    "policy": "2020-11-01",
-    "accident": "2021-02-11",
-    "report": "2021-02-15",
-    "paid_on": "2021-04-20",
-    "paid": 42,
-    "case_change": 30,
-    "ay": 2021,
-    "uy": 2020,
-    "ry": 2021,
-    "cy": 2021,
-    "age": 12,
-    "included": true
-   },
-   {
-    "id": "T02",
-    "claim": "C02",
-    "policy": "2021-01-01",
-    "accident": "2021-06-03",
-    "report": "2021-06-10",
-    "paid_on": "2021-08-12",
-    "paid": 35,
-    "case_change": 0,
-    "ay": 2021,
-    "uy": 2021,
-    "ry": 2021,
-    "cy": 2021,
-    "age": 12,
-    "included": true
-   },
-   {
-    "id": "T03",
-    "claim": "C03",
-    "policy": "2021-03-15",
-    "accident": "2021-11-20",
-    "report": "2021-12-05",
-    "paid_on": "2021-12-28",
-    "paid": 23,
-    "case_change": 0,
-    "ay": 2021,
-    "uy": 2021,
-    "ry": 2021,
-    "cy": 2021,
-    "age": 12,
-    "included": true
-   },
-   {
-    "id": "T04",
-    "claim": "C01",
-    "policy": "2020-11-01",
-    "accident": "2021-02-11",
-    "report": "2021-02-15",
-    "paid_on": "2022-02-14",
-    "paid": 20,
-    "case_change": -15,
-    "ay": 2021,
-    "uy": 2020,
-    "ry": 2021,
-    "cy": 2022,
-    "age": 24,
-    "included": true
-   },
-   {
-    "id": "T05",
-    "claim": "C05",
-    "policy": "2021-10-01",
-    "accident": "2022-02-14",
-    "report": "2022-02-16",
-    "paid_on": "2022-03-30",
-    "paid": 40,
-    "case_change": 25,
-    "ay": 2022,
-    "uy": 2021,
-    "ry": 2022,
-    "cy": 2022,
-    "age": 12,
-    "included": true
-   },
-   {
-    "id": "T06",
-    "claim": "C04",
-    "policy": "2021-05-01",
-    "accident": "2021-09-09",
-    "report": "2022-01-17",
-    "paid_on": "2022-05-30",
-    "paid": 18,
-    "case_change": 0,
-    "ay": 2021,
-    "uy": 2021,
-    "ry": 2022,
-    "cy": 2022,
-    "age": 24,
-    "included": true
-   },
-   {
-    "id": "T07",
-    "claim": "C06",
-    "policy": "2022-01-01",
-    "accident": "2022-04-08",
-    "report": "2022-04-11",
-    "paid_on": "2022-06-15",
-    "paid": 33,
-    "case_change": 0,
-    "ay": 2022,
-    "uy": 2022,
-    "ry": 2022,
-    "cy": 2022,
-    "age": 12,
-    "included": true
-   },
-   {
-    "id": "T08",
-    "claim": "C07",
-    "policy": "2022-02-01",
-    "accident": "2022-07-19",
-    "report": "2022-07-25",
-    "paid_on": "2022-09-07",
-    "paid": 28,
-    "case_change": 0,
-    "ay": 2022,
-    "uy": 2022,
-    "ry": 2022,
-    "cy": 2022,
-    "age": 12,
-    "included": true
-   },
-   {
-    "id": "T09",
-    "claim": "C02",
-    "policy": "2021-01-01",
-    "accident": "2021-06-03",
-    "report": "2021-06-10",
-    "paid_on": "2022-10-03",
-    "paid": 12,
-    "case_change": 0,
-    "ay": 2021,
-    "uy": 2021,
-    "ry": 2021,
-    "cy": 2022,
-    "age": 24,
-    "included": true
-   },
-   {
-    "id": "T10",
-    "claim": "C07",
-    "policy": "2022-02-01",
-    "accident": "2022-07-19",
-    "report": "2022-07-25",
-    "paid_on": "2022-11-23",
-    "paid": 24,
-    "case_change": 0,
-    "ay": 2022,
-    "uy": 2022,
-    "ry": 2022,
-    "cy": 2022,
-    "age": 12,
-    "included": true
-   },
-   {
-    "id": "T11",
-    "claim": "C05",
-    "policy": "2021-10-01",
-    "accident": "2022-02-14",
-    "report": "2022-02-16",
-    "paid_on": "2023-01-26",
-    "paid": 25,
-    "case_change": -10,
-    "ay": 2022,
-    "uy": 2021,
-    "ry": 2022,
-    "cy": 2023,
-    "age": 24,
-    "included": true
-   },
-   {
-    "id": "T12",
-    "claim": "C09",
-    "policy": "2022-03-01",
-    "accident": "2022-12-22",
-    "report": "2023-01-09",
-    "paid_on": "2023-02-20",
-    "paid": 18,
-    "case_change": 0,
-    "ay": 2022,
-    "uy": 2022,
-    "ry": 2023,
-    "cy": 2023,
-    "age": 24,
-    "included": true
-   },
-   {
-    "id": "T13",
-    "claim": "C10",
-    "policy": "2022-07-01",
-    "accident": "2023-01-18",
-    "report": "2023-01-19",
-    "paid_on": "2023-03-09",
-    "paid": 45,
-    "case_change": 35,
-    "ay": 2023,
-    "uy": 2022,
-    "ry": 2023,
-    "cy": 2023,
-    "age": 12,
-    "included": true
-   },
-   {
-    "id": "T14",
-    "claim": "C04",
-    "policy": "2021-05-01",
-    "accident": "2021-09-09",
-    "report": "2022-01-17",
-    "paid_on": "2023-03-21",
-    "paid": 6,
-    "case_change": 0,
-    "ay": 2021,
-    "uy": 2021,
-    "ry": 2022,
-    "cy": 2023,
-    "age": 36,
-    "included": true
-   },
-   {
-    "id": "T15",
-    "claim": "C11",
-    "policy": "2023-01-01",
-    "accident": "2023-04-27",
-    "report": "2023-05-02",
-    "paid_on": "2023-06-21",
-    "paid": 38,
-    "case_change": 0,
-    "ay": 2023,
-    "uy": 2023,
-    "ry": 2023,
-    "cy": 2023,
-    "age": 12,
-    "included": true
-   },
-   {
-    "id": "T16",
-    "claim": "C08",
-    "policy": "2021-12-01",
-    "accident": "2022-09-14",
-    "report": "2023-01-05",
-    "paid_on": "2023-07-04",
-    "paid": 12,
-    "case_change": 0,
-    "ay": 2022,
-    "uy": 2021,
-    "ry": 2023,
-    "cy": 2023,
-    "age": 24,
-    "included": true
-   },
-   {
-    "id": "T17",
-    "claim": "C01",
-    "policy": "2020-11-01",
-    "accident": "2021-02-11",
-    "report": "2021-02-15",
-    "paid_on": "2023-09-18",
-    "paid": 4,
-    "case_change": -5,
-    "ay": 2021,
-    "uy": 2020,
-    "ry": 2021,
-    "cy": 2023,
-    "age": 36,
-    "included": true
-   },
-   {
-    "id": "T18",
-    "claim": "C12",
-    "policy": "2023-02-15",
-    "accident": "2023-08-05",
-    "report": "2023-08-07",
-    "paid_on": "2023-10-12",
-    "paid": 30,
-    "case_change": 0,
-    "ay": 2023,
-    "uy": 2023,
-    "ry": 2023,
-    "cy": 2023,
-    "age": 12,
-    "included": true
-   },
-   {
-    "id": "T19",
-    "claim": "C13",
-    "policy": "2023-05-01",
-    "accident": "2023-10-30",
-    "report": "2023-11-02",
-    "paid_on": "2023-12-14",
-    "paid": 22,
-    "case_change": 0,
-    "ay": 2023,
-    "uy": 2023,
-    "ry": 2023,
-    "cy": 2023,
-    "age": 12,
-    "included": true
-   },
-   {
-    "id": "T20",
-    "claim": "C10",
-    "policy": "2022-07-01",
-    "accident": "2023-01-18",
-    "report": "2023-01-19",
-    "paid_on": "2024-02-08",
-    "paid": 34,
-    "case_change": -20,
-    "ay": 2023,
-    "uy": 2022,
-    "ry": 2023,
-    "cy": 2024,
-    "age": 24,
-    "included": true
-   },
-   {
-    "id": "T21",
-    "claim": "C14",
-    "policy": "2023-09-01",
-    "accident": "2024-01-22",
-    "report": "2024-01-24",
-    "paid_on": "2024-03-14",
-    "paid": 52,
-    "case_change": 30,
-    "ay": 2024,
-    "uy": 2023,
-    "ry": 2024,
-    "cy": 2024,
-    "age": 12,
-    "included": true
-   },
-   {
-    "id": "T22",
-    "claim": "C08",
-    "policy": "2021-12-01",
-    "accident": "2022-09-14",
-    "report": "2023-01-05",
-    "paid_on": "2024-03-18",
-    "paid": 15,
-    "case_change": 0,
-    "ay": 2022,
-    "uy": 2021,
-    "ry": 2023,
-    "cy": 2024,
-    "age": 36,
-    "included": true
-   },
-   {
-    "id": "T23",
-    "claim": "C12",
-    "policy": "2023-02-15",
-    "accident": "2023-08-05",
-    "report": "2023-08-07",
-    "paid_on": "2024-05-16",
-    "paid": 25,
-    "case_change": 0,
-    "ay": 2023,
-    "uy": 2023,
-    "ry": 2023,
-    "cy": 2024,
-    "age": 24,
-    "included": true
-   },
-   {
-    "id": "T24",
-    "claim": "C15",
-    "policy": "2024-01-01",
-    "accident": "2024-04-03",
-    "report": "2024-04-08",
-    "paid_on": "2024-06-05",
-    "paid": 44,
-    "case_change": 0,
-    "ay": 2024,
-    "uy": 2024,
-    "ry": 2024,
-    "cy": 2024,
-    "age": 12,
-    "included": true
-   },
-   {
-    "id": "T25",
-    "claim": "C01",
-    "policy": "2020-11-01",
-    "accident": "2021-02-11",
-    "report": "2021-02-15",
-    "paid_on": "2024-06-11",
-    "paid": 8,
-    "case_change": -6,
-    "ay": 2021,
-    "uy": 2020,
-    "ry": 2021,
-    "cy": 2024,
-    "age": 48,
-    "included": true
-   },
-   {
-    "id": "T26",
-    "claim": "C05",
-    "policy": "2021-10-01",
-    "accident": "2022-02-14",
-    "report": "2022-02-16",
-    "paid_on": "2024-08-29",
-    "paid": 8,
-    "case_change": -8,
-    "ay": 2022,
-    "uy": 2021,
-    "ry": 2022,
-    "cy": 2024,
-    "age": 36,
-    "included": true
-   },
-   {
-    "id": "T27",
-    "claim": "C16",
-    "policy": "2024-03-01",
-    "accident": "2024-07-16",
-    "report": "2024-07-18",
-    "paid_on": "2024-09-10",
-    "paid": 36,
-    "case_change": 0,
-    "ay": 2024,
-    "uy": 2024,
-    "ry": 2024,
-    "cy": 2024,
-    "age": 12,
-    "included": true
-   },
-   {
-    "id": "T28",
-    "claim": "C13",
-    "policy": "2023-05-01",
-    "accident": "2023-10-30",
-    "report": "2023-11-02",
-    "paid_on": "2024-11-27",
-    "paid": 16,
-    "case_change": 0,
-    "ay": 2023,
-    "uy": 2023,
-    "ry": 2023,
-    "cy": 2024,
-    "age": 24,
-    "included": true
-   },
-   {
-    "id": "T29",
-    "claim": "C17",
-    "policy": "2024-06-01",
-    "accident": "2024-11-09",
-    "report": "2024-11-12",
-    "paid_on": "2024-12-30",
-    "paid": 28,
-    "case_change": 0,
-    "ay": 2024,
-    "uy": 2024,
-    "ry": 2024,
-    "cy": 2024,
-    "age": 12,
-    "included": true
-   },
-   {
-    "id": "T30",
-    "claim": "C10",
-    "policy": "2022-07-01",
-    "accident": "2023-01-18",
-    "report": "2023-01-19",
-    "paid_on": "2025-01-15",
-    "paid": 12,
-    "case_change": -12,
-    "ay": 2023,
-    "uy": 2022,
-    "ry": 2023,
-    "cy": 2025,
-    "age": 36,
-    "included": false
-   }
-  ],
-  "n_rows": 30,
-  "n_included": 29,
-  "n_claims": 17,
-  "incremental_paid": {
-   "2021": [
-    100,
-    50,
-    10,
-    8
-   ],
-   "2022": [
-    125,
-    55,
-    23
-   ],
-   "2023": [
-    135,
-    75
-   ],
-   "2024": [
-    160
-   ]
-  },
-  "cumulative_paid": {
-   "2021": [
-    100,
-    150,
-    160,
-    168
-   ],
-   "2022": [
-    125,
-    180,
-    203
-   ],
-   "2023": [
-    135,
-    210
-   ],
-   "2024": [
-    160
-   ]
-  },
-  "incremental_incurred": {
-   "2021": [
-    130,
-    35,
-    5,
-    2
-   ],
-   "2022": [
-    150,
-    45,
-    15
-   ],
-   "2023": [
-    170,
-    55
-   ],
-   "2024": [
-    190
-   ]
-  },
-  "cumulative_incurred": {
-   "2021": [
-    130,
-    165,
-    170,
-    172
-   ],
-   "2022": [
-    150,
-    195,
-    210
-   ],
-   "2023": [
-    170,
-    225
-   ],
-   "2024": [
-    190
-   ]
-  },
-  "case_open": {
-   "2021": 4,
-   "2022": 7,
-   "2023": 15,
-   "2024": 30
-  },
-  "cells": {
-   "2021_12": [
-    "T01",
-    "T02",
-    "T03"
-   ],
-   "2021_24": [
-    "T04",
-    "T06",
-    "T09"
-   ],
-   "2022_12": [
-    "T05",
-    "T07",
-    "T08",
-    "T10"
-   ],
-   "2022_24": [
-    "T11",
-    "T12",
-    "T16"
-   ],
-   "2023_12": [
-    "T13",
-    "T15",
-    "T18",
-    "T19"
-   ],
-   "2021_36": [
-    "T14",
-    "T17"
-   ],
-   "2023_24": [
-    "T20",
-    "T23",
-    "T28"
-   ],
-   "2024_12": [
-    "T21",
-    "T24",
-    "T27",
-    "T29"
-   ],
-   "2022_36": [
-    "T22",
-    "T26"
-   ],
-   "2021_48": [
-    "T25"
-   ]
-  },
-  "total_paid": 741.0,
-  "cell_example": {
-   "id": "T22",
-   "ay": 2022,
-   "uy": 2021,
-   "ry": 2023,
-   "cy": 2024,
-   "age": 36,
-   "months_from_accident": 18,
-   "months_from_ay_start": 26
-  },
-  "uy_example": {
-   "claim": "C05",
-   "policy": "2021-10-01",
-   "accident": "2022-02-14",
-   "ay": 2022,
-   "uy": 2021,
-   "rows": [
-    "T05",
-    "T11",
-    "T26"
-   ],
-   "paid": 73.0
-  },
-  "late_report": {
-   "claim": "C09",
-   "accident": "2022-12-22",
-   "report": "2023-01-09"
-  },
-  "trap": {
-   "id": "T30",
-   "paid_on": "2025-01-15",
-   "paid": 12,
-   "ay": 2023
   }
  },
  "ep03": {
@@ -2424,11 +1464,236 @@
    1.05
   ]
  },
- "ep05": {
-  "selection": {
-   "label": "Illustration: a larger motor book, not the Tiny Triangle",
+ "ep10": {
+  "quotes_a": {
+   "values": [
+    8,
+    10,
+    12,
+    9,
+    11
+   ],
+   "n": 5,
+   "sum": 50,
+   "mean": 10.0,
+   "dist": [
+    -2.0,
+    0.0,
+    2.0,
+    -1.0,
+    1.0
+   ],
+   "dist_sum": 0.0,
+   "abs_mean": 1.2,
+   "squares": [
+    4.0,
+    0.0,
+    4.0,
+    1.0,
+    1.0
+   ],
+   "square_sum": 10.0,
+   "var_n": 2.0,
+   "var_n1": 2.5,
+   "sd_n": 1.41,
+   "sd_n1": 1.58,
+   "root_n": 2.2361,
+   "se_mean": 0.71,
+   "cv": 15.8,
+   "beyond_sd": 2
+  },
+  "quotes_b": {
+   "values": [
+    6,
+    10,
+    14,
+    7,
+    13
+   ],
+   "n": 5,
+   "sum": 50,
+   "mean": 10.0,
+   "dist": [
+    -4.0,
+    0.0,
+    4.0,
+    -3.0,
+    3.0
+   ],
+   "dist_sum": 0.0,
+   "abs_mean": 2.8,
+   "squares": [
+    16.0,
+    0.0,
+    16.0,
+    9.0,
+    9.0
+   ],
+   "square_sum": 50.0,
+   "var_n": 10.0,
+   "var_n1": 12.5,
+   "sd_n": 3.16,
+   "sd_n1": 3.54,
+   "root_n": 2.2361,
+   "se_mean": 1.58,
+   "cv": 35.4,
+   "beyond_sd": 2
+  },
+  "sigma": [
+   {
+    "step": 0,
+    "from": 12,
+    "to": 24,
+    "f": 1.5,
+    "terms": [
+     {
+      "year": 2021,
+      "c": 100,
+      "next": 150,
+      "expected": 150.0,
+      "miss": 0.0,
+      "miss_sq": 0.0,
+      "term": 0.0,
+      "term_6": 0.0,
+      "link": 1.5
+     },
+     {
+      "year": 2022,
+      "c": 125,
+      "next": 180,
+      "expected": 187.5,
+      "miss": -7.5,
+      "miss_sq": 56.25,
+      "term": 0.45,
+      "term_6": 0.45,
+      "link": 1.44
+     },
+     {
+      "year": 2023,
+      "c": 135,
+      "next": 210,
+      "expected": 202.5,
+      "miss": 7.5,
+      "miss_sq": 56.25,
+      "term": 0.4167,
+      "term_6": 0.416667,
+      "link": 1.5556
+     }
+    ],
+    "term_sum_shown": 0.8667,
+    "term_sum_6": 0.866667,
+    "n": 3,
+    "divisor": 2,
+    "sigma2": 0.4333,
+    "wrong_divide_n": 0.2889,
+    "wrong_no_c": 56.25,
+    "wrong_one_year": 0.0
+   },
+   {
+    "step": 1,
+    "from": 24,
+    "to": 36,
+    "f": 1.1,
+    "terms": [
+     {
+      "year": 2021,
+      "c": 150,
+      "next": 160,
+      "expected": 165.0,
+      "miss": -5.0,
+      "miss_sq": 25.0,
+      "term": 0.1667,
+      "term_6": 0.166667,
+      "link": 1.0667
+     },
+     {
+      "year": 2022,
+      "c": 180,
+      "next": 203,
+      "expected": 198.0,
+      "miss": 5.0,
+      "miss_sq": 25.0,
+      "term": 0.1389,
+      "term_6": 0.138889,
+      "link": 1.1278
+     }
+    ],
+    "term_sum_shown": 0.3056,
+    "term_sum_6": 0.305556,
+    "n": 2,
+    "divisor": 1,
+    "sigma2": 0.3056,
+    "wrong_divide_n": 0.1528,
+    "wrong_no_c": 50.0,
+    "wrong_one_year": 0.1667
+   }
+  ],
+  "last_rule": {
+   "s_first": 0.4333,
+   "s_second": 0.3056,
+   "ratio": 0.2155,
+   "b_squared": 0.0934,
+   "value": 0.2155
+  },
+  "residuals_tiny": [
+   {
+    "year": 2021,
+    "step": 0,
+    "from": 12,
+    "to": 24,
+    "calendar": 2022,
+    "current": 100,
+    "residual": 0.0
+   },
+   {
+    "year": 2022,
+    "step": 0,
+    "from": 12,
+    "to": 24,
+    "calendar": 2023,
+    "current": 125,
+    "residual": -1.02
+   },
+   {
+    "year": 2023,
+    "step": 0,
+    "from": 12,
+    "to": 24,
+    "calendar": 2024,
+    "current": 135,
+    "residual": 0.98
+   },
+   {
+    "year": 2021,
+    "step": 1,
+    "from": 24,
+    "to": 36,
+    "calendar": 2023,
+    "current": 150,
+    "residual": -0.74
+   },
+   {
+    "year": 2022,
+    "step": 1,
+    "from": 24,
+    "to": 36,
+    "calendar": 2024,
+    "current": 180,
+    "residual": 0.67
+   },
+   {
+    "year": 2021,
+    "step": 2,
+    "from": 36,
+    "to": 48,
+    "calendar": 2024,
+    "current": 160,
+    "residual": 0.0
+   }
+  ],
+  "illustration": {
+   "label": "Illustration: a larger motor triangle, not the Tiny Triangle",
    "years": [
-    2018,
     2019,
     2020,
     2021,
@@ -2442,3147 +1707,455 @@
     36,
     48,
     60,
-    72,
-    84
+    72
    ],
-   "paid": {
-    "2018": [
-     400,
-     648,
-     745,
-     790,
-     814,
-     826,
-     830
-    ],
-    "2019": [
-     430,
-     679,
-     781,
-     855,
-     881,
-     894
-    ],
-    "2020": [
-     450,
-     925,
-     1034,
-     1085,
-     1111
-    ],
-    "2021": [
-     470,
-     752,
-     867,
-     920
-    ],
-    "2022": [
-     500,
-     785,
-     898
-    ],
-    "2023": [
-     520,
-     837
-    ],
-    "2024": [
-     540
-    ]
-   },
-   "big_claim": {
-    "year": 2020,
-    "amount": 200,
-    "paid_in": 24,
-    "cause": "one bodily-injury claim of 200 settled in its second year",
-    "without": 725,
-    "as_if_ratio": 1.6111
-   },
-   "no_cause": {
-    "year": 2019,
-    "step": 2,
-    "ratio": 1.0948
-   },
-   "steps": [
+   "push_year": 2023,
+   "normal": [
     {
+     "year": 2019,
+     "step": 0,
      "from": 12,
      "to": 24,
-     "years": [
-      2018,
-      2019,
-      2020,
-      2021,
-      2022,
-      2023
-     ],
-     "ratios": {
-      "2018": 1.62,
-      "2019": 1.5791,
-      "2020": 2.0556,
-      "2021": 1.6,
-      "2022": 1.57,
-      "2023": 1.6096
+     "calendar": 2020,
+     "current": 104,
+     "residual": 0.28
+    },
+    {
+     "year": 2020,
+     "step": 0,
+     "from": 12,
+     "to": 24,
+     "calendar": 2021,
+     "current": 110,
+     "residual": 0.52
+    },
+    {
+     "year": 2021,
+     "step": 0,
+     "from": 12,
+     "to": 24,
+     "calendar": 2022,
+     "current": 116,
+     "residual": -1.19
+    },
+    {
+     "year": 2022,
+     "step": 0,
+     "from": 12,
+     "to": 24,
+     "calendar": 2023,
+     "current": 124,
+     "residual": -0.85
+    },
+    {
+     "year": 2023,
+     "step": 0,
+     "from": 12,
+     "to": 24,
+     "calendar": 2024,
+     "current": 130,
+     "residual": 1.23
+    },
+    {
+     "year": 2019,
+     "step": 1,
+     "from": 24,
+     "to": 36,
+     "calendar": 2021,
+     "current": 154,
+     "residual": 0.27
+    },
+    {
+     "year": 2020,
+     "step": 1,
+     "from": 24,
+     "to": 36,
+     "calendar": 2022,
+     "current": 163,
+     "residual": -1.07
+    },
+    {
+     "year": 2021,
+     "step": 1,
+     "from": 24,
+     "to": 36,
+     "calendar": 2023,
+     "current": 171,
+     "residual": 1.26
+    },
+    {
+     "year": 2022,
+     "step": 1,
+     "from": 24,
+     "to": 36,
+     "calendar": 2024,
+     "current": 183,
+     "residual": -0.46
+    },
+    {
+     "year": 2019,
+     "step": 2,
+     "from": 36,
+     "to": 48,
+     "calendar": 2022,
+     "current": 167,
+     "residual": -0.85
+    },
+    {
+     "year": 2020,
+     "step": 2,
+     "from": 36,
+     "to": 48,
+     "calendar": 2023,
+     "current": 176,
+     "residual": 1.1
+    },
+    {
+     "year": 2021,
+     "step": 2,
+     "from": 36,
+     "to": 48,
+     "calendar": 2024,
+     "current": 186,
+     "residual": -0.27
+    },
+    {
+     "year": 2019,
+     "step": 3,
+     "from": 48,
+     "to": 60,
+     "calendar": 2023,
+     "current": 174,
+     "residual": 0.72
+    },
+    {
+     "year": 2020,
+     "step": 3,
+     "from": 48,
+     "to": 60,
+     "calendar": 2024,
+     "current": 184,
+     "residual": -0.7
+    },
+    {
+     "year": 2019,
+     "step": 4,
+     "from": 60,
+     "to": 72,
+     "calendar": 2024,
+     "current": 178,
+     "residual": 0.0
+    }
+   ],
+   "diagonal": [
+    {
+     "year": 2019,
+     "step": 0,
+     "from": 12,
+     "to": 24,
+     "calendar": 2020,
+     "current": 104,
+     "residual": -0.43
+    },
+    {
+     "year": 2020,
+     "step": 0,
+     "from": 12,
+     "to": 24,
+     "calendar": 2021,
+     "current": 110,
+     "residual": -0.41
+    },
+    {
+     "year": 2021,
+     "step": 0,
+     "from": 12,
+     "to": 24,
+     "calendar": 2022,
+     "current": 116,
+     "residual": -0.64
+    },
+    {
+     "year": 2022,
+     "step": 0,
+     "from": 12,
+     "to": 24,
+     "calendar": 2023,
+     "current": 124,
+     "residual": 1.76
+    },
+    {
+     "year": 2023,
+     "step": 0,
+     "from": 12,
+     "to": 24,
+     "calendar": 2024,
+     "current": 130,
+     "residual": -0.36
+    },
+    {
+     "year": 2019,
+     "step": 1,
+     "from": 24,
+     "to": 36,
+     "calendar": 2021,
+     "current": 154,
+     "residual": -0.39
+    },
+    {
+     "year": 2020,
+     "step": 1,
+     "from": 24,
+     "to": 36,
+     "calendar": 2022,
+     "current": 163,
+     "residual": -0.5
+    },
+    {
+     "year": 2021,
+     "step": 1,
+     "from": 24,
+     "to": 36,
+     "calendar": 2023,
+     "current": 171,
+     "residual": 1.5
+    },
+    {
+     "year": 2022,
+     "step": 1,
+     "from": 24,
+     "to": 36,
+     "calendar": 2024,
+     "current": 193,
+     "residual": -0.6
+    },
+    {
+     "year": 2019,
+     "step": 2,
+     "from": 36,
+     "to": 48,
+     "calendar": 2022,
+     "current": 167,
+     "residual": -0.52
+    },
+    {
+     "year": 2020,
+     "step": 2,
+     "from": 36,
+     "to": 48,
+     "calendar": 2023,
+     "current": 176,
+     "residual": 1.16
+    },
+    {
+     "year": 2021,
+     "step": 2,
+     "from": 36,
+     "to": 48,
+     "calendar": 2024,
+     "current": 200,
+     "residual": -0.61
+    },
+    {
+     "year": 2019,
+     "step": 3,
+     "from": 48,
+     "to": 60,
+     "calendar": 2023,
+     "current": 174,
+     "residual": 0.73
+    },
+    {
+     "year": 2020,
+     "step": 3,
+     "from": 48,
+     "to": 60,
+     "calendar": 2024,
+     "current": 198,
+     "residual": -0.68
+    },
+    {
+     "year": 2019,
+     "step": 4,
+     "from": 60,
+     "to": 72,
+     "calendar": 2024,
+     "current": 192,
+     "residual": 0.0
+    }
+   ]
+  },
+  "mse": [
+   {
+    "year": 2021,
+    "ultimate": 168.0,
+    "ult_sq": 28224.0,
+    "steps": [],
+    "process_mse": 0.0,
+    "parameter_mse": 0.0,
+    "mse": 0.0,
+    "se": 0.0,
+    "reserve": 0.0,
+    "cv": null
+   },
+   {
+    "year": 2022,
+    "ultimate": 213.15,
+    "ult_sq": 45432.92,
+    "steps": [
+     {
+      "step": 2,
+      "from": 36,
+      "to": 48,
+      "sigma2": 0.2155,
+      "f": 1.05,
+      "f_sq": 1.1025,
+      "w": 0.1955,
+      "c": 203.0,
+      "col": 160,
+      "col_years": [
+       2021
+      ],
+      "inv_c": 0.004926,
+      "inv_col": 0.00625
+     }
+    ],
+    "process_mse": 43.74,
+    "parameter_mse": 55.49,
+    "mse": 99.23,
+    "se": 9.96,
+    "reserve": 10.15,
+    "cv": 98.1
+   },
+   {
+    "year": 2023,
+    "ultimate": 242.55,
+    "ult_sq": 58830.5,
+    "steps": [
+     {
+      "step": 1,
+      "from": 24,
+      "to": 36,
+      "sigma2": 0.3056,
+      "f": 1.1,
+      "f_sq": 1.21,
+      "w": 0.2526,
+      "c": 210.0,
+      "col": 330,
+      "col_years": [
+       2021,
+       2022
+      ],
+      "inv_c": 0.004762,
+      "inv_col": 0.00303
      },
-     "all_simple": 1.6724,
-     "weighted": {
-      "num": 4626,
-      "den": 2770,
-      "f": 1.67
-     },
-     "latest3": {
-      "years": [
+     {
+      "step": 2,
+      "from": 36,
+      "to": 48,
+      "sigma2": 0.2155,
+      "f": 1.05,
+      "f_sq": 1.1025,
+      "w": 0.1955,
+      "c": 231.0,
+      "col": 160,
+      "col_years": [
+       2021
+      ],
+      "inv_c": 0.004329,
+      "inv_col": 0.00625
+     }
+    ],
+    "process_mse": 120.51,
+    "parameter_mse": 116.87,
+    "mse": 237.38,
+    "se": 15.41,
+    "reserve": 32.55,
+    "cv": 47.3
+   },
+   {
+    "year": 2024,
+    "ultimate": 277.2,
+    "ult_sq": 76839.84,
+    "steps": [
+     {
+      "step": 0,
+      "from": 12,
+      "to": 24,
+      "sigma2": 0.4333,
+      "f": 1.5,
+      "f_sq": 2.25,
+      "w": 0.1926,
+      "c": 160.0,
+      "col": 360,
+      "col_years": [
        2021,
        2022,
        2023
       ],
-      "f": 1.5932
+      "inv_c": 0.00625,
+      "inv_col": 0.002778
      },
-     "trimmed": {
-      "high": 2.0556,
-      "low": 1.57,
-      "kept": [
-       1.5791,
-       1.6,
-       1.6096,
-       1.62
-      ],
-      "f": 1.6022
-     },
-     "excluded": [
-      2020
-     ],
-     "selected": 1.5957,
-     "reason": "AY2020 excluded: one bodily-injury claim of 200 settled in its second year"
-    },
-    {
-     "from": 24,
-     "to": 36,
-     "years": [
-      2018,
-      2019,
-      2020,
-      2021,
-      2022
-     ],
-     "ratios": {
-      "2018": 1.1497,
-      "2019": 1.1502,
-      "2020": 1.1178,
-      "2021": 1.1529,
-      "2022": 1.1439
-     },
-     "all_simple": 1.1429,
-     "weighted": {
-      "num": 4325,
-      "den": 3789,
-      "f": 1.1415
-     },
-     "latest3": {
-      "years": [
-       2020,
+     {
+      "step": 1,
+      "from": 24,
+      "to": 36,
+      "sigma2": 0.3056,
+      "f": 1.1,
+      "f_sq": 1.21,
+      "w": 0.2526,
+      "c": 240.0,
+      "col": 330,
+      "col_years": [
        2021,
        2022
       ],
-      "f": 1.1382
+      "inv_c": 0.004167,
+      "inv_col": 0.00303
      },
-     "trimmed": {
-      "high": 1.1529,
-      "low": 1.1178,
-      "kept": [
-       1.1439,
-       1.1497,
-       1.1502
-      ],
-      "f": 1.1479
-     },
-     "excluded": [
-      2020
-     ],
-     "selected": 1.1492,
-     "reason": "AY2020 excluded: the same claim sits in its values from 24 months on"
-    },
-    {
-     "from": 36,
-     "to": 48,
-     "years": [
-      2018,
-      2019,
-      2020,
-      2021
-     ],
-     "ratios": {
-      "2018": 1.0604,
-      "2019": 1.0948,
-      "2020": 1.0493,
-      "2021": 1.0611
-     },
-     "all_simple": 1.0664,
-     "weighted": {
-      "num": 3650,
-      "den": 3427,
-      "f": 1.0651
-     },
-     "latest3": {
-      "years": [
-       2019,
-       2020,
+     {
+      "step": 2,
+      "from": 36,
+      "to": 48,
+      "sigma2": 0.2155,
+      "f": 1.05,
+      "f_sq": 1.1025,
+      "w": 0.1955,
+      "c": 264.0,
+      "col": 160,
+      "col_years": [
        2021
       ],
-      "f": 1.0684
-     },
-     "trimmed": {
-      "high": 1.0948,
-      "low": 1.0493,
-      "kept": [
-       1.0604,
-       1.0611
-      ],
-      "f": 1.0608
-     },
-     "excluded": [
-      2020
-     ],
-     "selected": 1.0721,
-     "reason": "AY2020 excluded: the same claim sits in its values from 24 months on; AY2019 is high but no cause was found, so it stays"
-    },
-    {
-     "from": 48,
-     "to": 60,
-     "years": [
-      2018,
-      2019,
-      2020
-     ],
-     "ratios": {
-      "2018": 1.0304,
-      "2019": 1.0304,
-      "2020": 1.024
-     },
-     "all_simple": 1.0283,
-     "weighted": {
-      "num": 2806,
-      "den": 2730,
-      "f": 1.0278
-     },
-     "latest3": {
-      "years": [
-       2018,
-       2019,
-       2020
-      ],
-      "f": 1.0283
-     },
-     "trimmed": null,
-     "excluded": [
-      2020
-     ],
-     "selected": 1.0304,
-     "reason": "AY2020 excluded: the same claim sits in its values from 24 months on"
-    },
-    {
-     "from": 60,
-     "to": 72,
-     "years": [
-      2018,
-      2019
-     ],
-     "ratios": {
-      "2018": 1.0147,
-      "2019": 1.0148
-     },
-     "all_simple": 1.0148,
-     "weighted": {
-      "num": 1720,
-      "den": 1695,
-      "f": 1.0147
-     },
-     "latest3": null,
-     "trimmed": null,
-     "excluded": [],
-     "selected": 1.0148,
-     "reason": "all years kept"
-    },
-    {
-     "from": 72,
-     "to": 84,
-     "years": [
-      2018
-     ],
-     "ratios": {
-      "2018": 1.0048
-     },
-     "all_simple": 1.0048,
-     "weighted": {
-      "num": 830,
-      "den": 826,
-      "f": 1.0048
-     },
-     "latest3": null,
-     "trimmed": null,
-     "excluded": [],
-     "selected": 1.0048,
-     "reason": "all years kept"
-    }
-   ],
-   "sum_12_24": 10.0343,
-   "cdf_selected": [
-    2.0658,
-    1.2946,
-    1.1265,
-    1.0507,
-    1.0197,
-    1.0048,
-    1
-   ],
-   "cdf_all_simple": [
-    2.1373,
-    1.278,
-    1.1182,
-    1.0486,
-    1.0197,
-    1.0048,
-    1
-   ],
-   "ay2024": {
-    "latest": 540,
-    "ult_selected": 1115.53,
-    "ult_all_simple": 1154.14,
-    "difference": 38.61
-   }
-  },
-  "least_squares": {
-   "x": [
-    1,
-    2,
-    3
-   ],
-   "y": [
-    -0.693147,
-    -2.302585,
-    -2.995732
-   ],
-   "x_mean": 2.0,
-   "y_mean": -1.997155,
-   "sxy": -2.302585,
-   "sxx": 2.0,
-   "b": -1.1513,
-   "a": 0.3054,
-   "excess": [
-    0.5,
-    0.1,
-    0.05
-   ],
-   "ln4": [
-    -0.6931,
-    -2.3026,
-    -2.9957
-   ],
-   "best": {
-    "fitted": [
-     -0.8459,
-     -1.9972,
-     -3.1485
-    ],
-    "misses": [
-     0.1528,
-     -0.3054,
-     0.1528
-    ],
-    "squares": [
-     0.0233,
-     0.0933,
-     0.0233
-    ],
-    "total": 0.1399
-   },
-   "up": {
-    "fitted": [
-     -0.7459,
-     -1.8972,
-     -3.0485
-    ],
-    "misses": [
-     0.0528,
-     -0.4054,
-     0.0528
-    ],
-    "squares": [
-     0.0028,
-     0.1643,
-     0.0028
-    ],
-    "total": 0.1699
-   },
-   "down": {
-    "fitted": [
-     -0.9459,
-     -2.0972,
-     -3.2485
-    ],
-    "misses": [
-     0.2528,
-     -0.2054,
-     0.2528
-    ],
-    "squares": [
-     0.0639,
-     0.0422,
-     0.0639
-    ],
-    "total": 0.17
-   },
-   "through_ends": {
-    "a": 0.4582,
-    "b": -1.1513,
-    "fitted": [
-     -0.6931,
-     -1.8444,
-     -2.9957
-    ],
-    "misses": [
-     0,
-     -0.4582,
-     0
-    ],
-    "squares": [
-     0.0,
-     0.2099,
-     0.0
-    ],
-    "total": 0.2099
-   },
-   "check_e": 2.7183
-  },
-  "decay": 0.3162,
-  "tail_steps": {
-   "factors": [
-    {
-     "k": 4,
-     "age": 60,
-     "excess": 0.013571,
-     "f": 1.0136
-    },
-    {
-     "k": 5,
-     "age": 72,
-     "excess": 0.004292,
-     "f": 1.0043
-    },
-    {
-     "k": 6,
-     "age": 84,
-     "excess": 0.001357,
-     "f": 1.0014
-    },
-    {
-     "k": 7,
-     "age": 96,
-     "excess": 0.000429,
-     "f": 1.0004
-    },
-    {
-     "k": 8,
-     "age": 108,
-     "excess": 0.000136,
-     "f": 1.0001
-    }
-   ],
-   "product": 1.0199,
-   "first_unit": 9
-  },
-  "tail": 1.0199,
-  "effect": {
-   "rows": [
-    {
-     "year": 2021,
-     "latest": 168,
-     "cdf": 1.0,
-     "cdf_tail": 1.0199,
-     "ultimate": 171.34,
-     "reserve": 3.34,
-     "reserve_no_tail": 0.0
-    },
-    {
-     "year": 2022,
-     "latest": 203,
-     "cdf": 1.05,
-     "cdf_tail": 1.0709,
-     "ultimate": 217.39,
-     "reserve": 14.39,
-     "reserve_no_tail": 10.15
-    },
-    {
-     "year": 2023,
-     "latest": 210,
-     "cdf": 1.155,
-     "cdf_tail": 1.178,
-     "ultimate": 247.38,
-     "reserve": 37.38,
-     "reserve_no_tail": 32.55
-    },
-    {
-     "year": 2024,
-     "latest": 160,
-     "cdf": 1.7325,
-     "cdf_tail": 1.767,
-     "ultimate": 282.72,
-     "reserve": 122.72,
-     "reserve_no_tail": 117.2
-    }
-   ],
-   "total_reserve": 177.83,
-   "total_no_tail": 159.9,
-   "increase": 17.93,
-   "ay2021_incurred_to_paid": 1.0238
-  },
-  "inverse_power": {
-   "ln_k": [
-    0.0,
-    0.693147,
-    1.098612
-   ],
-   "ln_c": -0.7309,
-   "slope": -2.1202,
-   "d": 2.1202,
-   "c": 0.4815,
-   "next_factors": [
-    {
-     "k": 4,
-     "f": 1.0255
-    },
-    {
-     "k": 5,
-     "f": 1.0159
-    },
-    {
-     "k": 6,
-     "f": 1.0108
-    }
-   ],
-   "years_extended": 100,
-   "tail": 1.1072
-  },
-  "two_points": {
-   "a": -0.9164,
-   "b": -0.6931,
-   "decay": 0.5,
-   "tail": 1.0508
-  }
- },
- "ep06": {
-  "elr_stops": [
-   60,
-   65,
-   70,
-   75,
-   80,
-   85,
-   90,
-   95,
-   100
-  ],
-  "elr_grid": [
-   {
-    "elr_pct": 60,
-    "elr": 0.6,
-    "rows": [
-     {
-      "year": 2021,
-      "paid": 168,
-      "expected": 150.0,
-      "bf_reserve": 0.0,
-      "bf_ultimate": 168.0,
-      "elr_ultimate": 150.0,
-      "elr_reserve": -18.0,
-      "cl_ultimate": 168.0,
-      "z": 1.0,
-      "unpaid": 0.0
-     },
-     {
-      "year": 2022,
-      "paid": 203,
-      "expected": 168.0,
-      "bf_reserve": 8.0,
-      "bf_ultimate": 211.0,
-      "elr_ultimate": 168.0,
-      "elr_reserve": -35.0,
-      "cl_ultimate": 213.15,
-      "z": 0.9524,
-      "unpaid": 0.0476
-     },
-     {
-      "year": 2023,
-      "paid": 210,
-      "expected": 180.0,
-      "bf_reserve": 24.16,
-      "bf_ultimate": 234.16,
-      "elr_ultimate": 180.0,
-      "elr_reserve": -30.0,
-      "cl_ultimate": 242.55,
-      "z": 0.8658,
-      "unpaid": 0.1342
-     },
-     {
-      "year": 2024,
-      "paid": 160,
-      "expected": 192.0,
-      "bf_reserve": 81.18,
-      "bf_ultimate": 241.18,
-      "elr_ultimate": 192.0,
-      "elr_reserve": 32.0,
-      "cl_ultimate": 277.2,
-      "z": 0.5772,
-      "unpaid": 0.4228
+      "inv_c": 0.003788,
+      "inv_col": 0.00625
      }
     ],
-    "bf_total": 113.34,
-    "elr_total": -51.0
-   },
-   {
-    "elr_pct": 65,
-    "elr": 0.65,
-    "rows": [
-     {
-      "year": 2021,
-      "paid": 168,
-      "expected": 162.5,
-      "bf_reserve": 0.0,
-      "bf_ultimate": 168.0,
-      "elr_ultimate": 162.5,
-      "elr_reserve": -5.5,
-      "cl_ultimate": 168.0,
-      "z": 1.0,
-      "unpaid": 0.0
-     },
-     {
-      "year": 2022,
-      "paid": 203,
-      "expected": 182.0,
-      "bf_reserve": 8.66,
-      "bf_ultimate": 211.66,
-      "elr_ultimate": 182.0,
-      "elr_reserve": -21.0,
-      "cl_ultimate": 213.15,
-      "z": 0.9524,
-      "unpaid": 0.0476
-     },
-     {
-      "year": 2023,
-      "paid": 210,
-      "expected": 195.0,
-      "bf_reserve": 26.17,
-      "bf_ultimate": 236.17,
-      "elr_ultimate": 195.0,
-      "elr_reserve": -15.0,
-      "cl_ultimate": 242.55,
-      "z": 0.8658,
-      "unpaid": 0.1342
-     },
-     {
-      "year": 2024,
-      "paid": 160,
-      "expected": 208.0,
-      "bf_reserve": 87.94,
-      "bf_ultimate": 247.94,
-      "elr_ultimate": 208.0,
-      "elr_reserve": 48.0,
-      "cl_ultimate": 277.2,
-      "z": 0.5772,
-      "unpaid": 0.4228
-     }
-    ],
-    "bf_total": 122.77,
-    "elr_total": 6.5
-   },
-   {
-    "elr_pct": 70,
-    "elr": 0.7,
-    "rows": [
-     {
-      "year": 2021,
-      "paid": 168,
-      "expected": 175.0,
-      "bf_reserve": 0.0,
-      "bf_ultimate": 168.0,
-      "elr_ultimate": 175.0,
-      "elr_reserve": 7.0,
-      "cl_ultimate": 168.0,
-      "z": 1.0,
-      "unpaid": 0.0
-     },
-     {
-      "year": 2022,
-      "paid": 203,
-      "expected": 196.0,
-      "bf_reserve": 9.33,
-      "bf_ultimate": 212.33,
-      "elr_ultimate": 196.0,
-      "elr_reserve": -7.0,
-      "cl_ultimate": 213.15,
-      "z": 0.9524,
-      "unpaid": 0.0476
-     },
-     {
-      "year": 2023,
-      "paid": 210,
-      "expected": 210.0,
-      "bf_reserve": 28.18,
-      "bf_ultimate": 238.18,
-      "elr_ultimate": 210.0,
-      "elr_reserve": 0.0,
-      "cl_ultimate": 242.55,
-      "z": 0.8658,
-      "unpaid": 0.1342
-     },
-     {
-      "year": 2024,
-      "paid": 160,
-      "expected": 224.0,
-      "bf_reserve": 94.71,
-      "bf_ultimate": 254.71,
-      "elr_ultimate": 224.0,
-      "elr_reserve": 64.0,
-      "cl_ultimate": 277.2,
-      "z": 0.5772,
-      "unpaid": 0.4228
-     }
-    ],
-    "bf_total": 132.22,
-    "elr_total": 64.0
-   },
-   {
-    "elr_pct": 75,
-    "elr": 0.75,
-    "rows": [
-     {
-      "year": 2021,
-      "paid": 168,
-      "expected": 187.5,
-      "bf_reserve": 0.0,
-      "bf_ultimate": 168.0,
-      "elr_ultimate": 187.5,
-      "elr_reserve": 19.5,
-      "cl_ultimate": 168.0,
-      "z": 1.0,
-      "unpaid": 0.0
-     },
-     {
-      "year": 2022,
-      "paid": 203,
-      "expected": 210.0,
-      "bf_reserve": 10.0,
-      "bf_ultimate": 213.0,
-      "elr_ultimate": 210.0,
-      "elr_reserve": 7.0,
-      "cl_ultimate": 213.15,
-      "z": 0.9524,
-      "unpaid": 0.0476
-     },
-     {
-      "year": 2023,
-      "paid": 210,
-      "expected": 225.0,
-      "bf_reserve": 30.2,
-      "bf_ultimate": 240.2,
-      "elr_ultimate": 225.0,
-      "elr_reserve": 15.0,
-      "cl_ultimate": 242.55,
-      "z": 0.8658,
-      "unpaid": 0.1342
-     },
-     {
-      "year": 2024,
-      "paid": 160,
-      "expected": 240.0,
-      "bf_reserve": 101.47,
-      "bf_ultimate": 261.47,
-      "elr_ultimate": 240.0,
-      "elr_reserve": 80.0,
-      "cl_ultimate": 277.2,
-      "z": 0.5772,
-      "unpaid": 0.4228
-     }
-    ],
-    "bf_total": 141.67,
-    "elr_total": 121.5
-   },
-   {
-    "elr_pct": 80,
-    "elr": 0.8,
-    "rows": [
-     {
-      "year": 2021,
-      "paid": 168,
-      "expected": 200.0,
-      "bf_reserve": 0.0,
-      "bf_ultimate": 168.0,
-      "elr_ultimate": 200.0,
-      "elr_reserve": 32.0,
-      "cl_ultimate": 168.0,
-      "z": 1.0,
-      "unpaid": 0.0
-     },
-     {
-      "year": 2022,
-      "paid": 203,
-      "expected": 224.0,
-      "bf_reserve": 10.66,
-      "bf_ultimate": 213.66,
-      "elr_ultimate": 224.0,
-      "elr_reserve": 21.0,
-      "cl_ultimate": 213.15,
-      "z": 0.9524,
-      "unpaid": 0.0476
-     },
-     {
-      "year": 2023,
-      "paid": 210,
-      "expected": 240.0,
-      "bf_reserve": 32.21,
-      "bf_ultimate": 242.21,
-      "elr_ultimate": 240.0,
-      "elr_reserve": 30.0,
-      "cl_ultimate": 242.55,
-      "z": 0.8658,
-      "unpaid": 0.1342
-     },
-     {
-      "year": 2024,
-      "paid": 160,
-      "expected": 256.0,
-      "bf_reserve": 108.24,
-      "bf_ultimate": 268.24,
-      "elr_ultimate": 256.0,
-      "elr_reserve": 96.0,
-      "cl_ultimate": 277.2,
-      "z": 0.5772,
-      "unpaid": 0.4228
-     }
-    ],
-    "bf_total": 151.11,
-    "elr_total": 179.0
-   },
-   {
-    "elr_pct": 85,
-    "elr": 0.85,
-    "rows": [
-     {
-      "year": 2021,
-      "paid": 168,
-      "expected": 212.5,
-      "bf_reserve": 0.0,
-      "bf_ultimate": 168.0,
-      "elr_ultimate": 212.5,
-      "elr_reserve": 44.5,
-      "cl_ultimate": 168.0,
-      "z": 1.0,
-      "unpaid": 0.0
-     },
-     {
-      "year": 2022,
-      "paid": 203,
-      "expected": 238.0,
-      "bf_reserve": 11.33,
-      "bf_ultimate": 214.33,
-      "elr_ultimate": 238.0,
-      "elr_reserve": 35.0,
-      "cl_ultimate": 213.15,
-      "z": 0.9524,
-      "unpaid": 0.0476
-     },
-     {
-      "year": 2023,
-      "paid": 210,
-      "expected": 255.0,
-      "bf_reserve": 34.22,
-      "bf_ultimate": 244.22,
-      "elr_ultimate": 255.0,
-      "elr_reserve": 45.0,
-      "cl_ultimate": 242.55,
-      "z": 0.8658,
-      "unpaid": 0.1342
-     },
-     {
-      "year": 2024,
-      "paid": 160,
-      "expected": 272.0,
-      "bf_reserve": 115.0,
-      "bf_ultimate": 275.0,
-      "elr_ultimate": 272.0,
-      "elr_reserve": 112.0,
-      "cl_ultimate": 277.2,
-      "z": 0.5772,
-      "unpaid": 0.4228
-     }
-    ],
-    "bf_total": 160.55,
-    "elr_total": 236.5
-   },
-   {
-    "elr_pct": 90,
-    "elr": 0.9,
-    "rows": [
-     {
-      "year": 2021,
-      "paid": 168,
-      "expected": 225.0,
-      "bf_reserve": 0.0,
-      "bf_ultimate": 168.0,
-      "elr_ultimate": 225.0,
-      "elr_reserve": 57.0,
-      "cl_ultimate": 168.0,
-      "z": 1.0,
-      "unpaid": 0.0
-     },
-     {
-      "year": 2022,
-      "paid": 203,
-      "expected": 252.0,
-      "bf_reserve": 12.0,
-      "bf_ultimate": 215.0,
-      "elr_ultimate": 252.0,
-      "elr_reserve": 49.0,
-      "cl_ultimate": 213.15,
-      "z": 0.9524,
-      "unpaid": 0.0476
-     },
-     {
-      "year": 2023,
-      "paid": 210,
-      "expected": 270.0,
-      "bf_reserve": 36.23,
-      "bf_ultimate": 246.23,
-      "elr_ultimate": 270.0,
-      "elr_reserve": 60.0,
-      "cl_ultimate": 242.55,
-      "z": 0.8658,
-      "unpaid": 0.1342
-     },
-     {
-      "year": 2024,
-      "paid": 160,
-      "expected": 288.0,
-      "bf_reserve": 121.77,
-      "bf_ultimate": 281.77,
-      "elr_ultimate": 288.0,
-      "elr_reserve": 128.0,
-      "cl_ultimate": 277.2,
-      "z": 0.5772,
-      "unpaid": 0.4228
-     }
-    ],
-    "bf_total": 170.0,
-    "elr_total": 294.0
-   },
-   {
-    "elr_pct": 95,
-    "elr": 0.95,
-    "rows": [
-     {
-      "year": 2021,
-      "paid": 168,
-      "expected": 237.5,
-      "bf_reserve": 0.0,
-      "bf_ultimate": 168.0,
-      "elr_ultimate": 237.5,
-      "elr_reserve": 69.5,
-      "cl_ultimate": 168.0,
-      "z": 1.0,
-      "unpaid": 0.0
-     },
-     {
-      "year": 2022,
-      "paid": 203,
-      "expected": 266.0,
-      "bf_reserve": 12.66,
-      "bf_ultimate": 215.66,
-      "elr_ultimate": 266.0,
-      "elr_reserve": 63.0,
-      "cl_ultimate": 213.15,
-      "z": 0.9524,
-      "unpaid": 0.0476
-     },
-     {
-      "year": 2023,
-      "paid": 210,
-      "expected": 285.0,
-      "bf_reserve": 38.25,
-      "bf_ultimate": 248.25,
-      "elr_ultimate": 285.0,
-      "elr_reserve": 75.0,
-      "cl_ultimate": 242.55,
-      "z": 0.8658,
-      "unpaid": 0.1342
-     },
-     {
-      "year": 2024,
-      "paid": 160,
-      "expected": 304.0,
-      "bf_reserve": 128.53,
-      "bf_ultimate": 288.53,
-      "elr_ultimate": 304.0,
-      "elr_reserve": 144.0,
-      "cl_ultimate": 277.2,
-      "z": 0.5772,
-      "unpaid": 0.4228
-     }
-    ],
-    "bf_total": 179.44,
-    "elr_total": 351.5
-   },
-   {
-    "elr_pct": 100,
-    "elr": 1,
-    "rows": [
-     {
-      "year": 2021,
-      "paid": 168,
-      "expected": 250.0,
-      "bf_reserve": 0.0,
-      "bf_ultimate": 168.0,
-      "elr_ultimate": 250.0,
-      "elr_reserve": 82.0,
-      "cl_ultimate": 168.0,
-      "z": 1.0,
-      "unpaid": 0.0
-     },
-     {
-      "year": 2022,
-      "paid": 203,
-      "expected": 280.0,
-      "bf_reserve": 13.33,
-      "bf_ultimate": 216.33,
-      "elr_ultimate": 280.0,
-      "elr_reserve": 77.0,
-      "cl_ultimate": 213.15,
-      "z": 0.9524,
-      "unpaid": 0.0476
-     },
-     {
-      "year": 2023,
-      "paid": 210,
-      "expected": 300.0,
-      "bf_reserve": 40.26,
-      "bf_ultimate": 250.26,
-      "elr_ultimate": 300.0,
-      "elr_reserve": 90.0,
-      "cl_ultimate": 242.55,
-      "z": 0.8658,
-      "unpaid": 0.1342
-     },
-     {
-      "year": 2024,
-      "paid": 160,
-      "expected": 320.0,
-      "bf_reserve": 135.3,
-      "bf_ultimate": 295.3,
-      "elr_ultimate": 320.0,
-      "elr_reserve": 160.0,
-      "cl_ultimate": 277.2,
-      "z": 0.5772,
-      "unpaid": 0.4228
-     }
-    ],
-    "bf_total": 188.89,
-    "elr_total": 409.0
+    "process_mse": 230.22,
+    "parameter_mse": 193.76,
+    "mse": 423.98,
+    "se": 20.59,
+    "reserve": 117.2,
+    "cv": 17.6
    }
   ],
-  "shift": {
-   "from_pct": 80,
-   "to_pct": 90,
-   "rows": [
-    {
-     "year": 2021,
-     "elr": 25.0,
-     "bf": 0.0,
-     "cl": 0,
-     "wrong_z": 25.0,
-     "unpaid": 0.0,
-     "z": 1.0
-    },
-    {
-     "year": 2022,
-     "elr": 28.0,
-     "bf": 1.34,
-     "cl": 0,
-     "wrong_z": 26.67,
-     "unpaid": 0.0476,
-     "z": 0.9524
-    },
-    {
-     "year": 2023,
-     "elr": 30.0,
-     "bf": 4.02,
-     "cl": 0,
-     "wrong_z": 25.97,
-     "unpaid": 0.1342,
-     "z": 0.8658
-    },
-    {
-     "year": 2024,
-     "elr": 32.0,
-     "bf": 13.53,
-     "cl": 0,
-     "wrong_z": 18.47,
-     "unpaid": 0.4228,
-     "z": 0.5772
-    }
-   ],
-   "bf_total": 18.89,
-   "elr_total": 115.0
+  "total": {
+   "sum_mse": 760.59,
+   "se_if_unshared": 27.58,
+   "sum_se": 45.96,
+   "total_mse": 1298.37,
+   "covariance": 537.78,
+   "se": 36.03,
+   "reserve": 159.9,
+   "cv": 22.5
   },
-  "noise": {
-   "latest": 160,
-   "noisy": 170,
-   "cdf": 1.7325,
-   "ultimate": 277.2,
-   "noisy_ultimate": 294.53,
-   "change": 17.33
-  },
-  "d2": {
-   "year": 2023,
-   "cdf": 1.155,
-   "z": 0.8658,
-   "unpaid": 0.1342,
-   "premium": 300,
-   "expected": 240.0,
-   "right": 32.21,
-   "used_developed": 207.79,
-   "no_elr": 40.26,
-   "cl_reserve": 32.55,
-   "elr_reserve": 30.0
-  },
-  "proof": [
-   {
-    "year": 2021,
-    "z": 1.0,
-    "cl_ultimate": 168.0,
-    "z_cl": 168.0,
-    "paid": 168,
-    "unpaid": 0.0,
-    "expected": 200.0,
-    "bf_reserve": 0.0,
-    "bf_ultimate": 168.0
-   },
-   {
-    "year": 2022,
-    "z": 0.9524,
-    "cl_ultimate": 213.15,
-    "z_cl": 203.0,
-    "paid": 203,
-    "unpaid": 0.0476,
-    "expected": 224.0,
-    "bf_reserve": 10.66,
-    "bf_ultimate": 213.66
-   },
-   {
-    "year": 2023,
-    "z": 0.8658,
-    "cl_ultimate": 242.55,
-    "z_cl": 210.0,
-    "paid": 210,
-    "unpaid": 0.1342,
-    "expected": 240.0,
-    "bf_reserve": 32.21,
-    "bf_ultimate": 242.21
-   },
-   {
-    "year": 2024,
-    "z": 0.5772,
-    "cl_ultimate": 277.2,
-    "z_cl": 160.0,
-    "paid": 160,
-    "unpaid": 0.4228,
-    "expected": 256.0,
-    "bf_reserve": 108.24,
-    "bf_ultimate": 268.24
-   }
-  ],
-  "benktander_blend": {
-   "year": 2024,
-   "unpaid": 0.4228,
-   "unpaid_sq": 0.1788,
-   "weight": 0.8212,
-   "part_cl": 227.64,
-   "part_elr": 45.77,
-   "ultimate": 273.41
-  },
-  "benktander_steps": [
-   {
-    "prior": 256.0,
-    "reserve": 108.24,
-    "ultimate": 268.24
-   },
-   {
-    "prior": 268.24,
-    "reserve": 113.41,
-    "ultimate": 273.41
-   },
-   {
-    "prior": 273.41,
-    "reserve": 115.6,
-    "ultimate": 275.6
-   },
-   {
-    "prior": 275.6,
-    "reserve": 116.52,
-    "ultimate": 276.52
-   },
-   {
-    "prior": 276.52,
-    "reserve": 116.91,
-    "ultimate": 276.91
-   },
-   {
-    "prior": 276.91,
-    "reserve": 117.08,
-    "ultimate": 277.08
-   }
-  ],
-  "circular": {
-   "year": 2024,
-   "elr_pct": 86.6,
-   "prior": 277.2,
-   "unpaid": 0.4228,
-   "reserve": 117.2,
-   "cl_reserve": 117.2
-  },
-  "experience": {
-   "year": 2024,
-   "paid": 200,
-   "cl_ultimate": 346.5,
-   "bf_reserve": 108.24,
-   "bf_ultimate": 308.24
-  },
-  "unreported": [
-   {
-    "year": 2021,
-    "cdf": 1.0,
-    "reported": 1.0,
-    "unreported": 0.0
-   },
-   {
-    "year": 2022,
-    "cdf": 1.0118,
-    "reported": 0.9883,
-    "unreported": 0.0117
-   },
-   {
-    "year": 2023,
-    "cdf": 1.0681,
-    "reported": 0.9362,
-    "unreported": 0.0638
-   },
-   {
-    "year": 2024,
-    "cdf": 1.3885,
-    "reported": 0.7202,
-    "unreported": 0.2798
-   }
-  ]
- },
- "ep07": {
-  "label": "Illustration on the Tiny Triangle, not part of its headline figures",
-  "naive": {
-   "total_paid": 741,
-   "total_premium": 1150,
-   "ratio": 0.6443
-  },
-  "developed": {
-   "2021": 1.0,
-   "2022": 0.9524,
-   "2023": 0.8658,
-   "2024": 0.5772
-  },
-  "weights": {
-   "rows": [
-    {
-     "year": 2021,
-     "ratio": 0.672,
-     "weight": 0.2601,
-     "product": 0.1748
-    },
-    {
-     "year": 2022,
-     "ratio": 0.7612,
-     "weight": 0.2775,
-     "product": 0.2112
-    },
-    {
-     "year": 2023,
-     "ratio": 0.8085,
-     "weight": 0.2703,
-     "product": 0.2185
-    },
-    {
-     "year": 2024,
-     "ratio": 0.8663,
-     "weight": 0.1922,
-     "product": 0.1665
-    }
-   ],
-   "weight_total": 1.0001,
-   "weighted_sum": 0.771
-  },
-  "averages": {
-   "simple": 0.777,
-   "premium_weighted": 0.7834,
-   "total_ultimate": 900.9
-  },
-  "on_level": {
-   "year": 2023,
-   "change": 0.05,
-   "factor": {
-    "2021": 1.05,
-    "2022": 1.05,
-    "2023": 1,
-    "2024": 1
-   },
-   "premium": {
-    "2021": 262.5,
-    "2022": 294.0,
-    "2023": 300.0,
-    "2024": 320.0
-   },
-   "used": {
-    "2021": 262.5,
-    "2022": 280.0,
-    "2023": 259.74,
-    "2024": 184.7
-   },
-   "total_used": 986.94,
-   "total_premium": 1176.5,
-   "elr": 0.7508,
-   "elr_unadjusted": 0.771,
-   "bias": 0.0202,
-   "target_year": 2024,
-   "expected_unadjusted": 246.72,
-   "expected": 240.26,
-   "reserve_unadjusted": 104.31,
-   "reserve": 101.58,
-   "reserve_change": 2.73
-  },
-  "trend": {
-   "rate": 0.03,
-   "factor": {
-    "2021": 1.0927,
-    "2022": 1.0609,
-    "2023": 1.03,
-    "2024": 1.0
-   },
-   "paid": {
-    "2021": 183.57,
-    "2022": 215.36,
-    "2023": 216.3,
-    "2024": 160.0
-   },
-   "total_paid": 775.23,
-   "total_used": 986.94,
-   "elr": 0.7855,
-   "target_year": 2024,
-   "expected": 251.36,
-   "reserve": 106.28
-  },
-  "bad_year": {
-   "year": 2021,
-   "extra": 40,
-   "paid": 208,
-   "total_paid": 781,
-   "total_used": 961.11,
-   "elr": 0.8126,
-   "elr_change": 0.0416,
-   "target_year": 2024,
-   "expected": 260.03,
-   "reserve": 109.94
-  },
-  "decay": {
-   "example_decay": 0.5,
-   "example": [
-    {
-     "year": 2021,
-     "decay": 0.5,
-     "rows": [
-      {
-       "year": 2021,
-       "distance": 0,
-       "power": 1,
-       "weight": 250.0,
-       "paid": 168.0
-      },
-      {
-       "year": 2022,
-       "distance": 1,
-       "power": 0.5,
-       "weight": 133.34,
-       "paid": 101.5
-      },
-      {
-       "year": 2023,
-       "distance": 2,
-       "power": 0.25,
-       "weight": 64.94,
-       "paid": 52.5
-      },
-      {
-       "year": 2024,
-       "distance": 3,
-       "power": 0.125,
-       "weight": 23.09,
-       "paid": 20.0
-      }
-     ],
-     "paid_total": 342.0,
-     "weight_total": 471.37,
-     "elr": 0.7255,
-     "expected": 181.38,
-     "reserve": 0.0
-    },
-    {
-     "year": 2022,
-     "decay": 0.5,
-     "rows": [
-      {
-       "year": 2021,
-       "distance": 1,
-       "power": 0.5,
-       "weight": 125.0,
-       "paid": 84.0
-      },
-      {
-       "year": 2022,
-       "distance": 0,
-       "power": 1,
-       "weight": 266.67,
-       "paid": 203.0
-      },
-      {
-       "year": 2023,
-       "distance": 1,
-       "power": 0.5,
-       "weight": 129.87,
-       "paid": 105.0
-      },
-      {
-       "year": 2024,
-       "distance": 2,
-       "power": 0.25,
-       "weight": 46.18,
-       "paid": 40.0
-      }
-     ],
-     "paid_total": 432.0,
-     "weight_total": 567.72,
-     "elr": 0.7609,
-     "expected": 213.05,
-     "reserve": 10.14
-    },
-    {
-     "year": 2023,
-     "decay": 0.5,
-     "rows": [
-      {
-       "year": 2021,
-       "distance": 2,
-       "power": 0.25,
-       "weight": 62.5,
-       "paid": 42.0
-      },
-      {
-       "year": 2022,
-       "distance": 1,
-       "power": 0.5,
-       "weight": 133.34,
-       "paid": 101.5
-      },
-      {
-       "year": 2023,
-       "distance": 0,
-       "power": 1,
-       "weight": 259.74,
-       "paid": 210.0
-      },
-      {
-       "year": 2024,
-       "distance": 1,
-       "power": 0.5,
-       "weight": 92.35,
-       "paid": 80.0
-      }
-     ],
-     "paid_total": 433.5,
-     "weight_total": 547.93,
-     "elr": 0.7912,
-     "expected": 237.36,
-     "reserve": 31.85
-    },
-    {
-     "year": 2024,
-     "decay": 0.5,
-     "rows": [
-      {
-       "year": 2021,
-       "distance": 3,
-       "power": 0.125,
-       "weight": 31.25,
-       "paid": 21.0
-      },
-      {
-       "year": 2022,
-       "distance": 2,
-       "power": 0.25,
-       "weight": 66.67,
-       "paid": 50.75
-      },
-      {
-       "year": 2023,
-       "distance": 1,
-       "power": 0.5,
-       "weight": 129.87,
-       "paid": 105.0
-      },
-      {
-       "year": 2024,
-       "distance": 0,
-       "power": 1,
-       "weight": 184.7,
-       "paid": 160.0
-      }
-     ],
-     "paid_total": 336.75,
-     "weight_total": 412.49,
-     "elr": 0.8164,
-     "expected": 261.25,
-     "reserve": 110.46
-    }
-   ],
-   "example_total_reserve": 152.45,
-   "stops": [
-    {
-     "year": 2024,
-     "decay": 0,
-     "rows": [
-      {
-       "year": 2021,
-       "distance": 3,
-       "power": 0.0,
-       "weight": 0.0,
-       "paid": 0.0
-      },
-      {
-       "year": 2022,
-       "distance": 2,
-       "power": 0.0,
-       "weight": 0.0,
-       "paid": 0.0
-      },
-      {
-       "year": 2023,
-       "distance": 1,
-       "power": 0.0,
-       "weight": 0.0,
-       "paid": 0.0
-      },
-      {
-       "year": 2024,
-       "distance": 0,
-       "power": 1,
-       "weight": 184.7,
-       "paid": 160.0
-      }
-     ],
-     "paid_total": 160.0,
-     "weight_total": 184.7,
-     "elr": 0.8663,
-     "expected": 277.22,
-     "reserve": 117.21
-    },
-    {
-     "year": 2024,
-     "decay": 0.25,
-     "rows": [
-      {
-       "year": 2021,
-       "distance": 3,
-       "power": 0.0156,
-       "weight": 3.9,
-       "paid": 2.62
-      },
-      {
-       "year": 2022,
-       "distance": 2,
-       "power": 0.0625,
-       "weight": 16.67,
-       "paid": 12.69
-      },
-      {
-       "year": 2023,
-       "distance": 1,
-       "power": 0.25,
-       "weight": 64.94,
-       "paid": 52.5
-      },
-      {
-       "year": 2024,
-       "distance": 0,
-       "power": 1,
-       "weight": 184.7,
-       "paid": 160.0
-      }
-     ],
-     "paid_total": 227.81,
-     "weight_total": 270.21,
-     "elr": 0.8431,
-     "expected": 269.79,
-     "reserve": 114.07
-    },
-    {
-     "year": 2024,
-     "decay": 0.5,
-     "rows": [
-      {
-       "year": 2021,
-       "distance": 3,
-       "power": 0.125,
-       "weight": 31.25,
-       "paid": 21.0
-      },
-      {
-       "year": 2022,
-       "distance": 2,
-       "power": 0.25,
-       "weight": 66.67,
-       "paid": 50.75
-      },
-      {
-       "year": 2023,
-       "distance": 1,
-       "power": 0.5,
-       "weight": 129.87,
-       "paid": 105.0
-      },
-      {
-       "year": 2024,
-       "distance": 0,
-       "power": 1,
-       "weight": 184.7,
-       "paid": 160.0
-      }
-     ],
-     "paid_total": 336.75,
-     "weight_total": 412.49,
-     "elr": 0.8164,
-     "expected": 261.25,
-     "reserve": 110.46
-    },
-    {
-     "year": 2024,
-     "decay": 0.75,
-     "rows": [
-      {
-       "year": 2021,
-       "distance": 3,
-       "power": 0.4219,
-       "weight": 105.48,
-       "paid": 70.88
-      },
-      {
-       "year": 2022,
-       "distance": 2,
-       "power": 0.5625,
-       "weight": 150.0,
-       "paid": 114.19
-      },
-      {
-       "year": 2023,
-       "distance": 1,
-       "power": 0.75,
-       "weight": 194.81,
-       "paid": 157.5
-      },
-      {
-       "year": 2024,
-       "distance": 0,
-       "power": 1,
-       "weight": 184.7,
-       "paid": 160.0
-      }
-     ],
-     "paid_total": 502.57,
-     "weight_total": 634.99,
-     "elr": 0.7915,
-     "expected": 253.28,
-     "reserve": 107.09
-    },
-    {
-     "year": 2024,
-     "decay": 1,
-     "rows": [
-      {
-       "year": 2021,
-       "distance": 3,
-       "power": 1.0,
-       "weight": 250.0,
-       "paid": 168.0
-      },
-      {
-       "year": 2022,
-       "distance": 2,
-       "power": 1.0,
-       "weight": 266.67,
-       "paid": 203.0
-      },
-      {
-       "year": 2023,
-       "distance": 1,
-       "power": 1.0,
-       "weight": 259.74,
-       "paid": 210.0
-      },
-      {
-       "year": 2024,
-       "distance": 0,
-       "power": 1,
-       "weight": 184.7,
-       "paid": 160.0
-      }
-     ],
-     "paid_total": 741.0,
-     "weight_total": 961.11,
-     "elr": 0.771,
-     "expected": 246.72,
-     "reserve": 104.31
-    }
-   ],
-   "target_year": 2024
-  }
- },
- "ep08": {
-  "case": {
-   "2021": [
-    30,
-    15,
-    10,
-    4
-   ],
-   "2022": [
-    25,
-    15,
-    7
-   ],
-   "2023": [
-    35,
-    15
-   ],
-   "2024": [
-    30
-   ]
-  },
-  "case_open": {
-   "2021": 4,
-   "2022": 7,
-   "2023": 15,
-   "2024": 30
-  },
-  "case_all_cells": 186,
-  "case_col12": 120,
-  "p2i": {
-   "2021": [
-    0.7692,
-    0.9091,
-    0.9412,
-    0.9767
-   ],
-   "2022": [
-    0.8333,
-    0.9231,
-    0.9667
-   ],
-   "2023": [
-    0.7941,
-    0.9333
-   ],
-   "2024": [
-    0.8421
-   ]
-  },
-  "p2i_columns": [
-   {
-    "age": 12,
-    "earlier": [
-     0.7692,
-     0.8333,
-     0.7941
-    ],
-    "latest": 0.8421
-   },
-   {
-    "age": 24,
-    "earlier": [
-     0.9091,
-     0.9231
-    ],
-    "latest": 0.9333
-   },
-   {
-    "age": 36,
-    "earlier": [
-     0.9412
-    ],
-    "latest": 0.9667
-   },
-   {
-    "age": 48,
-    "earlier": [],
-    "latest": 0.9767
-   }
-  ],
-  "compare": {
-   "rows": [
-    {
-     "year": 2021,
-     "paid_ult": 168.0,
-     "inc_ult": 172.0,
-     "gap": -4.0,
-     "gap_pct": -2.3,
-     "flag": false,
-     "paid_reserve": 0.0,
-     "inc_reserve": 4.0
-    },
-    {
-     "year": 2022,
-     "paid_ult": 213.15,
-     "inc_ult": 212.48,
-     "gap": 0.67,
-     "gap_pct": 0.3,
-     "flag": false,
-     "paid_reserve": 10.15,
-     "inc_reserve": 9.48
-    },
-    {
-     "year": 2023,
-     "paid_ult": 242.55,
-     "inc_ult": 240.32,
-     "gap": 2.23,
-     "gap_pct": 0.9,
-     "flag": false,
-     "paid_reserve": 32.55,
-     "inc_reserve": 30.32
-    },
-    {
-     "year": 2024,
-     "paid_ult": 277.2,
-     "inc_ult": 263.82,
-     "gap": 13.38,
-     "gap_pct": 5.1,
-     "flag": true,
-     "paid_reserve": 117.2,
-     "inc_reserve": 103.82
-    }
-   ],
-   "total_gap": 12.28,
-   "limit": 0.05,
-   "average_trap": 153.76
-  },
-  "adequacy": {
-   "year": 2021,
-   "age": 36,
-   "held": 10,
-   "paid_next": 8,
-   "case_next": 4,
-   "became": 12,
-   "ratio": 0.8333,
-   "short": 2
-  },
-  "full_precision_ibnr": 91.55,
-  "strengthen": {
-   "factors": [
-    {
-     "from": 12,
-     "to": 24,
-     "years": [
-      2021,
-      2022,
-      2023
-     ],
-     "num": 586.5,
-     "den": 450,
-     "f": 1.3033,
-     "f_before": 1.3,
-     "num_before": 585
-    },
-    {
-     "from": 24,
-     "to": 36,
-     "years": [
-      2021,
-      2022
-     ],
-     "num": 380.7,
-     "den": 360,
-     "f": 1.0575,
-     "f_before": 1.0556,
-     "num_before": 380
-    },
-    {
-     "from": 36,
-     "to": 48,
-     "years": [
-      2021
-     ],
-     "num": 172.4,
-     "den": 170,
-     "f": 1.0141,
-     "f_before": 1.0118,
-     "num_before": 172
-    }
-   ],
-   "cdf": {
-    "12": 1.3977,
-    "24": 1.0724,
-    "36": 1.0141,
-    "48": 1.0
-   },
-   "rows": [
-    {
-     "year": 2021,
-     "age": 48,
-     "latest": 172.4,
-     "cdf": 1.0,
-     "ultimate": 172.4,
-     "reserve": 0.0,
-     "developed": 1.0
-    },
-    {
-     "year": 2022,
-     "age": 36,
-     "latest": 210.7,
-     "cdf": 1.0141,
-     "ultimate": 213.67,
-     "reserve": 2.97,
-     "developed": 0.9861
-    },
-    {
-     "year": 2023,
-     "age": 24,
-     "latest": 226.5,
-     "cdf": 1.0724,
-     "ultimate": 242.9,
-     "reserve": 16.4,
-     "developed": 0.9325
-    },
-    {
-     "year": 2024,
-     "age": 12,
-     "latest": 193.0,
-     "cdf": 1.3977,
-     "ultimate": 269.76,
-     "reserve": 76.76,
-     "developed": 0.7155
-    }
-   ],
-   "total_reserve": 96.13,
-   "total_ultimate": 898.73,
-   "case_total": 61.6,
-   "total": 157.73,
-   "pct": 0.1,
-   "triangle": {
-    "2021": [
-     130,
-     165,
-     170,
-     172.4
-    ],
-    "2022": [
-     150,
-     195,
-     210.7
-    ],
-    "2023": [
-     170,
-     226.5
-    ],
-    "2024": [
-     193.0
-    ]
-   },
-   "rise": 10.11,
-   "ultimate_rise": 10.11,
-   "case_rise": 5.6,
-   "diagonal": [
-    {
-     "year": 2021,
-     "age": 48,
-     "case_before": 4,
-     "case_after": 4.4,
-     "inc_before": 172,
-     "inc_after": 172.4
-    },
-    {
-     "year": 2022,
-     "age": 36,
-     "case_before": 7,
-     "case_after": 7.7,
-     "inc_before": 210,
-     "inc_after": 210.7
-    },
-    {
-     "year": 2023,
-     "age": 24,
-     "case_before": 15,
-     "case_after": 16.5,
-     "inc_before": 225,
-     "inc_after": 226.5
-    },
-    {
-     "year": 2024,
-     "age": 12,
-     "case_before": 30,
-     "case_after": 33.0,
-     "inc_before": 190,
-     "inc_after": 193.0
-    }
-   ]
-  },
-  "link_2024": [
-   {
-    "year": 2021,
-    "from": 36,
-    "to": 48,
-    "paid": 1.05,
-    "inc_before": 1.0118,
-    "inc_after": 1.0141
-   },
-   {
-    "year": 2022,
-    "from": 24,
-    "to": 36,
-    "paid": 1.1278,
-    "inc_before": 1.0769,
-    "inc_after": 1.0805
-   },
-   {
-    "year": 2023,
-    "from": 12,
-    "to": 24,
-    "paid": 1.5556,
-    "inc_before": 1.3235,
-    "inc_after": 1.3324
-   }
-  ],
-  "ripple": [
-   {
-    "pct": 0,
-    "factors": [
-     1.3,
-     1.0556,
-     1.0118
-    ],
-    "diagonal": {
-     "2021": 172.0,
-     "2022": 210.0,
-     "2023": 225.0,
-     "2024": 190.0
-    },
-    "case_total": 56.0,
-    "ibnr": 91.62,
-    "total": 147.62,
-    "total_ultimate": 888.62
-   },
-   {
-    "pct": 5,
-    "factors": [
-     1.3017,
-     1.0565,
-     1.0129
-    ],
-    "diagonal": {
-     "2021": 172.2,
-     "2022": 210.35,
-     "2023": 225.75,
-     "2024": 191.5
-    },
-    "case_total": 58.8,
-    "ibnr": 93.78,
-    "total": 152.58,
-    "total_ultimate": 893.58
-   },
-   {
-    "pct": 10,
-    "factors": [
-     1.3033,
-     1.0575,
-     1.0141
-    ],
-    "diagonal": {
-     "2021": 172.4,
-     "2022": 210.7,
-     "2023": 226.5,
-     "2024": 193.0
-    },
-    "case_total": 61.6,
-    "ibnr": 96.13,
-    "total": 157.73,
-    "total_ultimate": 898.73
-   },
-   {
-    "pct": 15,
-    "factors": [
-     1.305,
-     1.0585,
-     1.0153
-    ],
-    "diagonal": {
-     "2021": 172.6,
-     "2022": 211.05,
-     "2023": 227.25,
-     "2024": 194.5
-    },
-    "case_total": 64.4,
-    "ibnr": 98.5,
-    "total": 162.9,
-    "total_ultimate": 903.9
-   },
-   {
-    "pct": 20,
-    "factors": [
-     1.3067,
-     1.0594,
-     1.0165
-    ],
-    "diagonal": {
-     "2021": 172.8,
-     "2022": 211.4,
-     "2023": 228.0,
-     "2024": 196.0
-    },
-    "case_total": 67.2,
-    "ibnr": 100.83,
-    "total": 168.03,
-    "total_ultimate": 909.03
-   }
-  ],
-  "berquist_sherman": {
-   "factors": [
-    {
-     "from": 12,
-     "to": 24,
-     "years": [
-      2021,
-      2022,
-      2023
-     ],
-     "num": 589.5,
-     "den": 459.0,
-     "f": 1.2843
-    },
-    {
-     "from": 24,
-     "to": 36,
-     "years": [
-      2021,
-      2022
-     ],
-     "num": 381.7,
-     "den": 363.0,
-     "f": 1.0515
-    },
-    {
-     "from": 36,
-     "to": 48,
-     "years": [
-      2021
-     ],
-     "num": 172.4,
-     "den": 171.0,
-     "f": 1.0082
-    }
-   ],
-   "cdf": {
-    "12": 1.3615,
-    "24": 1.0601,
-    "36": 1.0082,
-    "48": 1.0
-   },
-   "rows": [
-    {
-     "year": 2021,
-     "age": 48,
-     "latest": 172.4,
-     "cdf": 1.0,
-     "ultimate": 172.4,
-     "reserve": 0.0,
-     "developed": 1.0
-    },
-    {
-     "year": 2022,
-     "age": 36,
-     "latest": 210.7,
-     "cdf": 1.0082,
-     "ultimate": 212.43,
-     "reserve": 1.73,
-     "developed": 0.9919
-    },
-    {
-     "year": 2023,
-     "age": 24,
-     "latest": 226.5,
-     "cdf": 1.0601,
-     "ultimate": 240.11,
-     "reserve": 13.61,
-     "developed": 0.9433
-    },
-    {
-     "year": 2024,
-     "age": 12,
-     "latest": 193.0,
-     "cdf": 1.3615,
-     "ultimate": 262.77,
-     "reserve": 69.77,
-     "developed": 0.7345
-    }
-   ],
-   "total_reserve": 85.11,
-   "total_ultimate": 887.71,
-   "case_total": 61.6,
-   "total": 146.71,
-   "pct": 0.1,
-   "triangle": {
-    "2021": [
-     133.0,
-     166.5,
-     171.0,
-     172.4
-    ],
-    "2022": [
-     152.5,
-     196.5,
-     210.7
-    ],
-    "2023": [
-     173.5,
-     226.5
-    ],
-    "2024": [
-     193.0
-    ]
-   },
-   "case": {
-    "2021": [
-     33.0,
-     16.5,
-     11.0,
-     4.4
-    ],
-    "2022": [
-     27.5,
-     16.5,
-     7.7
-    ],
-    "2023": [
-     38.5,
-     16.5
-    ],
-    "2024": [
-     33.0
-    ]
-   },
-   "vs_original": 0.91,
-   "vs_strengthened": 11.02
-  }
- },
- "ep09": {
-  "label": "Illustration, not part of the Tiny Triangle's data",
-  "base_year": 2024,
-  "rate": 0.05,
-  "exposure": {
-   "label": "Illustration, not part of the Tiny Triangle's data",
-   "unit": "vehicle-years",
-   "values": {
-    "2021": 500,
-    "2022": 560,
-    "2023": 620,
-    "2024": 650
-   }
-  },
-  "frequency": {
-   "2021": 0.05,
-   "2022": 0.05,
-   "2023": 0.0503,
-   "2024": 0.0503
-  },
-  "frequency_pct": {
-   "2021": 5.0,
-   "2022": 5.0,
-   "2023": 5.0,
-   "2024": 5.0
-  },
-  "severity": {
-   "2021": 6.72,
-   "2022": 7.61,
-   "2023": 7.78,
-   "2024": 8.48
-  },
-  "count_ibnr": 7.85,
-  "count_simple_12_24": {
-   "ratios": [
-    1.2,
-    1.2273,
-    1.2
-   ],
-   "average": 1.2091
-  },
-  "closed": {
-   "label": "Illustration, not part of the Tiny Triangle's data",
-   "values": {
-    "2021": [
-     14,
-     21,
-     23,
-     24
-    ],
-    "2022": [
-     15,
-     23,
-     27
-    ],
-    "2023": [
-     17,
-     26
-    ],
-    "2024": [
-     18
-    ]
-   },
-   "open": {
-    "2021": [
-     6,
-     3,
-     2,
-     1
-    ],
-    "2022": [
-     7,
-     4,
-     1
-    ],
-    "2023": [
-     8,
-     4
-    ],
-    "2024": [
-     8
-    ]
-   }
-  },
-  "growth": {
-   "0": 1.0,
-   "1": 1.05,
-   "2": 1.1025,
-   "3": 1.1576
-  },
-  "index": {
-   "2021": 100.0,
-   "2022": 105.0,
-   "2023": 110.25,
-   "2024": 115.76,
-   "2025": 121.55,
-   "2026": 127.63,
-   "2027": 134.01
-  },
-  "one_cell": {
-   "year": 2022,
-   "age": 24,
-   "pay_year": 2023,
-   "amount": 55,
-   "right": 1.05,
-   "wrong": 1.1025,
-   "result": 57.75,
-   "wrong_result": 60.64
-  },
-  "deflate_back": {
-   "amount": 160,
-   "year": 2024,
-   "to": 2021,
-   "factor": 1.1576,
-   "result": 138.22
-  },
-  "dpr": {
-   "to_base": {
-    "2021": 1.1576,
-    "2022": 1.1025,
-    "2023": 1.05,
-    "2024": 1.0
-   },
-   "incremental": {
-    "2021": [
-     100,
-     50,
-     10,
-     8
-    ],
-    "2022": [
-     125,
-     55,
-     23
-    ],
-    "2023": [
-     135,
-     75
-    ],
-    "2024": [
-     160
-    ]
-   },
-   "real_incremental": {
-    "2021": [
-     115.76,
-     55.13,
-     10.5,
-     8.0
-    ],
-    "2022": [
-     137.81,
-     57.75,
-     23.0
-    ],
-    "2023": [
-     141.75,
-     75.0
-    ],
-    "2024": [
-     160.0
-    ]
-   },
-   "real_cumulative": {
-    "2021": [
-     115.76,
-     170.89,
-     181.39,
-     189.39
-    ],
-    "2022": [
-     137.81,
-     195.56,
-     218.56
-    ],
-    "2023": [
-     141.75,
-     216.75
-    ],
-    "2024": [
-     160.0
-    ]
-   },
-   "factors": [
-    {
-     "from": 12,
-     "to": 24,
-     "years": [
-      2021,
-      2022,
-      2023
-     ],
-     "num": 583.2,
-     "den": 395.32,
-     "f": 1.4753
-    },
-    {
-     "from": 24,
-     "to": 36,
-     "years": [
-      2021,
-      2022
-     ],
-     "num": 399.95,
-     "den": 366.45,
-     "f": 1.0914
-    },
-    {
-     "from": 36,
-     "to": 48,
-     "years": [
-      2021
-     ],
-     "num": 189.39,
-     "den": 181.39,
-     "f": 1.0441
-    }
-   ],
-   "cdf": {
-    "12": 1.6811,
-    "24": 1.1395,
-    "36": 1.0441,
-    "48": 1.0
-   },
-   "projected": {
-    "2021": [
-     115.76,
-     170.89,
-     181.39,
-     189.39
-    ],
-    "2022": [
-     137.81,
-     195.56,
-     218.56,
-     228.2
-    ],
-    "2023": [
-     141.75,
-     216.75,
-     236.56,
-     246.99
-    ],
-    "2024": [
-     160.0,
-     236.05,
-     257.62,
-     268.98
-    ]
-   },
-   "future_by_year": {
-    "2022": {
-     "2025": 9.64
-    },
-    "2023": {
-     "2025": 19.81,
-     "2026": 10.43
-    },
-    "2024": {
-     "2025": 76.05,
-     "2026": 21.57,
-     "2027": 11.36
-    }
-   },
-   "real_by_cy": {
-    "2025": 105.5,
-    "2026": 32.0,
-    "2027": 11.36
-   },
-   "real_total": 148.86,
-   "reinflate": {
-    "2025": 1.05,
-    "2026": 1.1025,
-    "2027": 1.1576
-   },
-   "nominal_by_cy": {
-    "2025": 110.78,
-    "2026": 35.28,
-    "2027": 13.15
-   },
-   "total": 159.21,
-   "reserve_by_year_real": {
-    "2021": 0,
-    "2022": 9.64,
-    "2023": 30.24,
-    "2024": 108.98
-   },
-   "plain_factors": [
-    1.5,
-    1.1,
-    1.05
-   ],
-   "plain_flows": {
-    "2025": 111.15,
-    "2026": 35.55,
-    "2027": 13.2
-   },
-   "plain_total": 159.9,
-   "difference": 0.69,
-   "twice_by_cy": {
-    "2025": 116.71,
-    "2026": 39.19,
-    "2027": 15.28
-   },
-   "twice_total": 171.18,
-   "twice_extra": 11.28
-  },
-  "severity_story": {
-   "in_2024_money": {
-    "2021": 7.78,
-    "2022": 8.39,
-    "2023": 8.17,
-    "2024": 8.48
-   },
-   "rise": 1.2619,
-   "rise_pct": 26.2,
-   "beyond": 1.09,
-   "beyond_pct": 9.0,
-   "superimposed": {
-    "general": 0.05,
-    "extra": 0.03,
-    "claims": 1.0815,
-    "claims_pct": 8.2,
-    "three_years": 1.265,
-    "label": "Illustration, not part of the Tiny Triangle's data"
-   },
-   "freq_sev": {
-    "year": 2024,
-    "count": 32.67,
-    "trended": [
-     7.78,
-     8.39,
-     8.17
-    ],
-    "sum": 24.34,
-    "selected": 8.11,
-    "ultimate": 264.95,
-    "latest": 160,
-    "reserve": 104.95
-   }
-  },
-  "dates": [
-   {
-    "accident": "2023-03-03",
-    "paid": "2023-05-14",
-    "ay": 2023,
-    "cy": 2023,
-    "age": 12,
-    "days": 72
-   },
-   {
-    "accident": "2023-03-03",
-    "paid": "2024-02-09",
-    "ay": 2023,
-    "cy": 2024,
-    "age": 24,
-    "days": 343
-   },
-   {
-    "accident": "2022-11-20",
-    "paid": "2024-06-30",
-    "ay": 2022,
-    "cy": 2024,
-    "age": 36,
-    "days": 588
-   }
-  ]
- },
- "ep15": {
-  "company": "Employers Mut Co Of Des Moines",
-  "code": "620",
-  "line": "private passenger auto liability/medical",
-  "units": "US$ thousands",
-  "valuation": 1997,
-  "years": [
-   1988,
-   1989,
-   1990,
-   1991,
-   1992,
-   1993,
-   1994,
-   1995,
-   1996,
-   1997
-  ],
-  "paid": {
-   "1988": [
-    15318,
-    27740,
-    35411,
-    40204,
-    42388,
-    43726,
-    44217,
-    44277,
-    44400,
-    44431
-   ],
-   "1989": [
-    15031,
-    30132,
-    37946,
-    42371,
-    43875,
-    44518,
-    44738,
-    45089,
-    45094
-   ],
-   "1990": [
-    16994,
-    31614,
-    39599,
-    44943,
-    46342,
-    47653,
-    47866,
-    48085
-   ],
-   "1991": [
-    17717,
-    33767,
-    42741,
-    46881,
-    49117,
-    50419,
-    50641
-   ],
-   "1992": [
-    17842,
-    31117,
-    39436,
-    44871,
-    46810,
-    47421
-   ],
-   "1993": [
-    20266,
-    37466,
-    45721,
-    50641,
-    52244
-   ],
-   "1994": [
-    18778,
-    33216,
-    42030,
-    47695
-   ],
-   "1995": [
-    19900,
-    36442,
-    43585
-   ],
-   "1996": [
-    20395,
-    35797
-   ],
-   "1997": [
-    20622
-   ]
-  },
-  "incurred": {
-   "1988": [
-    43186,
-    44098,
-    44193,
-    44134,
-    44550,
-    44628,
-    44732,
-    44761,
-    44700,
-    44558
-   ],
-   "1989": [
-    46800,
-    47780,
-    46417,
-    45539,
-    45236,
-    45069,
-    44942,
-    45222,
-    45161
-   ],
-   "1990": [
-    49080,
-    49153,
-    49753,
-    48778,
-    49153,
-    48381,
-    48257,
-    48164
-   ],
-   "1991": [
-    52785,
-    53142,
-    53054,
-    51888,
-    51440,
-    51384,
-    51193
-   ],
-   "1992": [
-    51196,
-    51671,
-    50008,
-    48726,
-    48455,
-    48381
-   ],
-   "1993": [
-    60175,
-    57951,
-    55741,
-    55101,
-    55048
-   ],
-   "1994": [
-    53283,
-    53076,
-    51804,
-    51857
-   ],
-   "1995": [
-    54465,
-    53547,
-    54985
-   ],
-   "1996": [
-    56632,
-    54014
-   ],
-   "1997": [
-    59717
-   ]
-  },
-  "premium": {
-   "1988": 48731,
-   "1989": 49951,
-   "1990": 52434,
-   "1991": 58191,
-   "1992": 61873,
-   "1993": 63614,
-   "1994": 63807,
-   "1995": 61157,
-   "1996": 62146,
-   "1997": 68003
-  },
-  "checks": {
-   "positive": true,
-   "paid_never_falls": true,
-   "paid_below_incurred": true
-  },
-  "paid_cl": {
-   "factors": [
-    1.8324,
-    1.2485,
-    1.1227,
-    1.0403,
-    1.0228,
-    1.0062,
-    1.0046,
-    1.0014,
-    1.0007
-   ],
-   "cdf": [
-    2.7682,
-    1.5107,
-    1.21,
-    1.0778,
-    1.036,
-    1.0129,
-    1.0067,
-    1.0021,
-    1.0007,
-    1
-   ],
-   "rows": [
-    {
-     "year": 1988,
-     "latest": 44431,
-     "cdf": 1,
-     "ultimate": 44431,
-     "reserve": 0
-    },
-    {
-     "year": 1989,
-     "latest": 45094,
-     "cdf": 1.0007,
-     "ultimate": 45126,
-     "reserve": 32
-    },
-    {
-     "year": 1990,
-     "latest": 48085,
-     "cdf": 1.0021,
-     "ultimate": 48186,
-     "reserve": 101
-    },
-    {
-     "year": 1991,
-     "latest": 50641,
-     "cdf": 1.0067,
-     "ultimate": 50980,
-     "reserve": 339
-    },
-    {
-     "year": 1992,
-     "latest": 47421,
-     "cdf": 1.0129,
-     "ultimate": 48033,
-     "reserve": 612
-    },
-    {
-     "year": 1993,
-     "latest": 52244,
-     "cdf": 1.036,
-     "ultimate": 54125,
-     "reserve": 1881
-    },
-    {
-     "year": 1994,
-     "latest": 47695,
-     "cdf": 1.0778,
-     "ultimate": 51406,
-     "reserve": 3711
-    },
-    {
-     "year": 1995,
-     "latest": 43585,
-     "cdf": 1.21,
-     "ultimate": 52738,
-     "reserve": 9153
-    },
-    {
-     "year": 1996,
-     "latest": 35797,
-     "cdf": 1.5107,
-     "ultimate": 54079,
-     "reserve": 18282
-    },
-    {
-     "year": 1997,
-     "latest": 20622,
-     "cdf": 2.7682,
-     "ultimate": 57086,
-     "reserve": 36464
-    }
-   ],
-   "total": 70575
-  },
-  "incurred_cl": {
-   "factors": [
-    0.9932,
-    0.9891,
-    0.9859,
-    0.999,
-    0.9959,
-    0.9982,
-    1.0016,
-    0.9986,
-    0.9968
-   ],
-   "cdf": [
-    0.9589,
-    0.9655,
-    0.9761,
-    0.9901,
-    0.9911,
-    0.9952,
-    0.997,
-    0.9954,
-    0.9968,
-    1
-   ],
-   "rows": [
-    {
-     "year": 1988,
-     "latest": 44558,
-     "cdf": 1,
-     "ultimate": 44558,
-     "reserve": 0
-    },
-    {
-     "year": 1989,
-     "latest": 45161,
-     "cdf": 0.9968,
-     "ultimate": 45016,
-     "reserve": -145
-    },
-    {
-     "year": 1990,
-     "latest": 48164,
-     "cdf": 0.9954,
-     "ultimate": 47942,
-     "reserve": -222
-    },
-    {
-     "year": 1991,
-     "latest": 51193,
-     "cdf": 0.997,
-     "ultimate": 51039,
-     "reserve": -154
-    },
-    {
-     "year": 1992,
-     "latest": 48381,
-     "cdf": 0.9952,
-     "ultimate": 48149,
-     "reserve": -232
-    },
-    {
-     "year": 1993,
-     "latest": 55048,
-     "cdf": 0.9911,
-     "ultimate": 54558,
-     "reserve": -490
-    },
-    {
-     "year": 1994,
-     "latest": 51857,
-     "cdf": 0.9901,
-     "ultimate": 51344,
-     "reserve": -513
-    },
-    {
-     "year": 1995,
-     "latest": 54985,
-     "cdf": 0.9761,
-     "ultimate": 53671,
-     "reserve": -1314
-    },
-    {
-     "year": 1996,
-     "latest": 54014,
-     "cdf": 0.9655,
-     "ultimate": 52151,
-     "reserve": -1863
-    },
-    {
-     "year": 1997,
-     "latest": 59717,
-     "cdf": 0.9589,
-     "ultimate": 57263,
-     "reserve": -2454
-    }
-   ],
-   "total": -7387
-  },
-  "paid_to_incurred": {
-   "1988": 0.9971,
-   "1989": 0.9985,
-   "1990": 0.9984,
-   "1991": 0.9892,
-   "1992": 0.9802,
-   "1993": 0.9491,
-   "1994": 0.9197,
-   "1995": 0.7927,
-   "1996": 0.6627,
-   "1997": 0.3453
-  },
-  "case_total": 77463,
-  "incurred_based_total": 70076,
-  "prior_elr": 0.8731,
-  "bf": {
-   "elr": 0.8731,
-   "rows": [
-    {
-     "year": 1988,
-     "unpaid": 0.0,
-     "expected": 42547,
-     "reserve": 0,
-     "ultimate": 44431
-    },
-    {
-     "year": 1989,
-     "unpaid": 0.0007,
-     "expected": 43612,
-     "reserve": 31,
-     "ultimate": 45125
-    },
-    {
-     "year": 1990,
-     "unpaid": 0.0021,
-     "expected": 45780,
-     "reserve": 96,
-     "ultimate": 48181
-    },
-    {
-     "year": 1991,
-     "unpaid": 0.0067,
-     "expected": 50807,
-     "reserve": 340,
-     "ultimate": 50981
-    },
-    {
-     "year": 1992,
-     "unpaid": 0.0127,
-     "expected": 54021,
-     "reserve": 686,
-     "ultimate": 48107
-    },
-    {
-     "year": 1993,
-     "unpaid": 0.0347,
-     "expected": 55541,
-     "reserve": 1927,
-     "ultimate": 54171
-    },
-    {
-     "year": 1994,
-     "unpaid": 0.0722,
-     "expected": 55710,
-     "reserve": 4022,
-     "ultimate": 51717
-    },
-    {
-     "year": 1995,
-     "unpaid": 0.1736,
-     "expected": 53396,
-     "reserve": 9270,
-     "ultimate": 52855
-    },
-    {
-     "year": 1996,
-     "unpaid": 0.3381,
-     "expected": 54260,
-     "reserve": 18345,
-     "ultimate": 54142
-    },
-    {
-     "year": 1997,
-     "unpaid": 0.6388,
-     "expected": 59373,
-     "reserve": 37927,
-     "ultimate": 58549
-    }
-   ],
-   "total": 72644
-  },
-  "cape_cod": {
-   "used": {
-    "1988": 48731,
-    "1989": 49916,
-    "1990": 52324,
-    "1991": 57804,
-    "1992": 61085,
-    "1993": 61403,
-    "1994": 59201,
-    "1995": 50543,
-    "1996": 41137,
-    "1997": 24566
-   },
-   "elr": 0.8597,
-   "total": 71532
-  },
-  "chosen": {
-   "rule": "chain ladder to 1994, BF from 1995",
-   "total": 72218
-  },
-  "mack_total_se": 4152,
-  "cash_flows": {
-   "1998": 35149,
-   "1999": 18632,
-   "2000": 9637,
-   "2001": 3993,
-   "2002": 1938,
-   "2003": 706,
-   "2004": 374,
-   "2005": 118,
-   "2006": 40
-  },
-  "cash_flow_total": 70587,
-  "pv_3pct": 66745,
-  "actual": {
-   "ultimate_lag10": {
-    "1988": 44431,
-    "1989": 45146,
-    "1990": 48241,
-    "1991": 50980,
-    "1992": 49133,
-    "1993": 54471,
-    "1994": 50890,
-    "1995": 53659,
-    "1996": 51914,
-    "1997": 55080
-   },
-   "future_paid": 68330,
-   "error_cl": -2245,
-   "error_chosen": -3888
+  "range": {
+   "one_low": 123.87,
+   "one_high": 195.93,
+   "two_se": 72.06,
+   "two_low": 87.84,
+   "two_high": 231.96,
+   "ay2022_two_se": 19.92,
+   "ay2022_two_low": -9.77
   }
  }
 }

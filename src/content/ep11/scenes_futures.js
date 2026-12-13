@@ -32,7 +32,8 @@ function ep11s5Frame(ctx) {
   ep11s5State.chart = ep11Chart(ctx, g);
   sceneText(ctx, g, "One pseudo-triangle: residuals drawn", 100, 170, { size: 24 });
   ep11s5State.grid = ep11Grid(ctx, g, { x: 120, y: 195, rows: 10, size: 32 });
-  ep11s5State.read = sceneText(ctx, g, "", 120, 560, { size: 28, tone: "reserve" });
+  sceneText(ctx, g, "pink: above the fitted value · blue: below", 120, 545, { size: 20 });
+  ep11s5State.read = sceneText(ctx, g, "", 120, 590, { size: 28, tone: "reserve" });
   ep11s5State.head = sceneText(ctx, g, "", 560, 135, { size: 28 });
   return g;
 }

@@ -66,7 +66,7 @@ npm test                                     # all JavaScript tests, including y
 sh tools/run_python_tests.sh                 # Python tests
 python3 tools/checks/term_order.py           # no early terms in any episode file
 python3 build/build.py                       # one offline file
-node tools/probes/page_shots.cjs dist/index.html <scratch dir> epNN-s1 epNN-s2 "epNN-d1&auto=1" ...
+node tools/probes/page_shots.cjs dist/index.html <your own uniquely named scratch dir, e.g. shots-epNN> epNN-s1 epNN-s2 "epNN-d1&auto=1" ...
 ```
 To play your episode in the browser and screenshot it you must register it **in your worktree
 only**: add `"epNN"` to `courseBuiltIds` in `src/content/course/episodes.js` and your episode to

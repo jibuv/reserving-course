@@ -765,6 +765,306 @@
    "ay2021_elr_reserve": 32.0
   }
  },
+ "ep01": {
+  "crash": {
+   "date": "2023-03-03",
+   "place": "a junction in Dubai",
+   "units": "AED",
+   "events": [
+    {
+     "part": "own_damage",
+     "date": "2023-03-03",
+     "kind": "occurred",
+     "label": "Crash at the junction",
+     "paid": 0,
+     "case": 0
+    },
+    {
+     "part": "own_damage",
+     "date": "2023-03-04",
+     "kind": "reported",
+     "label": "Policyholder reports the damage",
+     "paid": 0,
+     "case": 0
+    },
+    {
+     "part": "own_damage",
+     "date": "2023-03-06",
+     "kind": "estimate",
+     "label": "Handler's first estimate",
+     "paid": 0,
+     "case": 15000
+    },
+    {
+     "part": "own_damage",
+     "date": "2023-04-10",
+     "kind": "payment",
+     "label": "Garage repair paid",
+     "paid": 15000,
+     "case": 0
+    },
+    {
+     "part": "own_damage",
+     "date": "2023-05-02",
+     "kind": "settled",
+     "label": "Car hire paid; claim closed",
+     "paid": 1400,
+     "case": 0
+    },
+    {
+     "part": "injury",
+     "date": "2023-03-03",
+     "kind": "occurred",
+     "label": "The other driver is hurt",
+     "paid": 0,
+     "case": 0
+    },
+    {
+     "part": "injury",
+     "date": "2023-06-20",
+     "kind": "reported",
+     "label": "Lawyer's letter arrives",
+     "paid": 0,
+     "case": 0
+    },
+    {
+     "part": "injury",
+     "date": "2023-06-25",
+     "kind": "estimate",
+     "label": "Handler's first estimate",
+     "paid": 0,
+     "case": 60000
+    },
+    {
+     "part": "injury",
+     "date": "2023-10-15",
+     "kind": "payment",
+     "label": "Medical bills paid",
+     "paid": 22000,
+     "case": 38000
+    },
+    {
+     "part": "injury",
+     "date": "2024-03-10",
+     "kind": "estimate",
+     "label": "Estimate raised after a medical report",
+     "paid": 0,
+     "case": 88000
+    },
+    {
+     "part": "injury",
+     "date": "2024-08-20",
+     "kind": "payment",
+     "label": "Loss of earnings paid",
+     "paid": 30000,
+     "case": 58000
+    },
+    {
+     "part": "injury",
+     "date": "2026-02-14",
+     "kind": "settled",
+     "label": "Court award paid; claim closed",
+     "paid": 65000,
+     "case": 0
+    }
+   ],
+   "own_damage": {
+    "occurred": "2023-03-03",
+    "reported": "2023-03-04",
+    "first_estimate": 15000,
+    "first_estimate_date": "2023-03-06",
+    "settled": "2023-05-02",
+    "reporting_delay_days": 1,
+    "settlement_delay_days": 59,
+    "life_days": 60,
+    "payments": [
+     {
+      "date": "2023-04-10",
+      "label": "Garage repair paid",
+      "paid": 15000
+     },
+     {
+      "date": "2023-05-02",
+      "label": "Car hire paid; claim closed",
+      "paid": 1400
+     }
+    ],
+    "ultimate": 16400
+   },
+   "injury": {
+    "occurred": "2023-03-03",
+    "reported": "2023-06-20",
+    "first_estimate": 60000,
+    "first_estimate_date": "2023-06-25",
+    "settled": "2026-02-14",
+    "reporting_delay_days": 109,
+    "settlement_delay_days": 970,
+    "life_days": 1079,
+    "payments": [
+     {
+      "date": "2023-10-15",
+      "label": "Medical bills paid",
+      "paid": 22000
+     },
+     {
+      "date": "2024-08-20",
+      "label": "Loss of earnings paid",
+      "paid": 30000
+     },
+     {
+      "date": "2026-02-14",
+      "label": "Court award paid; claim closed",
+      "paid": 65000
+     }
+    ],
+    "ultimate": 117000
+   },
+   "ultimate": 133400,
+   "snapshots": {
+    "2023-03-31": {
+     "date": "2023-03-31",
+     "parts": {
+      "own_damage": {
+       "reported": true,
+       "paid": 0,
+       "case": 15000,
+       "ibner": 1400,
+       "pure_ibnr": 0
+      },
+      "injury": {
+       "reported": false,
+       "paid": 0,
+       "case": 0,
+       "ibner": 0,
+       "pure_ibnr": 117000
+      }
+     },
+     "paid": 0,
+     "case": 15000,
+     "ibner": 1400,
+     "pure_ibnr": 117000,
+     "ibnr": 118400,
+     "incurred": 15000,
+     "reserve": 133400,
+     "ultimate": 133400
+    },
+    "2023-12-31": {
+     "date": "2023-12-31",
+     "parts": {
+      "own_damage": {
+       "reported": true,
+       "paid": 16400,
+       "case": 0,
+       "ibner": 0,
+       "pure_ibnr": 0
+      },
+      "injury": {
+       "reported": true,
+       "paid": 22000,
+       "case": 38000,
+       "ibner": 57000,
+       "pure_ibnr": 0
+      }
+     },
+     "paid": 38400,
+     "case": 38000,
+     "ibner": 57000,
+     "pure_ibnr": 0,
+     "ibnr": 57000,
+     "incurred": 76400,
+     "reserve": 95000,
+     "ultimate": 133400
+    },
+    "2024-12-31": {
+     "date": "2024-12-31",
+     "parts": {
+      "own_damage": {
+       "reported": true,
+       "paid": 16400,
+       "case": 0,
+       "ibner": 0,
+       "pure_ibnr": 0
+      },
+      "injury": {
+       "reported": true,
+       "paid": 52000,
+       "case": 58000,
+       "ibner": 7000,
+       "pure_ibnr": 0
+      }
+     },
+     "paid": 68400,
+     "case": 58000,
+     "ibner": 7000,
+     "pure_ibnr": 0,
+     "ibnr": 7000,
+     "incurred": 126400,
+     "reserve": 65000,
+     "ultimate": 133400
+    },
+    "2026-02-14": {
+     "date": "2026-02-14",
+     "parts": {
+      "own_damage": {
+       "reported": true,
+       "paid": 16400,
+       "case": 0,
+       "ibner": 0,
+       "pure_ibnr": 0
+      },
+      "injury": {
+       "reported": true,
+       "paid": 117000,
+       "case": 0,
+       "ibner": 0,
+       "pure_ibnr": 0
+      }
+     },
+     "paid": 133400,
+     "case": 0,
+     "ibner": 0,
+     "pure_ibnr": 0,
+     "ibnr": 0,
+     "incurred": 133400,
+     "reserve": 0,
+     "ultimate": 133400
+    }
+   },
+   "dataframe": [
+    {
+     "date": "2023-03-03",
+     "event": "occurred",
+     "paid": 0,
+     "case": 0
+    },
+    {
+     "date": "2023-03-04",
+     "event": "reported",
+     "paid": 0,
+     "case": 0
+    },
+    {
+     "date": "2023-03-06",
+     "event": "estimate",
+     "paid": 0,
+     "case": 15000
+    },
+    {
+     "date": "2023-04-10",
+     "event": "payment",
+     "paid": 15000,
+     "case": 0
+    },
+    {
+     "date": "2023-05-02",
+     "event": "settled",
+     "paid": 1400,
+     "case": 0
+    }
+   ],
+   "dataframe_paid_total": 16400
+  }
+ },
  "ep03": {
   "label": "Illustration: a larger motor triangle, not the Tiny Triangle",
   "years": [

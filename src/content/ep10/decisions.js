@@ -175,7 +175,7 @@ export const ep10Decision3 = {
       run: async (ctx) => {
         ep10d3State.widget.replaceChildren();
         await sceneFadeIn(ctx, ep10d3State.cv, 800);
-        await ep10Equation(ctx, ["AY2022", "=", ep10A(ep10Mse(2022).se), "÷", ep10A(ep10Mse(2022).reserve), "=", [ep10Pct(ep10Mse(2022).cv), "accent"]], { x: 380, y: 500, size: 40 });
+        await ep10Equation(ctx, ["CV of AY2022", "=", ep10A(ep10Mse(2022).se), "÷", ep10A(ep10Mse(2022).reserve), "=", [ep10Pct(ep10Mse(2022).cv), "accent"]], { x: 380, y: 500, size: 40 });
       },
     },
   ],

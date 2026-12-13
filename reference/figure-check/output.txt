@@ -1,0 +1,93 @@
+
+== PAID chain ladder
+  f12-24 = 540/360 = 1.5000
+  f24-36 = 363/330 = 1.1000
+  f36-48 = 168/160 = 1.0500
+  CDF to ultimate by age: {12: 1.7325, 24: 1.155, 36: 1.05, 48: 1.0}
+  2021: latest 168 x 1.0000 = ult 168.00, reserve 0.00
+  2022: latest 203 x 1.0500 = ult 213.15, reserve 10.15
+  2023: latest 210 x 1.1550 = ult 242.55, reserve 32.55
+  2024: latest 160 x 1.7325 = ult 277.20, reserve 117.20
+  total reserve 159.90
+
+== simple average 12-24: 1.4985 (weighted 1.5000), links [1.5, 1.44, 1.5556]
+== individual 24-36: [1.0667, 1.1278]
+
+== INCURRED chain ladder
+  f12-24 = 585/450 = 1.3000
+  f24-36 = 380/360 = 1.0556
+  f36-48 = 172/170 = 1.0118
+  CDF to ultimate by age: {12: 1.3884, 24: 1.068, 36: 1.0118, 48: 1.0}
+  2021: latest 172 x 1.0000 = ult 172.00, reserve 0.00
+  2022: latest 210 x 1.0118 = ult 212.47, reserve 2.47
+  2023: latest 225 x 1.0680 = ult 240.29, reserve 15.29
+  2024: latest 190 x 1.3884 = ult 263.79, reserve 73.79
+  total reserve 91.55
+
+== case reserves (incurred - paid) latest: {2021: 4, 2022: 7, 2023: 15, 2024: 30}
+== paid/incurred ratio latest: {2021: 0.977, 2022: 0.967, 2023: 0.933, 2024: 0.842}
+
+== COUNTS chain ladder
+  f12-24 = 81/67 = 1.2090
+  f24-36 = 53/51 = 1.0392
+  f36-48 = 25/25 = 1.0000
+  CDF to ultimate by age: {12: 1.2564, 24: 1.0392, 36: 1.0, 48: 1.0}
+  2021: latest 25 x 1.0000 = ult 25.00, reserve 0.00
+  2022: latest 28 x 1.0000 = ult 28.00, reserve 0.00
+  2023: latest 30 x 1.0392 = ult 31.18, reserve 1.18
+  2024: latest 26 x 1.2564 = ult 32.67, reserve 6.67
+  total reserve 7.84
+
+== average ultimate cost per claim (paid ult / count ult): {2021: 6.72, 2022: 7.612, 2023: 7.78, 2024: 8.486}
+
+== Expected loss ratio method (ELR 0.80)
+  2021: ult 200.00, reserve 32.00
+  2022: ult 224.00, reserve 21.00
+  2023: ult 240.00, reserve 30.00
+  2024: ult 256.00, reserve 96.00
+  total ELR reserve 179.0
+
+== Bornhuetter-Ferguson (ELR 0.80)
+  2021: % unpaid 1-1/1.0000 = 0.0000; reserve = 0.0000 x 200.0 = 0.00; ult 168.00
+  2022: % unpaid 1-1/1.0500 = 0.0476; reserve = 0.0476 x 224.0 = 10.67; ult 213.67
+  2023: % unpaid 1-1/1.1550 = 0.1342; reserve = 0.1342 x 240.0 = 32.21; ult 242.21
+  2024: % unpaid 1-1/1.7325 = 0.4228; reserve = 0.4228 x 256.0 = 108.24; ult 268.24
+  total BF reserve 151.11
+  credibility Z = 1/CDF: {2021: 1.0, 2022: 0.9524, 2023: 0.8658, 2024: 0.5772}
+
+== Benktander (one more BF iteration using BF ult as prior) 2024:
+  BF ult 268.24 -> GB ult 273.41 (CL ult 277.20)
+
+== Cape Cod
+  used-up premium: {2021: 250.0, 2022: 266.67, 2023: 259.74, 2024: 184.7} sum 961.11
+  ELR_CC = 741 / 961.11 = 0.7710
+  reserves: {2021: 0.0, 2022: 10.28, 2023: 31.04, 2024: 104.31} total 145.63
+
+== Tail: exponential fit to (f-1) for ages 12,24,36
+  ln(f-1) = 0.3054 + -1.1513 k ; decay per period e^b = 0.3162
+  tail factor beyond 48 months = 1.0199
+
+== Future cash flows by calendar year (paid CL)
+   {2025: 111.15, 2026: 35.55, 2027: 13.2} sum 159.9
+  PV at 3% (end of year) = 153.50; discount = 6.40
+  PV at 3% (mid-year) = 155.79
+  duration (years) = 1.38
+
+== A vs E: expected 2025 payments 111.15 ; if actual = 120 then A-E = 8.85
+== expected 2025 payment for AY2024 = 80.0
+
+== inflation: 5% a year, 2021 claim of 100 in 2024 money = 115.76
+
+== incremental paid AY2022: [125, 55, 23]
+
+== Mack (paid): sigma^2 per period, then standard error by year
+  sigma^2: [0.4333, 0.3056, 0.2155]
+  2021: reserve 0.00, s.e. 0.00
+  2022: reserve 10.15, s.e. 9.96, CV 98.1%
+  2023: reserve 32.55, s.e. 15.41, CV 47.3%
+  2024: reserve 117.20, s.e. 20.59, CV 17.6%
+  (total s.e. needs the covariance term; computed in the episode 10 figure plug-in)
+
+== teaching plants
+  AY2021 paid 168 x tail 1.0199 = 171.35 vs incurred 172 (case reserve 4 still open)
+  ELR method gives closed AY2021 a reserve of 32.0
